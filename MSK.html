@@ -60,6 +60,7 @@
       'MSK-Skin Week 17':'weeks/week17/index.html',
       'MSK-Skin Week 18':'weeks/week18/index.html',
       'MSK-Skin Week 19':'weeks/week19/index.html',
+      'MSK-Skin Week 20':'weeks/week20/index.html',
       'Gross Anatomy Lab':'weeks/gross-anatomy/index.html',
       'MSK-Skin Drug Hub':'weeks/msk-drug-hub/index.html',
       'MSK-Skin Pathology Hub':'weeks/msk-pathology-hub/index.html',
@@ -379,6 +380,40 @@
           heading.insertAdjacentElement('afterend',desc);
           const footer=document.createElement('div');footer.className='active-footer';
           footer.innerHTML='<div class="active-tags"><span class="active-tag">Thanksgiving Break</span><span class="active-tag">A Note From Me</span></div><div class="active-arrow">→</div>';
+          desc.insertAdjacentElement('afterend',footer);
+        }
+      }
+
+      // Week 20: clone the current active card format and route to its new hub.
+      let w20=document.querySelector('[data-name="MSK-Skin Week 20"]');
+      if(!w20 && w18){
+        w20=w18.cloneNode(true);
+        w20.setAttribute('data-name','MSK-Skin Week 20');
+        w19 ? w19.insertAdjacentElement('afterend',w20) : w18.insertAdjacentElement('afterend',w20);
+      }
+      if(w20){
+        w20.style.pointerEvents='auto';
+        w20.classList.remove('placeholder','locked-card');
+        w20.classList.add('active-card');
+        w20.setAttribute('href','weeks/week20/index.html');
+        w20.setAttribute('aria-label','Open Week 20');
+        w20.removeAttribute('onclick'); w20.onclick=null;
+        w20.querySelectorAll('.locked-badge').forEach(el=>el.remove());
+        const top=w20.querySelector('.card-top');
+        if(top){
+          top.querySelectorAll('.week-label').forEach(el=>el.remove());
+          const label=document.createElement('span');
+          label.className='week-label';label.textContent='Week 20';top.appendChild(label);
+        }
+        const heading=w20.querySelector('h3');
+        if(heading){
+          heading.textContent='Week 20 · MSK-Skin';
+          w20.querySelectorAll('.active-desc,.active-footer').forEach(el=>el.remove());
+          const desc=document.createElement('p');desc.className='active-desc';
+          desc.textContent='November 30–December 4 · Lecture resources, quizzes, and review tools as they are published.';
+          heading.insertAdjacentElement('afterend',desc);
+          const footer=document.createElement('div');footer.className='active-footer';
+          footer.innerHTML='<div class="active-tags"><span class="active-tag">Lecture Hub</span><span class="active-tag">Resources Pending</span></div><div class="active-arrow">→</div>';
           desc.insertAdjacentElement('afterend',footer);
         }
       }
