@@ -4410,6 +4410,636 @@ window.MSK_VIGNETTE_BANK = {
           "recognition": "FOP involves ACVR1 activation, great toe abnormalities and heterotopic ossification."
         }
       ]
+    },
+    "8": {
+      "title": "Practice Quiz 8",
+      "questions": [
+        {
+          "id": 176,
+          "topic": "Spinal accessory nerve",
+          "difficulty": "Hard",
+          "stem": "A 32-year-old man presents with weakness of his right upper extremity following surgical removal of a mass from the posterior cervical triangle. Examination reveals inferior displacement of the shoulder, difficulty shrugging against resistance, and impaired elevation of the arm above the horizontal plane. The medial border of the scapula becomes prominent during attempted shoulder abduction, but scapular protraction remains relatively preserved. Electromyography demonstrates normal serratus anterior activity. Which disruption of scapular force coupling explains his inability to complete overhead elevation despite preservation of the muscles directly responsible for glenohumeral abduction?",
+          "options": [
+            "Loss of serratus anterior-mediated protraction",
+            "Loss of rhomboid-mediated retraction alone",
+            "Loss of deltoid-mediated glenohumeral abduction",
+            "Disruption of trapezius–serratus anterior force coupling during upward rotation",
+            "Loss of subscapularis-mediated internal rotation"
+          ],
+          "answer": "D",
+          "explanation": "CN XI supplies trapezius and is vulnerable during posterior triangle surgery. Upper and lower trapezius cooperate with serratus anterior for upward scapular rotation. Trapezius paralysis compromises overhead elevation despite preserved glenohumeral abductors.",
+          "optionExplanations": {
+            "A": "Serratus anterior is intact and receives long thoracic innervation.",
+            "B": "Rhomboids receive dorsal scapular innervation and retract the scapula.",
+            "C": "Deltoid receives axillary innervation.",
+            "D": "Trapezius dysfunction disrupts this upward rotation force couple.",
+            "E": "Subscapularis primarily internally rotates the humerus."
+          },
+          "takeaway": "CN XI injury causes shoulder drooping and impaired scapular upward rotation.",
+          "hint": "Identify the nerve vulnerable in posterior triangle surgery.",
+          "recognition": "CN XI injury causes shoulder drooping and impaired scapular upward rotation."
+        },
+        {
+          "id": 177,
+          "topic": "Hurler syndrome",
+          "difficulty": "Hard",
+          "stem": "A 6-year-old boy presents with progressive joint stiffness, short stature, and recurrent respiratory infections. Examination reveals coarse facial features, corneal clouding, and enlargement of the liver and spleen. Radiographs demonstrate abnormal development of multiple skeletal structures, including broad ribs and irregular vertebral bodies. Cultured fibroblasts demonstrate accumulation of partially degraded extracellular matrix components within lysosomes. Genetic analysis identifies a deficiency of an enzyme required for degradation of dermatan sulfate and heparan sulfate. Which biochemical property and cellular consequence of these accumulated molecules contribute to tissue expansion and disrupted skeletal development?",
+          "options": [
+            "Accumulation of negatively charged glycosaminoglycans with lysosomal dysfunction and altered hydration",
+            "Neutral triglyceride accumulation in skeletal muscle",
+            "Failure of extracellular collagen cross-linking",
+            "Cytosolic glycogen accumulation due to phosphorylase deficiency",
+            "Excessive hydroxyapatite accumulation due to osteoclast dysfunction"
+          ],
+          "answer": "A",
+          "explanation": "Severe MPS I results from α-L-iduronidase deficiency. Dermatan and heparan sulfate have negatively charged sulfate and carboxyl groups that interact with water and counterions. Lysosomal storage disrupts cellular function and matrix homeostasis, producing dysostosis multiplex.",
+          "optionExplanations": {
+            "A": "Glycosaminoglycan storage and lysosomal dysfunction explain these findings.",
+            "B": "Suggests lipid storage disease.",
+            "C": "Suggests collagen maturation defect.",
+            "D": "Suggests McArdle disease.",
+            "E": "Suggests osteopetrosis."
+          },
+          "takeaway": "MPS I involves dermatan and heparan sulfate storage due to α-L-iduronidase deficiency.",
+          "hint": "Consider properties of sulfated polysaccharides and their intracellular compartment.",
+          "recognition": "MPS I involves dermatan and heparan sulfate storage due to α-L-iduronidase deficiency."
+        },
+        {
+          "id": 178,
+          "topic": "Antisynthetase syndrome",
+          "difficulty": "Hard",
+          "stem": "A 48-year-old woman presents with progressive proximal muscle weakness accompanied by persistent dry cough and exertional dyspnea. Examination reveals hyperkeratotic fissuring along the lateral surfaces of her fingers and inflammatory swelling of several small joints. Creatine kinase is elevated, and high-resolution chest imaging demonstrates interstitial lung abnormalities. Serology identifies antibodies directed against an enzyme involved in incorporation of a specific amino acid into newly synthesized proteins. Which normal biochemical function of the targeted enzyme distinguishes this autoimmune syndrome from disorders involving antibodies against skeletal muscle structural proteins?",
+          "options": [
+            "Hydrolysis of acetylcholine",
+            "Phosphorylation of glucose",
+            "Aminoacylation of tRNA with its corresponding amino acid",
+            "Calcium transport into sarcoplasmic reticulum",
+            "ATP hydrolysis by myosin"
+          ],
+          "answer": "C",
+          "explanation": "Anti-Jo-1 targets histidyl-tRNA synthetase. Aminoacyl-tRNA synthetases use ATP to charge cognate tRNAs for translation. Myositis, interstitial lung disease, arthritis and mechanic's hands suggest antisynthetase syndrome.",
+          "optionExplanations": {
+            "A": "Acetylcholinesterase terminates synaptic signaling.",
+            "B": "Hexokinase phosphorylates glucose.",
+            "C": "Aminoacylation prepares tRNA for translation.",
+            "D": "SERCA performs calcium reuptake.",
+            "E": "Myosin ATPase drives cross-bridge cycling."
+          },
+          "takeaway": "Anti-Jo-1 targets histidyl-tRNA synthetase.",
+          "hint": "Determine how amino acids attach to tRNA.",
+          "recognition": "Anti-Jo-1 targets histidyl-tRNA synthetase."
+        },
+        {
+          "id": 179,
+          "topic": "Squamous cell carcinoma in situ",
+          "difficulty": "Hard",
+          "stem": "A 57-year-old man presents with a slowly enlarging erythematous plaque involving his upper back. The lesion has developed a raised irregular border and several small areas of superficial erosion. Histological examination demonstrates marked atypia of keratinocytes extending throughout the full thickness of the epidermis, including abnormal mitotic figures within superficial layers. However, the underlying dermal–epidermal interface remains intact. Which structural and biological transition must occur before this lesion acquires the potential for lymphatic dissemination characteristic of an invasive epithelial malignancy?",
+          "options": [
+            "Increased proliferation confined to stratum corneum",
+            "Additional epidermal mitoses without invasion",
+            "Increased adjacent melanocyte pigmentation",
+            "Additional intracellular keratin filaments",
+            "Penetration of basement membrane into dermal tissue containing vascular and lymphatic structures"
+          ],
+          "answer": "E",
+          "explanation": "Bowen disease is full-thickness keratinocyte atypia confined to epidermis. Basement membrane penetration establishes invasion and allows interaction with stromal tissue and potential access to vascular or lymphatic channels. Invasion does not prove metastasis has occurred.",
+          "optionExplanations": {
+            "A": "Superficial proliferation does not establish invasion.",
+            "B": "Atypia may remain in situ.",
+            "C": "Pigmentation does not determine invasion.",
+            "D": "Keratin formation reflects differentiation.",
+            "E": "Dermal penetration establishes invasive disease."
+          },
+          "takeaway": "Basement membrane penetration distinguishes invasive SCC from SCC in situ.",
+          "hint": "Identify the barrier between epidermis and vascularized dermis.",
+          "recognition": "Basement membrane penetration distinguishes invasive SCC from SCC in situ."
+        },
+        {
+          "id": 180,
+          "topic": "Abatacept",
+          "difficulty": "Hard",
+          "stem": "A 65-year-old woman with longstanding rheumatoid arthritis begins treatment with a recombinant fusion protein containing the extracellular portion of a receptor normally expressed on activated T lymphocytes. Several months later, joint inflammation improves. In vitro studies demonstrate that antigen-presenting cells retain the ability to display processed antigen within major histocompatibility complex molecules, but stimulation of previously unactivated T lymphocytes is substantially reduced. Which interaction between surface proteins is competitively inhibited, and why does antigen recognition alone fail to produce normal T-cell activation?",
+          "options": [
+            "Inhibition of lysosomal antigen processing",
+            "CTLA-4 binding CD80/CD86 and preventing CD28 costimulation",
+            "Direct inhibition of B-cell CD20",
+            "Inhibition of TNF binding to receptors",
+            "Blockade of IL-6 receptor signaling"
+          ],
+          "answer": "B",
+          "explanation": "Abatacept is CTLA-4-Ig, which binds CD80/CD86 on antigen-presenting cells and prevents interaction with CD28. Naive T-cell activation generally requires peptide-MHC recognition plus costimulation.",
+          "optionExplanations": {
+            "A": "Does not directly block antigen processing.",
+            "B": "Interrupts the second activation signal.",
+            "C": "Rituximab targets CD20.",
+            "D": "Anti-TNF agents inhibit TNF signaling.",
+            "E": "Tocilizumab and sarilumab target IL-6 receptor."
+          },
+          "takeaway": "Abatacept inhibits T-cell costimulation through CD80/CD86 binding.",
+          "hint": "Recall the two principal signals required for naive T-cell activation.",
+          "recognition": "Abatacept inhibits T-cell costimulation through CD80/CD86 binding."
+        },
+        {
+          "id": 181,
+          "topic": "Adductor magnus dual innervation",
+          "difficulty": "Hard",
+          "stem": "A 27-year-old woman develops persistent weakness of hip adduction after surgery involving the lateral pelvic wall. Examination demonstrates difficulty stabilizing her lower extremities during changes in direction, accompanied by a small area of diminished medial thigh sensation. Knee extension and patellar reflex remain intact. Electromyography demonstrates denervation of several muscles within the medial thigh compartment, although a portion of adductor magnus retains normal activity. Which difference in compartmental organization and peripheral nerve supply explains preservation of this portion despite impairment of surrounding musculature?",
+          "options": [
+            "Femoral innervation of all adductor magnus",
+            "Superior gluteal innervation of adductor portion",
+            "Common fibular innervation of entire medial thigh",
+            "Inferior gluteal innervation of hamstring portion",
+            "Tibial division of sciatic nerve supplies hamstring portion; obturator nerve supplies adductor portion"
+          ],
+          "answer": "E",
+          "explanation": "Adductor magnus has distinct adductor and hamstring portions. The latter originates at the ischial tuberosity, extends the hip and receives tibial division innervation, so it can be spared by obturator neuropathy.",
+          "optionExplanations": {
+            "A": "Femoral nerve primarily supplies anterior thigh.",
+            "B": "Superior gluteal nerve supplies gluteus medius, minimus and TFL.",
+            "C": "Not the medial compartment nerve.",
+            "D": "Inferior gluteal nerve supplies gluteus maximus.",
+            "E": "Dual innervation explains selective preservation."
+          },
+          "takeaway": "Adductor magnus receives obturator and tibial division innervation.",
+          "hint": "Identify the portion sharing hamstring characteristics.",
+          "recognition": "Adductor magnus receives obturator and tibial division innervation."
+        },
+        {
+          "id": 182,
+          "topic": "Gigantism",
+          "difficulty": "Hard",
+          "stem": "A 14-year-old boy presents with progressive enlargement of his hands and feet, excessive sweating, and persistent headaches. Serial height measurements demonstrate accelerated longitudinal growth far beyond the expected rate for his age. Laboratory evaluation reveals markedly increased circulating insulin-like growth factor 1, and imaging identifies a pituitary mass. Histological examination of a growth plate demonstrates increased activity within proliferative and hypertrophic chondrocyte populations. Which sequence of cellular events allows excessive hormonal stimulation to increase longitudinal bone growth without direct elongation of previously mineralized cortical bone?",
+          "options": [
+            "Direct elongation of mineralized cortex",
+            "IGF-1-associated chondrocyte proliferation and hypertrophy followed by cartilage replacement with bone",
+            "Suppression of growth plate differentiation",
+            "Reopening of fused epiphyses",
+            "Isolated periosteal resorption"
+          ],
+          "answer": "B",
+          "explanation": "Before epiphyseal closure, GH and IGF-1 stimulate growth plate activity. Chondrocytes proliferate and hypertrophy, their matrix mineralizes, and cartilage is replaced by bone via endochondral ossification.",
+          "optionExplanations": {
+            "A": "Mineralized bone cannot elongate interstitially.",
+            "B": "Growth plate expansion and replacement drive longitudinal growth.",
+            "C": "Would reduce growth.",
+            "D": "Fused physes do not reopen with GH excess.",
+            "E": "Does not explain longitudinal growth."
+          },
+          "takeaway": "GH excess before epiphyseal closure causes gigantism.",
+          "hint": "Identify the skeletal tissue capable of interstitial growth.",
+          "recognition": "GH excess before epiphyseal closure causes gigantism."
+        },
+        {
+          "id": 183,
+          "topic": "Pyomyositis",
+          "difficulty": "Hard",
+          "stem": "A 36-year-old man presents with fever, progressive thigh pain, and difficulty walking several days after sustaining a minor skin abrasion. Examination reveals localized tenderness and swelling without substantial superficial skin necrosis. MRI demonstrates an intramuscular fluid collection surrounded by edematous skeletal muscle. Blood cultures identify Staphylococcus aureus. His physician explains that normal skeletal muscle is relatively resistant to bacterial infection compared with several other tissues. Which combination of bacterial dissemination and local susceptibility most plausibly accounts for establishment of infection within this otherwise resistant tissue?",
+          "options": [
+            "Hematogenous seeding of susceptible muscle, potentially facilitated by local injury and bacterial adhesion or immune evasion",
+            "Obligatory extension from adjacent osteomyelitis",
+            "Primary autoimmune microvascular injury",
+            "Typical direct muscle invasion by dermatophytes",
+            "Sterile intramuscular crystal deposition"
+          ],
+          "answer": "A",
+          "explanation": "S. aureus commonly causes pyomyositis via hematogenous seeding. Trauma, strenuous activity or impaired host defenses may increase susceptibility, while bacterial adhesion and immune evasion support infection. Prior injury is not required.",
+          "optionExplanations": {
+            "A": "Explains bacterial muscle infection and abscess formation.",
+            "B": "Contiguous spread is not obligatory.",
+            "C": "Suggests dermatomyositis.",
+            "D": "Dermatophytes usually involve keratinized tissue.",
+            "E": "Does not explain culture-positive abscess."
+          },
+          "takeaway": "Pyomyositis commonly involves hematogenous S. aureus infection.",
+          "hint": "Consider how circulating bacteria establish infection in muscle.",
+          "recognition": "Pyomyositis commonly involves hematogenous S. aureus infection."
+        },
+        {
+          "id": 184,
+          "topic": "Rosacea",
+          "difficulty": "Hard",
+          "stem": "A 39-year-old woman presents with recurrent facial erythema and scattered inflammatory papules involving her cheeks, nose, and forehead. Symptoms become particularly pronounced following heat and sunlight exposure. Examination reveals superficial telangiectasias without significant comedone formation. Molecular analysis of affected skin demonstrates increased innate immune signaling and abnormal processing of an antimicrobial peptide into fragments with enhanced inflammatory and angiogenic activity. Which alteration in cutaneous innate immune regulation most directly connects these findings with persistent vascular and inflammatory manifestations?",
+          "options": [
+            "Autoantibodies against type VII collagen",
+            "Reduced sebum production as defining mechanism",
+            "Excessive tyrosinase activity",
+            "Increased TLR2-associated signaling and kallikrein-mediated generation of inflammatory cathelicidin fragments",
+            "Complete suppression of vascular responsiveness"
+          ],
+          "answer": "D",
+          "explanation": "Rosacea involves interacting innate immune and neurovascular pathways. Increased TLR2 and kallikrein 5 activity can alter cathelicidin processing, generating LL-37-associated peptides that promote inflammation and angiogenesis. This is a contributing mechanism, not the sole cause.",
+          "optionExplanations": {
+            "A": "Type VII defects cause specific blistering disorders.",
+            "B": "Not the defining mechanism.",
+            "C": "Regulates pigmentation.",
+            "D": "Altered cathelicidin processing can contribute to disease.",
+            "E": "Vascular responsiveness is dysregulated rather than absent."
+          },
+          "takeaway": "Rosacea involves innate immune and neurovascular dysregulation.",
+          "hint": "Identify the protease involved in antimicrobial peptide processing.",
+          "recognition": "Rosacea involves innate immune and neurovascular dysregulation."
+        },
+        {
+          "id": 185,
+          "topic": "Biceps supination",
+          "difficulty": "Hard",
+          "stem": "A 31-year-old man develops weakness of elbow flexion following a penetrating injury near the proximal anterior arm. Examination demonstrates marked weakness of forearm supination when the elbow is flexed. However, when the elbow is extended, he retains a greater proportion of normal supination strength. Imaging confirms preservation of posterior forearm musculature. Which relationship between muscle attachment, joint position and mechanical advantage of available supinator muscles explains the difference in strength between these testing positions?",
+          "options": [
+            "Brachialis generates maximal supination torque during flexion",
+            "Pronator teres becomes principal supinator during extension",
+            "Biceps contributes substantial supination torque during elbow flexion while supinator remains independently functional",
+            "Triceps directly rotates radial head",
+            "Supination depends exclusively on intrinsic hand muscles"
+          ],
+          "answer": "C",
+          "explanation": "Biceps inserts onto the radial tuberosity and is a powerful supinator particularly with elbow flexion. The supinator wraps around proximal radius and remains functional through deep radial nerve innervation, preserving some supination.",
+          "optionExplanations": {
+            "A": "Brachialis inserts on ulna and flexes elbow.",
+            "B": "Pronator teres pronates.",
+            "C": "These muscles contribute differently to supination torque.",
+            "D": "Triceps extends elbow.",
+            "E": "Intrinsic muscles do not produce principal forearm rotation."
+          },
+          "takeaway": "Biceps is a powerful supinator with the elbow flexed.",
+          "hint": "Consider attachment to the radius.",
+          "recognition": "Biceps is a powerful supinator with the elbow flexed."
+        },
+        {
+          "id": 186,
+          "topic": "Lumbar spinal stenosis",
+          "difficulty": "Hard",
+          "stem": "A 72-year-old man presents with persistent lumbar pain radiating into both lower extremities during walking. Symptoms worsen when standing upright but improve when sitting or leaning forward over a shopping cart. MRI demonstrates degeneration of facet joints, intervertebral discs, and a posterior ligamentous structure connecting adjacent vertebral laminae. Dynamic imaging reveals further vertebral canal narrowing during spinal extension. Which combination of positional changes in ligament geometry and posterior vertebral structures explains reversible worsening of neural compression during extension?",
+          "options": [
+            "Increased canal dimensions during extension",
+            "Buckling of ligamentum flavum and approximation of posterior elements during extension",
+            "Increased foraminal area during facet approximation",
+            "Complete unloading of posterior ligaments during flexion",
+            "Isolated anterior longitudinal ligament rupture"
+          ],
+          "answer": "B",
+          "explanation": "Extension approximates posterior vertebral elements and can cause ligamentum flavum to buckle inward. Degenerative facets and discs further narrow canal and foramina. Flexion often increases available neural space.",
+          "optionExplanations": {
+            "A": "Extension typically narrows the canal.",
+            "B": "Posterior element approximation and ligament buckling drive dynamic stenosis.",
+            "C": "Facet approximation generally decreases foraminal space.",
+            "D": "Ligamentum flavum elongates during flexion.",
+            "E": "Does not explain degenerative dynamic narrowing."
+          },
+          "takeaway": "Neurogenic claudication worsens with extension and improves with flexion.",
+          "hint": "Consider the distance between adjacent laminae.",
+          "recognition": "Neurogenic claudication worsens with extension and improves with flexion."
+        },
+        {
+          "id": 187,
+          "topic": "Primary systemic carnitine deficiency",
+          "difficulty": "Hard",
+          "stem": "A 19-year-old woman presents with progressive proximal muscle weakness, exercise intolerance, and recurrent elevations in creatine kinase. Muscle biopsy demonstrates abnormal accumulation of lipid droplets within skeletal muscle fibers. Biochemical evaluation reveals reduced free carnitine in plasma and skeletal muscle despite adequate nutritional intake. Genetic testing identifies impaired function of a transporter responsible for cellular uptake and renal conservation of this molecule. Which consequence of reduced intracellular carnitine explains inability to maintain ATP production during prolonged periods of increased skeletal muscle demand?",
+          "options": [
+            "Inability to mobilize cytosolic glycogen",
+            "Failure of lysosomal glycogen degradation",
+            "Reduced conversion of glucose to pyruvate",
+            "Impaired ketone utilization exclusively in liver",
+            "Reduced mitochondrial transport of long-chain fatty acyl groups for β-oxidation"
+          ],
+          "answer": "E",
+          "explanation": "SLC22A5 encodes OCTN2, which mediates carnitine uptake and renal conservation. Carnitine deficiency impairs the shuttle required for long-chain fatty acid oxidation, limiting energy during fasting or prolonged activity and causing lipid accumulation.",
+          "optionExplanations": {
+            "A": "McArdle disease mechanism.",
+            "B": "Pompe disease mechanism.",
+            "C": "Glycolysis is not directly blocked.",
+            "D": "Does not identify the carnitine shuttle defect.",
+            "E": "Reduced carnitine impairs long-chain fatty acid transport."
+          },
+          "takeaway": "OCTN2 dysfunction causes systemic carnitine deficiency.",
+          "hint": "Trace transport across the inner mitochondrial membrane.",
+          "recognition": "OCTN2 dysfunction causes systemic carnitine deficiency."
+        },
+        {
+          "id": 188,
+          "topic": "Schwannoma versus neurofibroma",
+          "difficulty": "Hard",
+          "stem": "A 44-year-old man presents with progressive enlargement of a previously painless mass near the posterior aspect of his knee. MRI demonstrates a well-circumscribed lesion arising in close association with a peripheral nerve. During surgery, the mass can be separated from most adjacent fascicles without sacrificing the entire nerve. Histology reveals alternating hypercellular and hypocellular regions, with orderly alignment of nuclei surrounding relatively acellular zones. Which relationship between the neoplastic population and underlying nerve fascicles explains why this lesion can often be removed more readily than a neurofibroma?",
+          "options": [
+            "Schwannomas diffusely incorporate most nerve fascicles",
+            "Neurofibromas originate from skeletal muscle precursors",
+            "Schwannomas produce malignant osteoid",
+            "Schwannomas are typically encapsulated eccentric lesions displacing rather than diffusely incorporating fascicles",
+            "Schwannomas originate from endothelial cells"
+          ],
+          "answer": "D",
+          "explanation": "Schwannomas typically arise eccentrically and displace fascicles, allowing nerve-sparing excision in selected cases. Antoni A and B regions and Verocay bodies support the diagnosis. Neurofibromas more commonly incorporate traversing nerve fibers.",
+          "optionExplanations": {
+            "A": "More characteristic of neurofibromas.",
+            "B": "Neurofibromas are nerve sheath tumors.",
+            "C": "Malignant osteoid defines osteosarcoma.",
+            "D": "Encapsulation and eccentric growth explain surgical separation.",
+            "E": "Schwannomas derive from Schwann cells."
+          },
+          "takeaway": "Schwannomas typically displace fascicles, whereas neurofibromas incorporate them.",
+          "hint": "Contrast displacement with incorporation of nerve fibers.",
+          "recognition": "Schwannomas typically displace fascicles, whereas neurofibromas incorporate them."
+        },
+        {
+          "id": 189,
+          "topic": "Lupus photosensitivity",
+          "difficulty": "Hard",
+          "stem": "A 26-year-old woman presents with persistent fatigue and recurrent painful oral ulceration. Examination reveals erythematous skin lesions that become more prominent after ultraviolet exposure. Laboratory evaluation identifies antibodies against nuclear components and reduced serum complement. Skin biopsy demonstrates inflammatory injury at the dermal–epidermal junction. Experimental studies reveal impaired clearance of cellular material released by apoptotic keratinocytes following ultraviolet exposure. Which sequence connects persistence of nuclear material with activation of autoreactive lymphocytes and subsequent inflammatory tissue injury?",
+          "options": [
+            "Impaired apoptotic debris clearance with nucleic acid sensing, type I interferon and autoreactive lymphocyte activation",
+            "Direct UV cleavage of acetylcholine receptors",
+            "Increased tolerance following extracellular DNA accumulation",
+            "Suppression of plasmacytoid dendritic cells by nuclear antigens",
+            "Increased tyrosinase activity"
+          ],
+          "answer": "A",
+          "explanation": "UV-associated keratinocyte injury releases nuclear material. Impaired debris clearance can activate innate nucleic acid sensors including TLR7/9, promote type I interferon responses, and drive autoreactive lymphocytes and immune complex-associated injury.",
+          "optionExplanations": {
+            "A": "Connects nuclear debris with innate and adaptive activation.",
+            "B": "Unrelated to lupus mechanism.",
+            "C": "Persistent self-antigens may promote autoimmunity.",
+            "D": "These cells can produce type I interferon.",
+            "E": "Tyrosinase controls pigmentation."
+          },
+          "takeaway": "Impaired apoptotic debris clearance and type I interferon contribute to lupus.",
+          "hint": "Consider how nuclear debris activates innate immune sensors.",
+          "recognition": "Impaired apoptotic debris clearance and type I interferon contribute to lupus."
+        },
+        {
+          "id": 190,
+          "topic": "Bisphosphonate skeletal retention",
+          "difficulty": "Hard",
+          "stem": "A 61-year-old woman with severe osteoporosis receives an intravenous medication incorporated into mineralized bone that remains detectable within the skeleton long after circulating concentrations decline. During subsequent episodes of remodeling, the medication continues to suppress osteoclast activity. Her physician explains that duration of biological effect cannot be predicted solely from plasma elimination half-life. Which interaction between chemical structure, hydroxyapatite binding and osteoclast-mediated mineral dissolution explains its prolonged skeletal activity?",
+          "options": [
+            "Permanent covalent binding to plasma albumin",
+            "Storage in muscle glycogen",
+            "Hydroxyapatite binding via phosphonate groups with release and osteoclast uptake during resorption",
+            "Irreversible binding to circulating RANKL",
+            "Immediate elimination of activity after plasma clearance"
+          ],
+          "answer": "C",
+          "explanation": "The P–C–P backbone resists enzymatic breakdown, and phosphonate groups confer affinity for bone mineral. Resorption releases bound drug for osteoclast uptake, allowing effects to persist beyond plasma clearance.",
+          "optionExplanations": {
+            "A": "Does not explain skeletal retention.",
+            "B": "Not stored within glycogen.",
+            "C": "Bone binding and resorption-associated uptake explain prolonged action.",
+            "D": "Denosumab neutralizes RANKL.",
+            "E": "Skeletal retention extends activity."
+          },
+          "takeaway": "Bisphosphonates persist within mineralized bone.",
+          "hint": "Distinguish plasma elimination from bone retention.",
+          "recognition": "Bisphosphonates persist within mineralized bone."
+        },
+        {
+          "id": 191,
+          "topic": "Recurrent median nerve injury",
+          "difficulty": "Hard",
+          "stem": "A 23-year-old man presents with persistent weakness of thumb opposition following a laceration involving the proximal thenar region. Sensation over palmar surfaces of lateral digits remains intact. Examination demonstrates preserved thumb adduction and interphalangeal flexion, but he cannot effectively rotate the first metacarpal toward the remaining digits. Electromyography identifies a focal motor lesion without generalized median neuropathy. Which combination of muscular innervation and movement at the first carpometacarpal joint explains selective impairment of opposition?",
+          "options": [
+            "Ulnar innervation of adductor pollicis",
+            "Radial innervation of extensor pollicis longus",
+            "Anterior interosseous innervation of flexor pollicis longus",
+            "Superficial radial sensory innervation",
+            "Recurrent median innervation of opponens pollicis controlling first metacarpal rotation"
+          ],
+          "answer": "E",
+          "explanation": "Recurrent median branch supplies opponens pollicis, abductor pollicis brevis and usually superficial FPB. Opponens rotates and flexes first metacarpal. Ulnar adductor pollicis and AIN-supplied FPL are spared.",
+          "optionExplanations": {
+            "A": "Adduction remains intact.",
+            "B": "Produces thumb extension.",
+            "C": "Thumb IP flexion remains intact.",
+            "D": "Principally sensory.",
+            "E": "Opponens dysfunction explains selective deficit."
+          },
+          "takeaway": "Recurrent median branch injury impairs opposition while sparing cutaneous sensation.",
+          "hint": "Identify the motor branch supplying thenar muscles.",
+          "recognition": "Recurrent median branch injury impairs opposition while sparing cutaneous sensation."
+        },
+        {
+          "id": 192,
+          "topic": "Hypophosphatemic myopathy",
+          "difficulty": "Hard",
+          "stem": "A 51-year-old woman presents with progressive muscle weakness and recurrent cramping. Laboratory evaluation reveals severe hypophosphatemia from an acquired renal tubular disorder. During exercise testing, skeletal muscles demonstrate premature fatigue despite adequate oxygen delivery and circulating glucose. Muscle biopsy reveals no inflammatory destruction or inherited structural protein abnormality. Which biochemical consequences of reduced intracellular phosphate availability most directly impair production of high-energy phosphate compounds and ability to sustain repeated contraction?",
+          "options": [
+            "Increased ATP synthesis with phosphate depletion",
+            "Autoimmune receptor destruction",
+            "Reduced ATP and phosphocreatine availability compromising cross-bridge cycling and ion transport",
+            "Increased actin–myosin force due to severe phosphate depletion",
+            "Selective inhibition of collagen hydroxylation"
+          ],
+          "answer": "C",
+          "explanation": "Severe phosphate depletion can compromise ATP production and high-energy phosphate stores. Cross-bridge cycling, calcium reuptake and ion gradient maintenance depend on ATP, so depletion can cause weakness and sometimes rhabdomyolysis.",
+          "optionExplanations": {
+            "A": "Phosphate is a substrate for ATP synthesis.",
+            "B": "Does not explain biochemical findings.",
+            "C": "Energy depletion compromises contraction and recovery.",
+            "D": "Severe ATP depletion impairs function.",
+            "E": "Not the primary muscle mechanism."
+          },
+          "takeaway": "Severe hypophosphatemia can deplete muscle high-energy phosphate stores.",
+          "hint": "Identify a substrate incorporated into ATP.",
+          "recognition": "Severe hypophosphatemia can deplete muscle high-energy phosphate stores."
+        },
+        {
+          "id": 193,
+          "topic": "Osteosarcoma histology",
+          "difficulty": "Hard",
+          "stem": "A 17-year-old boy presents with worsening pain and swelling involving the distal femur. Imaging reveals a destructive metaphyseal lesion extending into surrounding soft tissues. Histology demonstrates malignant cells directly producing irregular deposits of immature bone matrix. Molecular analysis reveals disruption of genomic surveillance and cell-cycle pathways. Despite aggressive proliferation, neoplastic cells retain the ability to synthesize a characteristic extracellular matrix component. Which histological distinction establishes an osteogenic malignancy rather than a sarcoma containing only reactive bone produced by surrounding nonneoplastic cells?",
+          "options": [
+            "Direct production of osteoid by malignant cells",
+            "Any reactive bone within a malignant soft tissue tumor",
+            "Mature cartilage without osteoid",
+            "Multinucleated giant cells alone",
+            "Periosteal reaction without malignant matrix production"
+          ],
+          "answer": "A",
+          "explanation": "Osteosarcoma is defined by osteoid or bone produced directly by malignant mesenchymal cells. Reactive bone can accompany other tumors and does not by itself establish osteogenic differentiation.",
+          "optionExplanations": {
+            "A": "This is the defining morphological criterion.",
+            "B": "Reactive bone is nonspecific.",
+            "C": "Suggests chondrogenic differentiation.",
+            "D": "Giant cells occur in many lesions.",
+            "E": "Periosteal reaction is nonspecific."
+          },
+          "takeaway": "Malignant osteoid production defines osteosarcoma.",
+          "hint": "Identify which population produces the matrix.",
+          "recognition": "Malignant osteoid production defines osteosarcoma."
+        },
+        {
+          "id": 194,
+          "topic": "Lichen planus",
+          "difficulty": "Hard",
+          "stem": "A 34-year-old woman presents with intensely pruritic violaceous papules involving flexor surfaces of her wrists and ankles. Examination reveals fine white markings over lesions and similar abnormalities of oral mucosa. Histology demonstrates a dense lymphocytic band adjacent to the dermal–epidermal junction, irregular epidermal architecture and apoptotic basal keratinocytes. Unlike autoimmune blistering disorders involving antibodies against adhesion proteins, this condition involves direct inflammatory injury to basal epidermal cells. Which immune effector mechanism accounts for localization of keratinocyte death?",
+          "options": [
+            "IgG disruption of desmoglein 3",
+            "Complement-mediated hemidesmosome destruction",
+            "Granular IgA deposition in dermal papillae",
+            "Cytotoxic T-cell-mediated basal keratinocyte injury",
+            "Toxin cleavage of desmoglein 1"
+          ],
+          "answer": "D",
+          "explanation": "Lichen planus is an interface dermatitis involving CD8-positive T-cell-mediated apoptosis of basal keratinocytes. Band-like infiltrates, sawtooth architecture and Civatte bodies are characteristic.",
+          "optionExplanations": {
+            "A": "Pemphigus vulgaris mechanism.",
+            "B": "Bullous pemphigoid mechanism.",
+            "C": "Dermatitis herpetiformis mechanism.",
+            "D": "Cytotoxic lymphocytes target basal cells.",
+            "E": "Staphylococcal exfoliative toxin mechanism."
+          },
+          "takeaway": "Lichen planus involves cytotoxic T-cell-mediated interface injury.",
+          "hint": "Identify the effector that induces individual keratinocyte apoptosis.",
+          "recognition": "Lichen planus involves cytotoxic T-cell-mediated interface injury."
+        },
+        {
+          "id": 195,
+          "topic": "JAK inhibitors",
+          "difficulty": "Hard",
+          "stem": "A 42-year-old man with inflammatory arthritis develops recurrent bacterial infections after starting a medication interfering with intracellular signaling downstream of several cytokine receptors. Laboratory studies demonstrate reduced phosphorylation of transcription factors normally activated after cytokine binding, despite preserved ligand binding to extracellular receptor domains. His physician explains that affected receptors lack intrinsic catalytic activity and depend on associated intracellular enzymes. Which normal sequence of protein activation, receptor phosphorylation and nuclear transcription is disrupted?",
+          "options": [
+            "Extracellular cytokine inhibition by hydroxyapatite binding",
+            "Inhibition of receptor-associated Janus kinases reducing STAT phosphorylation and transcription",
+            "Permanent blockade of all cytokine receptors",
+            "Direct antibody neutralization of TNF",
+            "Competitive inhibition of acetylcholine receptors"
+          ],
+          "answer": "B",
+          "explanation": "Many cytokine receptors associate with JAKs. Ligand binding activates JAKs, receptor phosphorylation, STAT recruitment and phosphorylation, followed by STAT dimerization and nuclear transcription. JAK inhibitors interrupt these intracellular events.",
+          "optionExplanations": {
+            "A": "Bone binding is associated with bisphosphonates.",
+            "B": "JAK blockade reduces STAT signaling.",
+            "C": "Does not eliminate all receptors.",
+            "D": "TNF inhibitors use a distinct mechanism.",
+            "E": "Concerns neuromuscular transmission."
+          },
+          "takeaway": "JAK inhibitors interrupt cytokine signaling upstream of STAT transcription.",
+          "hint": "Identify kinases associated with receptors lacking catalytic domains.",
+          "recognition": "JAK inhibitors interrupt cytokine signaling upstream of STAT transcription."
+        },
+        {
+          "id": 196,
+          "topic": "Navicular stress fracture",
+          "difficulty": "Hard",
+          "stem": "A 29-year-old woman develops persistent medial foot pain after increasing running intensity. Examination demonstrates focal tenderness over the navicular and discomfort during movements requiring medial longitudinal arch stabilization. Imaging reveals a stress injury involving the central navicular despite preservation of surrounding tendons. Her physician explains that this region experiences repetitive compressive and shear forces during weight-bearing and may receive relatively limited blood flow. Which interaction between regional vascular anatomy and force transmission contributes to delayed fracture healing?",
+          "options": [
+            "Relatively limited central vascularity with concentrated repetitive compressive and shear loading",
+            "Central hypervascularity causing excess bone formation",
+            "Isolated Achilles rupture without bone loading",
+            "Absence of all navicular blood supply",
+            "Excessive navicular mobility unrelated to weight-bearing"
+          ],
+          "answer": "A",
+          "explanation": "The navicular transmits load from talus to medial midfoot. Concentrated repetitive stress may exceed repair capacity. Relatively limited and anatomically variable central perfusion can contribute to delayed union.",
+          "optionExplanations": {
+            "A": "Mechanical stress and regional vascularity increase risk.",
+            "B": "Does not explain vulnerability.",
+            "C": "Distinct injury.",
+            "D": "The navicular is not wholly avascular.",
+            "E": "Weight-bearing force transmission is important."
+          },
+          "takeaway": "Navicular stress fractures have elevated healing complication risk.",
+          "hint": "Combine regional perfusion and repetitive loading.",
+          "recognition": "Navicular stress fractures have elevated healing complication risk."
+        },
+        {
+          "id": 197,
+          "topic": "Muscle architecture",
+          "difficulty": "Hard",
+          "stem": "A 68-year-old man develops progressive weakness of his lower extremities following prolonged hospitalization. Testing demonstrates substantial reduction in maximal muscle force despite preserved individual action potentials. Microscopic analysis reveals reduced physiological cross-sectional area of affected muscles without proportional reduction in fiber length. The patient retains relatively normal joint excursion but struggles with activities requiring high force. Which relationship between sarcomeres arranged in series and parallel explains disproportionate loss of maximal force relative to shortening capacity?",
+          "options": [
+            "Serial sarcomeres primarily increase isometric force",
+            "Parallel sarcomeres increase force while serial sarcomeres contribute to shortening distance and velocity",
+            "Fiber length exclusively determines force",
+            "Cross-sectional area is unrelated to force",
+            "Reduced parallel units necessarily eliminate joint movement"
+          ],
+          "answer": "B",
+          "explanation": "Parallel contractile units contribute additive force, making physiological cross-sectional area a major determinant of maximal force. Serial units contribute additive excursion and absolute shortening velocity. Reduced cross-sectional area with preserved length disproportionately impairs force.",
+          "optionExplanations": {
+            "A": "Series arrangement affects excursion and velocity.",
+            "B": "Distinct mechanical contributions explain the findings.",
+            "C": "Force depends importantly on cross-section.",
+            "D": "Cross-section strongly influences force.",
+            "E": "Movement can persist despite reduced force."
+          },
+          "takeaway": "Parallel sarcomeres increase force; serial sarcomeres increase shortening capacity.",
+          "hint": "Compare units arranged side by side versus end to end.",
+          "recognition": "Parallel sarcomeres increase force; serial sarcomeres increase shortening capacity."
+        },
+        {
+          "id": 198,
+          "topic": "Juvenile Paget disease",
+          "difficulty": "Hard",
+          "stem": "A 12-year-old girl presents with recurrent fractures, progressive skeletal deformities, and early loss of several teeth. Laboratory evaluation reveals markedly elevated alkaline phosphatase and increased markers of bone formation and resorption. Imaging demonstrates expansion of multiple bones with abnormal internal architecture. Genetic testing identifies a loss-of-function mutation affecting a circulating protein that normally binds an osteoclast differentiation factor and prevents receptor interaction. Which disruption in signaling balance between osteoblast-lineage cells and osteoclast precursors explains accelerated remodeling?",
+          "options": [
+            "Increased OPG activity",
+            "Loss of RANKL production",
+            "Complete osteoblast differentiation failure",
+            "Loss of osteoprotegerin-mediated RANKL sequestration permitting excessive osteoclast activation",
+            "Reduced RANK signaling"
+          ],
+          "answer": "D",
+          "explanation": "TNFRSF11B encodes osteoprotegerin, a soluble decoy receptor for RANKL. Loss allows excessive osteoclastogenesis and coupled formation of abnormal high-turnover bone. This can cause juvenile Paget disease, distinct from conventional adult Paget disease.",
+          "optionExplanations": {
+            "A": "Would suppress resorption.",
+            "B": "Would reduce osteoclast differentiation.",
+            "C": "Does not explain elevated formation.",
+            "D": "Loss of decoy receptor increases RANKL signaling.",
+            "E": "Would decrease osteoclastogenesis."
+          },
+          "takeaway": "OPG deficiency can cause juvenile Paget disease.",
+          "hint": "Identify the soluble receptor competing with RANK for RANKL.",
+          "recognition": "OPG deficiency can cause juvenile Paget disease."
+        },
+        {
+          "id": 199,
+          "topic": "Seborrheic dermatitis",
+          "difficulty": "Hard",
+          "stem": "A 35-year-old man presents with extensive erythematous scaling involving scalp, eyebrows, nasolabial folds, and central chest. Symptoms worsen following initiation of immunosuppressive therapy. Microscopy identifies a lipid-dependent yeast also commonly present on healthy skin. Affected areas correspond to regions containing abundant sebaceous glands. Which interaction between microbial lipid metabolism, cutaneous secretions and host inflammation explains why proliferation of this normally commensal organism can contribute to disease in these locations?",
+          "options": [
+            "Autoimmune destruction of sebaceous glands",
+            "Direct dermatophyte invasion of muscle",
+            "Complete absence of skin microorganisms",
+            "Melanocyte-directed cytotoxicity",
+            "Malassezia lipid metabolism generating products that contribute to barrier dysfunction and inflammation"
+          ],
+          "answer": "E",
+          "explanation": "Seborrheic dermatitis involves interactions among Malassezia, sebum, barrier function and host inflammation. Yeast metabolism of lipids can produce free fatty acids that irritate susceptible skin, explaining the typical sebum-rich distribution.",
+          "optionExplanations": {
+            "A": "Not the defining mechanism.",
+            "B": "Dermatophytes generally infect keratinized tissues.",
+            "C": "Malassezia is a normal commensal.",
+            "D": "Vitiligo mechanism.",
+            "E": "Microbial metabolites and host susceptibility contribute."
+          },
+          "takeaway": "Seborrheic dermatitis is associated with Malassezia and sebaceous regions.",
+          "hint": "Consider why a lipid-dependent organism favors sebum-rich areas.",
+          "recognition": "Seborrheic dermatitis is associated with Malassezia and sebaceous regions."
+        },
+        {
+          "id": 200,
+          "topic": "Greater trochanteric pain syndrome",
+          "difficulty": "Hard",
+          "stem": "A 46-year-old woman presents with persistent lateral hip pain worsening with stairs, single-leg stance, and lying on the affected side. Examination reveals focal greater trochanter tenderness and pain during resisted hip abduction. MRI demonstrates degenerative changes of tendons inserting onto the lateral proximal femur, with inflammation of adjacent bursae. Lumbar imaging reveals no significant nerve root compression. Which relationship between hip abductor force, tendon insertion geometry and compression against the greater trochanter explains combined tensile and compressive loading?",
+          "options": [
+            "Exclusive tensile loading of adductors at lesser trochanter",
+            "Absence of compression during single-leg stance",
+            "Abductor tensile loading combined with compression of gluteal tendons against greater trochanter",
+            "Isolated intra-articular inflammation",
+            "Achilles tendon compression during hip adduction"
+          ],
+          "answer": "C",
+          "explanation": "Gluteus medius and minimus generate tensile force to stabilize the pelvis during single-leg stance. Tendons can also be compressed against the greater trochanter, especially in adduction and sustained positions. Combined loading contributes to tendinopathy and lateral hip pain.",
+          "optionExplanations": {
+            "A": "Gluteal tendons attach around greater trochanter.",
+            "B": "Single-leg stance loads abductors.",
+            "C": "Combined tensile and compressive forces can drive maladaptive remodeling.",
+            "D": "Findings localize to periarticular structures.",
+            "E": "Achilles is unrelated."
+          },
+          "takeaway": "Greater trochanteric pain commonly involves gluteal tendinopathy with or without bursitis.",
+          "hint": "Consider tension and compression acting on tendons near a bony prominence.",
+          "recognition": "Greater trochanteric pain commonly involves gluteal tendinopathy with or without bursitis."
+        }
+      ]
     }
   }
 };
