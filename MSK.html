@@ -65,6 +65,7 @@
       'MSK-Skin Drug Hub':'weeks/msk-drug-hub/index.html',
       'MSK-Skin Pathology Hub':'weeks/msk-pathology-hub/index.html',
       'MSK-Skin CBL':'weeks/msk-cbl/index.html',
+      'MSK-Skin Practice Vignettes':'weeks/msk-practice-vignettes/index.html',
       'MSK-Skin Review the Module':'review/msk-review-center.html',
       'Review the Module':'review/msk-review-center.html'
     };
@@ -440,6 +441,33 @@
       }
       const w13=document.querySelector('[data-name="MSK-Skin Week 13"] .active-desc');
       if(w13)w13.textContent='Explore skin disorders, spinal anatomy, and neural foundations with lecture companions and review resources.';
+      // MSK vignette library: activate the existing card, or clone a matching module card if absent.
+      let vignette=[...document.querySelectorAll('a.week-card,button.week-card,[data-name]')].find(el=>/vignette/i.test((el.getAttribute('data-name')||'')+' '+(el.querySelector('h3')?.textContent||'')));
+      if(!vignette){
+        const ref=document.querySelector('[data-name="MSK-Skin CBL"]');
+        if(ref){vignette=ref.cloneNode(true);vignette.removeAttribute('id');ref.insertAdjacentElement('afterend',vignette);}
+      }
+      if(vignette){
+        if(vignette.tagName!=='A'){
+          const link=document.createElement('a');
+          for(const attr of vignette.attributes)link.setAttribute(attr.name,attr.value);
+          link.innerHTML=vignette.innerHTML;vignette.replaceWith(link);vignette=link;
+        }
+        vignette.setAttribute('data-name','MSK-Skin Practice Vignettes');
+        vignette.setAttribute('href','weeks/msk-practice-vignettes/index.html');
+        vignette.setAttribute('aria-label','Open MSK-Skin Practice Vignette Questions');
+        vignette.classList.remove('placeholder','locked-card');
+        vignette.classList.add('active-card');
+        vignette.style.pointerEvents='auto';
+        vignette.removeAttribute('onclick');vignette.onclick=null;
+        vignette.querySelectorAll('.locked-badge').forEach(el=>el.remove());
+        const vh=vignette.querySelector('h3');
+        if(vh){
+          vh.textContent='MSK-Skin Practice Vignette Questions';
+          vignette.querySelectorAll('.active-desc,.active-footer,.desc').forEach(el=>el.remove());
+          vh.insertAdjacentHTML('afterend','<p class="active-desc">500 planned hard clinical vignettes across Weeks 13–20. 20 mixed sets of 25 questions with advanced explanations.</p><div class="active-footer"><div class="active-tags"><span class="active-tag">500 Questions</span><span class="active-tag">20 Quizzes</span><span class="active-tag">Hard</span></div><div class="active-arrow">→</div></div>');
+        }
+      }
       wireReviewModule();
       ensureModuleHubBack();
       ensureLeaderboardButton();
