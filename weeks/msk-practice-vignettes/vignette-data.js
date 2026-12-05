@@ -3150,6 +3150,636 @@ window.MSK_VIGNETTE_BANK = {
           "recognition": "Pressure injury may extend much deeper than initially visible."
         }
       ]
+    },
+    "6": {
+      "title": "Practice Quiz 6",
+      "questions": [
+        {
+          "id": 126,
+          "topic": "Rotator cuff and biceps pulley",
+          "difficulty": "Hard",
+          "stem": "A 34-year-old man presents with persistent shoulder pain following a fall onto the lateral aspect of his upper extremity. Examination reveals weakness during internal rotation of the humerus, particularly when he attempts to lift the dorsum of his hand away from his lower back. External rotation and initiation of abduction remain intact. MRI demonstrates disruption of a tendon inserting onto the lesser tubercle of the humerus, accompanied by medial displacement of the long head of the biceps tendon from its normal position. Which anatomical relationship between the injured tendon and the structures stabilizing the biceps tendon explains the associated instability?",
+          "options": [
+            "Supraspinatus forms the inferior boundary of the groove",
+            "Transverse humeral ligament originates exclusively from infraspinatus",
+            "Upper subscapularis fibers contribute to the biceps reflection pulley",
+            "Teres major anchors the biceps to the glenoid",
+            "Posterior capsule directly stabilizes the tendon within the groove"
+          ],
+          "answer": "C",
+          "explanation": "Superior subscapularis fibers cooperate with the superior glenohumeral and coracohumeral ligaments and adjacent supraspinatus fibers to form the biceps reflection pulley. Disruption permits medial biceps subluxation.",
+          "optionExplanations": {
+            "A": "Supraspinatus contributes to the pulley but does not form the inferior groove boundary.",
+            "B": "Infraspinatus does not exclusively form this structure.",
+            "C": "The superior subscapularis is an important pulley component.",
+            "D": "Teres major inserts on the medial lip of the groove.",
+            "E": "Posterior capsule is not the principal pulley restraint."
+          },
+          "takeaway": "Subscapularis tears may destabilize the long-head biceps tendon.",
+          "hint": "Identify the cuff tendon inserting on the lesser tubercle.",
+          "recognition": "Subscapularis tears may destabilize the long-head biceps tendon."
+        },
+        {
+          "id": 127,
+          "topic": "Metabolic myopathies — Pompe disease",
+          "difficulty": "Hard",
+          "stem": "A 12-year-old girl presents with progressive difficulty walking and climbing stairs. Examination reveals proximal muscle weakness, and cardiac evaluation demonstrates hypertrophic cardiomyopathy. Muscle biopsy reveals numerous enlarged intracellular compartments containing periodic acid–Schiff-positive material. Unlike patients with defects of cytosolic glycogen breakdown, her skeletal muscle retains the ability to produce lactate during brief exercise. Electron microscopy demonstrates that the accumulated material is enclosed within membrane-bound organelles. Which intracellular metabolic pathway is impaired, and how does its disruption contribute to progressive deterioration of both skeletal and cardiac muscle?",
+          "options": [
+            "Lysosomal acid α-glucosidase activity",
+            "Cytosolic muscle glycogen phosphorylase activity",
+            "Phosphofructokinase-mediated glycolysis",
+            "Hepatic glucose-6-phosphatase activity",
+            "Mitochondrial carnitine transport"
+          ],
+          "answer": "A",
+          "explanation": "Acid α-glucosidase deficiency causes lysosomal glycogen accumulation, disrupting cellular architecture and autophagic processing. Cytosolic glycogenolysis remains relatively functional.",
+          "optionExplanations": {
+            "A": "Lysosomal glycogen accumulation explains the organelle-bound deposits.",
+            "B": "McArdle disease impairs cytosolic glycogenolysis.",
+            "C": "Tarui disease impairs glycolysis.",
+            "D": "Von Gierke disease impairs hepatic glucose release.",
+            "E": "Carnitine disorders impair fatty acid oxidation."
+          },
+          "takeaway": "Pompe disease is a lysosomal glycogen storage disorder.",
+          "hint": "Identify the compartment containing the accumulated glycogen.",
+          "recognition": "Pompe disease is a lysosomal glycogen storage disorder."
+        },
+        {
+          "id": 128,
+          "topic": "Crystal arthropathy — tissue fixation",
+          "difficulty": "Hard",
+          "stem": "A 58-year-old woman presents with a slowly enlarging mass involving the distal phalanx of her index finger. She reports intermittent drainage of thick, chalk-like material from the overlying skin. Histological examination demonstrates deposits surrounded by macrophages, multinucleated giant cells, and fibrous connective tissue. Routine formalin-fixed sections contain elongated empty spaces within the deposits, whereas a separately preserved specimen demonstrates abundant crystalline material. Which physicochemical property of the deposited substance explains the discrepancy between the two histological preparations?",
+          "options": [
+            "CPPD undergoes rapid enzymatic degradation in formalin",
+            "Cholesterol crystals are destroyed by ultraviolet exposure",
+            "Hydroxyapatite dissolves exclusively in alcohol",
+            "Monosodium urate dissolves in aqueous formalin-based fixatives",
+            "Calcium oxalate is degraded by lysosomal enzymes during fixation"
+          ],
+          "answer": "D",
+          "explanation": "Monosodium urate can dissolve during aqueous formalin fixation, leaving needle-shaped clefts surrounded by foreign-body inflammation. Alcohol fixation better preserves urate.",
+          "optionExplanations": {
+            "A": "CPPD does not explain the characteristic urate fixation artifact.",
+            "B": "Ultraviolet destruction is not the relevant mechanism.",
+            "C": "This mischaracterizes hydroxyapatite preservation.",
+            "D": "Aqueous fixation can dissolve urate crystals.",
+            "E": "Oxalate is a distinct crystal disorder."
+          },
+          "takeaway": "Alcohol fixation better preserves urate crystals.",
+          "hint": "Consider crystal solubility in the fixative.",
+          "recognition": "Alcohol fixation better preserves urate crystals."
+        },
+        {
+          "id": 129,
+          "topic": "Dystrophic epidermolysis bullosa",
+          "difficulty": "Hard",
+          "stem": "A 16-year-old boy presents with recurrent blister formation over his hands and feet following relatively minor mechanical trauma. Several lesions heal with scarring and the development of small white papules. Electron microscopy demonstrates separation beneath the lamina densa of the epidermal basement membrane. Genetic analysis reveals a pathogenic variant affecting a collagen protein that normally forms specialized extracellular structures extending into the papillary dermis. Which structural connection is impaired, and why does disruption at this particular level increase the likelihood of permanent scarring?",
+          "options": [
+            "Type IV collagen connecting adjacent basal cells",
+            "Desmoglein 3 intercellular adhesion",
+            "Keratin 5 and 14 intermediate filaments",
+            "BP180 hemidesmosomal adhesion",
+            "Type VII collagen anchoring fibrils securing basement membrane to dermis"
+          ],
+          "answer": "E",
+          "explanation": "COL7A1 variants disrupt type VII collagen anchoring fibrils, producing sublamina-densa cleavage. Deeper tissue injury increases fibrosis, scarring and milia formation.",
+          "optionExplanations": {
+            "A": "Type IV forms basement membrane networks.",
+            "B": "Desmoglein 3 is a desmosomal protein.",
+            "C": "K5 and K14 defects cause epidermolysis bullosa simplex.",
+            "D": "BP180 supports hemidesmosomal adhesion.",
+            "E": "Type VII collagen anchors the basement membrane to dermis."
+          },
+          "takeaway": "Dystrophic epidermolysis bullosa involves type VII collagen.",
+          "hint": "Identify the collagen associated with sublamina-densa cleavage.",
+          "recognition": "Dystrophic epidermolysis bullosa involves type VII collagen."
+        },
+        {
+          "id": 130,
+          "topic": "Leflunomide pharmacology",
+          "difficulty": "Hard",
+          "stem": "A 41-year-old woman with inflammatory arthritis begins treatment with a medication that inhibits dihydroorotate dehydrogenase. Several months later, her joint swelling and inflammatory markers have improved. Laboratory studies demonstrate that activated lymphocytes exposed to the medication exhibit reduced proliferation despite preservation of several metabolic pathways necessary for resting cellular function. Supplementation with an extracellular pyrimidine nucleoside partially reverses the inhibitory effect in cultured cells. Which difference in nucleotide utilization between activated and resting lymphocytes explains the therapeutic selectivity of this medication?",
+          "options": [
+            "Activated lymphocytes cannot perform oxidative phosphorylation",
+            "Proliferating lymphocytes depend more heavily on de novo pyrimidine synthesis",
+            "Resting lymphocytes selectively require de novo purine synthesis",
+            "Activated lymphocytes lack all pyrimidine salvage pathways",
+            "Resting lymphocytes express no DHODH"
+          ],
+          "answer": "B",
+          "explanation": "Teriflunomide inhibits mitochondrial DHODH, reducing de novo pyrimidine synthesis. Proliferating lymphocytes have high nucleotide demands; uridine supplementation can bypass the blocked pathway via salvage.",
+          "optionExplanations": {
+            "A": "Activated lymphocytes retain mitochondrial function.",
+            "B": "Higher nucleotide requirements confer relative susceptibility.",
+            "C": "This substitutes purines for pyrimidines.",
+            "D": "Salvage pathways are present but may be insufficient.",
+            "E": "Selectivity does not require absent DHODH in resting cells."
+          },
+          "takeaway": "Leflunomide limits lymphocyte proliferation through DHODH inhibition.",
+          "hint": "Consider nucleotide demand during division.",
+          "recognition": "Leflunomide limits lymphocyte proliferation through DHODH inhibition."
+        },
+        {
+          "id": 131,
+          "topic": "Guyon's canal neuropathy",
+          "difficulty": "Hard",
+          "stem": "A 43-year-old man develops progressive weakness of his right hand following prolonged occupational use of vibrating tools. Examination reveals difficulty abducting and adducting the fingers, weakness of thumb adduction, and reduced sensation over the palmar surfaces of the fourth and fifth digits. Sensation over the dorsomedial aspect of the hand remains intact, as does flexion of the distal interphalangeal joints. Electrodiagnostic testing localizes the lesion to a fibro-osseous passage near the wrist. Which anatomical branching relationship explains the preservation of dorsal cutaneous sensation despite substantial intrinsic hand weakness?",
+          "options": [
+            "Superficial radial nerve supplies dorsomedial hand",
+            "Dorsal ulnar cutaneous branch arises distal to hamate",
+            "Recurrent median nerve supplies dorsal fourth and fifth digits",
+            "Dorsal cutaneous ulnar branch arises proximal to Guyon's canal",
+            "Deep ulnar motor branch supplies dorsal sensation"
+          ],
+          "answer": "D",
+          "explanation": "The dorsal cutaneous ulnar branch arises in the distal forearm and bypasses Guyon's canal. Compression in the canal can affect intrinsic motor and palmar sensory branches while sparing dorsal sensation and forearm motor branches.",
+          "optionExplanations": {
+            "A": "Superficial radial sensation is dorsolateral.",
+            "B": "The dorsal ulnar branch originates proximal to the wrist.",
+            "C": "Recurrent median branch is motor.",
+            "D": "The dorsal branch bypasses the compression site.",
+            "E": "Deep ulnar branch primarily supplies intrinsic muscles."
+          },
+          "takeaway": "Guyon's canal neuropathy typically spares dorsal ulnar sensation.",
+          "hint": "Identify the sensory branch that leaves before the wrist.",
+          "recognition": "Guyon's canal neuropathy typically spares dorsal ulnar sensation."
+        },
+        {
+          "id": 132,
+          "topic": "Intermittent PTH therapy",
+          "difficulty": "Hard",
+          "stem": "A 67-year-old woman presents with persistent back pain and progressive loss of height. Bone mineral density testing reveals osteoporosis, and she begins treatment with a recombinant peptide administered intermittently by subcutaneous injection. Subsequent bone biopsies demonstrate increased osteoblast activity and new trabecular bone formation. Her physician explains that continuous exposure to excessive concentrations of the same hormone would instead favor skeletal resorption. Which difference in temporal regulation accounts for the contrasting effects of intermittent and sustained hormone exposure?",
+          "options": [
+            "Intermittent PTH completely eliminates osteoclast differentiation",
+            "Intermittent PTH stimulates mineral deposition by osteoclasts",
+            "Continuous PTH suppresses RANKL",
+            "Intermittent PTH permanently inhibits RANK",
+            "Intermittent PTH favors osteoblast activity and survival while sustained exposure favors resorption"
+          ],
+          "answer": "E",
+          "explanation": "Intermittent PTH creates an anabolic window promoting osteoblast activity, differentiation and survival. Sustained excess increases osteoclast-promoting signals including the RANKL-to-OPG balance, favoring resorption.",
+          "optionExplanations": {
+            "A": "Osteoclast activity is not eliminated.",
+            "B": "Osteoclasts resorb bone.",
+            "C": "Sustained PTH generally increases RANKL signaling.",
+            "D": "PTH does not permanently block RANK.",
+            "E": "The temporal pattern determines the net skeletal response."
+          },
+          "takeaway": "Intermittent PTH is anabolic; sustained excess favors resorption.",
+          "hint": "Contrast transient and continuous receptor stimulation.",
+          "recognition": "Intermittent PTH is anabolic; sustained excess favors resorption."
+        },
+        {
+          "id": 133,
+          "topic": "Reactive arthritis",
+          "difficulty": "Hard",
+          "stem": "A 23-year-old man presents with recurrent episodes of painful swelling involving his knees and ankles. He reports that symptoms began approximately three weeks after an episode of diarrhea associated with consumption of undercooked poultry. Examination reveals asymmetric lower-extremity arthritis, tenderness at the Achilles tendon insertion, and conjunctival inflammation. Synovial fluid demonstrates an elevated leukocyte count, but bacterial cultures remain negative. Which relationship between the preceding mucosal infection and subsequent immune response explains inflammatory joint disease without evidence of a replicating pathogen within the joint?",
+          "options": [
+            "Direct bacterial replication within joint",
+            "Postinfectious immune activation triggered by microbial components and host susceptibility",
+            "Monosodium urate deposition",
+            "Autoantibody destruction of acetylcholine receptors",
+            "Primary failure of cartilage proteoglycan synthesis"
+          ],
+          "answer": "B",
+          "explanation": "Reactive arthritis is a postinfectious spondyloarthritis. Microbial antigens or persistent components and dysregulated host immune responses are implicated; conventional bacterial replication in synovial fluid is not required.",
+          "optionExplanations": {
+            "A": "Describes septic arthritis.",
+            "B": "Postinfectious immunity can cause sterile joint inflammation.",
+            "C": "Describes gout.",
+            "D": "Describes myasthenia gravis.",
+            "E": "Does not explain the postinfectious syndrome."
+          },
+          "takeaway": "Reactive arthritis may follow GI or GU infection.",
+          "hint": "The initiating infection and joint inflammation occur at different sites.",
+          "recognition": "Reactive arthritis may follow GI or GU infection."
+        },
+        {
+          "id": 134,
+          "topic": "MuSK-associated myasthenia gravis",
+          "difficulty": "Hard",
+          "stem": "A 38-year-old woman develops progressive weakness of neck flexion and difficulty maintaining her head in an upright position. She also reports fluctuating dysphagia and respiratory fatigue. Serological testing does not identify antibodies against the acetylcholine receptor but demonstrates antibodies against a postsynaptic receptor tyrosine kinase. Examination of an experimental neuromuscular junction exposed to these antibodies reveals disruption of receptor clusters despite relatively preserved acetylcholine release. Which normal signaling interaction between motor neuron-derived extracellular proteins and postsynaptic muscle proteins is impaired?",
+          "options": [
+            "Agrin binding LRP4 with MuSK activation and acetylcholine receptor clustering",
+            "Acetylcholine activation of presynaptic voltage-gated calcium channels",
+            "Acetylcholinesterase-mediated calcium release from SR",
+            "Dystrophin-mediated synaptic vesicle fusion",
+            "Ryanodine receptor activation by agrin"
+          ],
+          "answer": "A",
+          "explanation": "Motor neuron-derived agrin binds LRP4, activating MuSK and organizing receptor clusters via proteins including rapsyn. MuSK autoantibodies disrupt this organization and reduce transmission efficiency.",
+          "optionExplanations": {
+            "A": "Agrin–LRP4–MuSK maintains receptor organization.",
+            "B": "Presynaptic calcium channels open with depolarization.",
+            "C": "Acetylcholinesterase terminates transmitter signaling.",
+            "D": "Dystrophin stabilizes muscle membrane.",
+            "E": "RyR mediates excitation–contraction coupling."
+          },
+          "takeaway": "MuSK antibodies disrupt postsynaptic receptor clustering.",
+          "hint": "Identify the receptor-organizing pathway.",
+          "recognition": "MuSK antibodies disrupt postsynaptic receptor clustering."
+        },
+        {
+          "id": 135,
+          "topic": "Primary aneurysmal bone cyst",
+          "difficulty": "Hard",
+          "stem": "A 19-year-old man presents with progressive pain and swelling involving the proximal tibia. Imaging demonstrates an eccentric, expansile lesion containing multiple fluid–fluid levels. Histological examination reveals blood-filled spaces separated by connective tissue septa containing fibroblasts, multinucleated giant cells, and reactive woven bone. Molecular analysis identifies a rearrangement that results in increased expression of a ubiquitin-specific protease within the spindle-cell population. Which alteration in cellular protein regulation distinguishes this primary lesion from secondary cystic changes occurring within another skeletal tumor?",
+          "options": [
+            "MDM2 amplification",
+            "EWSR1–FLI1 fusion",
+            "USP6 rearrangement increasing deubiquitinating enzyme expression",
+            "RB deletion producing malignant osteoid",
+            "EXT1 loss"
+          ],
+          "answer": "C",
+          "explanation": "Primary aneurysmal bone cysts frequently harbor USP6 rearrangements in neoplastic spindle cells, altering protein regulation and matrix-remodeling signals. Secondary cyst-like changes usually lack this rearrangement.",
+          "optionExplanations": {
+            "A": "Associated with selected liposarcomas and osteosarcomas.",
+            "B": "Typical of Ewing sarcoma.",
+            "C": "Characteristic molecular finding in primary ABC.",
+            "D": "Not characteristic of ABC.",
+            "E": "Associated with hereditary osteochondromas."
+          },
+          "takeaway": "USP6 rearrangement supports primary aneurysmal bone cyst.",
+          "hint": "Identify the enzyme regulating ubiquitin removal.",
+          "recognition": "USP6 rearrangement supports primary aneurysmal bone cyst."
+        },
+        {
+          "id": 136,
+          "topic": "Chronic lymphedema",
+          "difficulty": "Hard",
+          "stem": "A 45-year-old woman presents with persistent swelling involving the skin of her lower extremity after undergoing surgical removal of regional lymph nodes. Over several years, the affected limb becomes increasingly firm, with thickening of the epidermis and underlying connective tissue. Initially, elevation substantially reduced the swelling, but the improvement is now minimal. Tissue analysis demonstrates accumulation of interstitial proteins, chronic inflammatory cell recruitment, and increased collagen deposition. Which alteration in interstitial fluid clearance initiates the progressive transition from relatively mobile edema to irreversible tissue remodeling?",
+          "options": [
+            "Increased plasma oncotic pressure",
+            "Isolated loss of epidermal keratin",
+            "Increased lymphatic protein clearance",
+            "Reduced capillary permeability",
+            "Impaired clearance of protein-rich interstitial fluid with secondary inflammation and fibrosis"
+          ],
+          "answer": "E",
+          "explanation": "Lymphatic obstruction impairs removal of fluid and macromolecules. Persistent accumulation promotes inflammation, adipose remodeling and fibrosis, making established swelling less reversible.",
+          "optionExplanations": {
+            "A": "Higher oncotic pressure generally opposes edema.",
+            "B": "Keratin changes do not explain deep swelling.",
+            "C": "Greater clearance would reduce accumulation.",
+            "D": "Lower permeability generally limits protein accumulation.",
+            "E": "Reduced lymphatic clearance initiates remodeling."
+          },
+          "takeaway": "Chronic lymphedema progresses from fluid accumulation to fibrosis.",
+          "hint": "Consider what lymphatics remove besides water.",
+          "recognition": "Chronic lymphedema progresses from fluid accumulation to fibrosis."
+        },
+        {
+          "id": 137,
+          "topic": "Posterior cruciate ligament",
+          "difficulty": "Hard",
+          "stem": "A 25-year-old man sustains a direct blow to the anterior aspect of his proximal tibia while his knee is flexed. Examination reveals posterior displacement of the tibia relative to the femur when the knee is positioned at approximately 90 degrees of flexion. There is no significant increase in anterior tibial translation. MRI demonstrates disruption of an intra-articular ligament whose fibers normally extend between the posterior intercondylar region of the tibia and the medial femoral condyle. Which orientation and attachment of the injured ligament normally resist the translational force produced by this mechanism of trauma?",
+          "options": [
+            "Posterior tibial attachment to lateral surface of medial femoral condyle",
+            "Anterior tibial attachment to lateral femoral condyle",
+            "Medial tibial attachment to medial epicondyle",
+            "Fibular head attachment to lateral epicondyle",
+            "Patellar attachment to tibial tuberosity"
+          ],
+          "answer": "A",
+          "explanation": "The PCL connects posterior intercondylar tibia to the lateral surface of the medial femoral condyle and resists posterior tibial translation. A dashboard-type injury classically disrupts it.",
+          "optionExplanations": {
+            "A": "Correct PCL attachments.",
+            "B": "Describes ACL attachment.",
+            "C": "Describes MCL region.",
+            "D": "Describes LCL.",
+            "E": "Describes patellar ligament."
+          },
+          "takeaway": "PCL resists posterior tibial translation.",
+          "hint": "Identify the cruciate ligament opposing the described force.",
+          "recognition": "PCL resists posterior tibial translation."
+        },
+        {
+          "id": 138,
+          "topic": "Xanthoma formation",
+          "difficulty": "Hard",
+          "stem": "A 56-year-old woman presents with progressively enlarging, painless yellow plaques involving the eyelids and several firm nodules overlying the extensor tendons of her hands. Laboratory evaluation demonstrates markedly elevated low-density lipoprotein cholesterol despite normal triglyceride concentrations. Histological examination of a tendon-associated lesion reveals numerous lipid-laden macrophages distributed among collagen fibers. Genetic testing identifies impaired receptor-mediated internalization of circulating lipoproteins. Which alternative pathway of macrophage lipid uptake allows continued intracellular cholesterol accumulation despite impaired activity of the normally regulated LDL receptor pathway?",
+          "options": [
+            "Complete inhibition of macrophage lipid uptake",
+            "Triglyceride uptake exclusively via muscle lipoprotein lipase",
+            "Scavenger receptor uptake of modified LDL without normal LDL receptor feedback",
+            "Increased renal cholesterol excretion",
+            "Suppression of all cholesterol esterification"
+          ],
+          "answer": "C",
+          "explanation": "Macrophage scavenger receptors such as CD36 and SR-A internalize modified LDL without the same intracellular cholesterol feedback as conventional LDL receptors. Persistent uptake contributes to foam cells and xanthomas.",
+          "optionExplanations": {
+            "A": "Foam cells require lipid uptake.",
+            "B": "Does not explain cholesterol-rich macrophages.",
+            "C": "Modified LDL uptake bypasses conventional LDL receptor feedback.",
+            "D": "Renal excretion is not the relevant mechanism.",
+            "E": "Cholesterol ester accumulation contributes to foam cells."
+          },
+          "takeaway": "Scavenger receptors promote foam cell formation.",
+          "hint": "Identify receptors recognizing modified lipoproteins.",
+          "recognition": "Scavenger receptors promote foam cell formation."
+        },
+        {
+          "id": 139,
+          "topic": "Proximal biceps tendon rupture",
+          "difficulty": "Hard",
+          "stem": "A 68-year-old man develops acute shoulder pain and weakness after lifting a heavy object. Examination reveals an abnormal contour of the anterior arm, with distal displacement of a portion of the biceps muscle belly. Despite the visible deformity, elbow flexion and forearm supination remain possible, although strength is reduced. Imaging demonstrates rupture of a proximal tendon that normally traverses the glenohumeral joint before entering a groove in the proximal humerus. Which proximal attachment remains intact and explains preservation of substantial biceps function following this injury?",
+          "options": [
+            "Brachialis insertion on radial tuberosity",
+            "Short head of biceps origin from coracoid process",
+            "Long head of triceps origin from supraglenoid tubercle",
+            "Coracobrachialis origin from infraglenoid tubercle",
+            "Short head insertion on olecranon"
+          ],
+          "answer": "B",
+          "explanation": "The long head originates from the supraglenoid tubercle and superior labrum. The short head remains attached to the coracoid, preserving substantial elbow flexion and supination along with other muscles.",
+          "optionExplanations": {
+            "A": "Brachialis inserts on ulna.",
+            "B": "Short head attachment remains intact.",
+            "C": "Triceps long head originates infraglenoid.",
+            "D": "Coracobrachialis originates from coracoid.",
+            "E": "Biceps inserts on radial tuberosity."
+          },
+          "takeaway": "Proximal long-head rupture produces a Popeye deformity with preserved short-head function.",
+          "hint": "Distinguish the two scapular origins.",
+          "recognition": "Proximal long-head rupture produces a Popeye deformity with preserved short-head function."
+        },
+        {
+          "id": 140,
+          "topic": "Erythema nodosum",
+          "difficulty": "Hard",
+          "stem": "A 31-year-old woman presents with multiple episodes of painful subcutaneous nodules involving the anterior surfaces of her lower extremities. The lesions gradually resolve without ulceration or permanent scarring. She recently experienced respiratory symptoms and has bilateral hilar lymphadenopathy on chest imaging. Histological examination of an affected nodule demonstrates inflammatory infiltration predominantly within connective tissue septa separating lobules of subcutaneous adipose tissue, without substantial primary vascular destruction. Which anatomical distribution of inflammation distinguishes this lesion from other inflammatory disorders affecting subcutaneous fat?",
+          "options": [
+            "Lobular panniculitis with necrotizing vasculitis",
+            "Intraepidermal neutrophilic microabscesses",
+            "Inflammation restricted to pilosebaceous units",
+            "Predominantly septal panniculitis without primary vasculitis",
+            "Subepidermal blistering with linear Ig deposition"
+          ],
+          "answer": "D",
+          "explanation": "Erythema nodosum is classically septal panniculitis without primary vasculitis. Tender shin nodules resolve without ulceration or scarring and may accompany sarcoidosis.",
+          "optionExplanations": {
+            "A": "Suggests nodular vasculitis or another lobular process.",
+            "B": "Epidermal rather than subcutaneous inflammation.",
+            "C": "Folliculitis is not panniculitis.",
+            "D": "Characteristic septal distribution.",
+            "E": "Suggests autoimmune blistering disease."
+          },
+          "takeaway": "Erythema nodosum is predominantly septal panniculitis.",
+          "hint": "Locate inflammation relative to fat lobules.",
+          "recognition": "Erythema nodosum is predominantly septal panniculitis."
+        },
+        {
+          "id": 141,
+          "topic": "Paramyotonia congenita",
+          "difficulty": "Hard",
+          "stem": "A 15-year-old boy presents with recurrent muscle stiffness that becomes particularly noticeable during exposure to cold temperatures. Unlike individuals whose muscle stiffness improves with repeated contraction, his symptoms become more pronounced as he continues exercising in a cold environment. During severe episodes, stiffness is followed by transient weakness. Genetic analysis identifies a pathogenic variant affecting a voltage-gated sodium channel expressed predominantly in skeletal muscle. Electrophysiological testing demonstrates prolonged inward sodium current following membrane depolarization. Which abnormal channel behavior explains progression from repetitive muscle firing to transient failure of muscle excitation?",
+          "options": [
+            "Complete absence of skeletal muscle sodium channels",
+            "Increased chloride conductance",
+            "Impaired sodium channel inactivation causing persistent current and eventual depolarization block",
+            "Autoimmune acetylcholine receptor destruction",
+            "Reduced SR calcium reuptake exclusively"
+          ],
+          "answer": "C",
+          "explanation": "SCN4A variants can impair Nav1.4 inactivation, producing persistent inward sodium current and repetitive firing. Sustained depolarization eventually inactivates available sodium channels, causing transient inexcitability and weakness.",
+          "optionExplanations": {
+            "A": "Complete absence would impair initial excitation.",
+            "B": "Chloride conductance stabilizes membrane excitability.",
+            "C": "Persistent current explains myotonia followed by depolarization block.",
+            "D": "Describes acquired myasthenia.",
+            "E": "Delayed calcium removal does not explain this current abnormality."
+          },
+          "takeaway": "Paramyotonia worsens with cold and repeated activity.",
+          "hint": "Consider how persistent depolarization eventually blocks firing.",
+          "recognition": "Paramyotonia worsens with cold and repeated activity."
+        },
+        {
+          "id": 142,
+          "topic": "Charcot neuroarthropathy",
+          "difficulty": "Hard",
+          "stem": "A 72-year-old woman with longstanding diabetes mellitus presents with progressive deformity of her right foot. Despite substantial swelling and warmth, she reports relatively little discomfort. Imaging reveals fragmentation of several tarsal bones, disruption of normal joint alignment, and collapse of the midfoot. Neurological examination demonstrates markedly reduced protective sensation. Serial imaging reveals continued skeletal destruction despite the absence of a detectable infectious organism. Which interaction between altered sensory feedback, repetitive mechanical loading, and local inflammatory bone remodeling explains progressive destruction of the affected joints?",
+          "options": [
+            "Increased protective sensation",
+            "Obligatory bacterial destruction",
+            "Isolated glycogen breakdown failure",
+            "Loss of protective sensation with repetitive microtrauma and dysregulated inflammatory resorption",
+            "Desmosomal autoimmunity"
+          ],
+          "answer": "D",
+          "explanation": "Neuropathy permits unrecognized repetitive injury. Inflammatory signaling can enhance osteoclast-mediated bone resorption, and continued loading promotes fragmentation and collapse.",
+          "optionExplanations": {
+            "A": "Protective sensation would limit injury.",
+            "B": "Infection is not required.",
+            "C": "Does not explain joint destruction.",
+            "D": "Neuropathy, injury and inflammatory remodeling interact.",
+            "E": "Desmosomal injury produces blisters."
+          },
+          "takeaway": "Charcot neuroarthropathy combines neuropathy, trauma and abnormal bone remodeling.",
+          "hint": "Combine absent protective feedback with continued weight-bearing.",
+          "recognition": "Charcot neuroarthropathy combines neuropathy, trauma and abnormal bone remodeling."
+        },
+        {
+          "id": 143,
+          "topic": "Intrinsic hand extensor expansion",
+          "difficulty": "Hard",
+          "stem": "A 29-year-old woman presents with progressive weakness of finger extension following surgical fixation of a fracture involving the proximal forearm. During examination, she is able to extend her interphalangeal joints when the metacarpophalangeal joints are passively stabilized in slight flexion. However, she cannot independently produce normal metacarpophalangeal extension. The examiner explains that muscles outside the posterior forearm compartment can contribute to interphalangeal extension through their distal tendinous attachments. Which anatomical arrangement accounts for this preserved movement?",
+          "options": [
+            "Lumbricals insert exclusively on distal phalanges via flexor tendons",
+            "Lumbricals and interossei transmit force through extensor expansions to extend IP joints",
+            "FDP directly extends PIP joints",
+            "Thenar muscles extend DIP joints of all digits",
+            "Interossei attach exclusively to metacarpal shafts"
+          ],
+          "answer": "B",
+          "explanation": "Lumbricals and interossei pass volar to MCP axes and attach to extensor expansions, allowing MCP flexion and IP extension. Stabilizing MCP joints permits preserved intrinsic contributions to IP extension.",
+          "optionExplanations": {
+            "A": "Lumbricals insert on extensor expansions.",
+            "B": "Intrinsic muscles extend IP joints through the dorsal apparatus.",
+            "C": "FDP flexes DIP joints.",
+            "D": "Thenar muscles primarily control the thumb.",
+            "E": "Interossei attach to phalanges and extensor expansions."
+          },
+          "takeaway": "Intrinsic hand muscles flex MCP and extend IP joints.",
+          "hint": "Identify muscles acting on both MCP and IP joints.",
+          "recognition": "Intrinsic hand muscles flex MCP and extend IP joints."
+        },
+        {
+          "id": 144,
+          "topic": "Neurofibromatosis type 1",
+          "difficulty": "Hard",
+          "stem": "A 46-year-old man presents with numerous small, firm papules involving the skin of his trunk and extremities. Examination reveals several café-au-lait macules and axillary freckling. Histological evaluation of a papule demonstrates a heterogeneous population of spindle cells, fibroblasts, and mast cells within a collagenous matrix. Genetic analysis identifies loss of function of a protein that normally accelerates hydrolysis of guanosine triphosphate bound to a small intracellular signaling protein. Which downstream alteration in growth-promoting signaling explains the increased susceptibility of peripheral nerve-associated cells to tumor formation?",
+          "options": [
+            "Increased RAS GTP hydrolysis",
+            "Reduced Smoothened signaling",
+            "Suppressed BCR–ABL activity",
+            "Increased RB sequestration of E2F",
+            "Loss of neurofibromin-mediated RAS GTPase activation"
+          ],
+          "answer": "E",
+          "explanation": "Neurofibromin is a RAS GTPase-activating protein that accelerates conversion of active RAS-GTP to RAS-GDP. Loss prolongs growth-promoting MAPK and PI3K-associated signaling.",
+          "optionExplanations": {
+            "A": "Increased hydrolysis would reduce RAS activity.",
+            "B": "Hedgehog pathway mechanism.",
+            "C": "Associated with hematologic malignancies.",
+            "D": "Would restrain cell-cycle progression.",
+            "E": "Loss of negative RAS regulation promotes tumor formation."
+          },
+          "takeaway": "NF1 encodes neurofibromin; NF2 encodes merlin.",
+          "hint": "Determine what happens when a RAS GTPase-activating protein is lost.",
+          "recognition": "NF1 encodes neurofibromin; NF2 encodes merlin."
+        },
+        {
+          "id": 145,
+          "topic": "Polymyalgia rheumatica",
+          "difficulty": "Hard",
+          "stem": "A 63-year-old woman presents with progressive pain involving both shoulders and hips, particularly during the morning. She reports difficulty dressing and rising from bed because of stiffness, but formal testing demonstrates preserved muscle strength once discomfort is minimized. Serum inflammatory markers are markedly elevated, whereas creatine kinase remains normal. Imaging demonstrates inflammation involving several periarticular bursae and synovial structures without substantial evidence of primary muscle fiber destruction. Which difference in anatomical localization explains apparent muscular impairment despite absence of biochemical evidence of myofiber necrosis?",
+          "options": [
+            "Periarticular bursitis and synovial inflammation rather than primary myofiber destruction",
+            "Complement-mediated muscle capillary destruction",
+            "CD8 invasion of nonnecrotic muscle fibers",
+            "Acetylcholine receptor loss",
+            "Preferential sarcomeric myosin depletion"
+          ],
+          "answer": "A",
+          "explanation": "PMR predominantly involves periarticular inflammatory structures. Pain and stiffness limit movement despite preserved contractile strength and generally normal CK.",
+          "optionExplanations": {
+            "A": "Periarticular inflammation explains pain-limited movement.",
+            "B": "Classic dermatomyositis mechanism.",
+            "C": "Inflammatory myopathy pattern.",
+            "D": "Myasthenia gravis causes fatigable weakness.",
+            "E": "May occur in critical illness myopathy."
+          },
+          "takeaway": "PMR produces girdle stiffness with normal CK; consider associated giant cell arteritis.",
+          "hint": "Distinguish true weakness from pain-limited movement.",
+          "recognition": "PMR produces girdle stiffness with normal CK; consider associated giant cell arteritis."
+        },
+        {
+          "id": 146,
+          "topic": "Scapholunate ligament injury",
+          "difficulty": "Hard",
+          "stem": "A 36-year-old man presents with persistent wrist pain following a fall onto his outstretched hand. Examination reveals tenderness over the dorsal central wrist and a painful clunk during movement of the carpal bones. Radiographs obtained during a clenched-fist maneuver demonstrate abnormal widening between two bones of the proximal carpal row. Lateral imaging reveals that one of these bones has rotated into flexion while the adjacent bone has rotated into extension. Which normal ligamentous connection coordinates movement of these two carpal bones, and why does disruption produce opposing rotational abnormalities?",
+          "options": [
+            "Lunotriquetral ligament controlling isolated scaphoid extension",
+            "Scapholunate interosseous ligament coupling scaphoid and lunate rotation",
+            "Transverse carpal ligament coupling capitate and hamate",
+            "Radioulnar ligament controlling proximal carpal flexion",
+            "Pisohamate ligament stabilizing lunate extension"
+          ],
+          "answer": "B",
+          "explanation": "Scapholunate ligament disruption uncouples proximal carpal motion. The scaphoid tends to flex while the lunate may extend with its remaining triquetral connection, producing DISI.",
+          "optionExplanations": {
+            "A": "Lunotriquetral instability may produce VISI.",
+            "B": "Loss of scapholunate coupling permits opposite rotations.",
+            "C": "Forms carpal tunnel roof.",
+            "D": "Stabilizes distal radioulnar joint.",
+            "E": "Connects pisiform and hamate hook."
+          },
+          "takeaway": "Scapholunate dissociation can produce DISI.",
+          "hint": "Identify the ligament linking the scaphoid and lunate.",
+          "recognition": "Scapholunate dissociation can produce DISI."
+        },
+        {
+          "id": 147,
+          "topic": "Vitamin D-dependent rickets type 1A",
+          "difficulty": "Hard",
+          "stem": "A 9-year-old boy presents with progressive genu valgum, short stature, and difficulty walking. Laboratory evaluation reveals hypocalcemia, hypophosphatemia, elevated alkaline phosphatase, and increased parathyroid hormone. Despite adequate serum concentrations of 25-hydroxyvitamin D, circulating concentrations of the hormonally active vitamin D metabolite remain markedly reduced. Genetic testing identifies a defect affecting a mitochondrial enzyme expressed within renal proximal tubular cells. Which biochemical conversion is impaired, and how does the resulting hormonal deficiency indirectly compromise mineralization at the developing growth plate?",
+          "options": [
+            "Cutaneous conversion of 7-dehydrocholesterol",
+            "Hepatic 25-hydroxylation",
+            "Excessive renal calcitriol production",
+            "Vitamin D receptor resistance",
+            "Renal 1α-hydroxylation of 25-hydroxyvitamin D"
+          ],
+          "answer": "E",
+          "explanation": "CYP27B1 deficiency reduces conversion to calcitriol, impairing intestinal mineral absorption. Secondary hyperparathyroidism promotes phosphate loss, compromising growth plate mineralization.",
+          "optionExplanations": {
+            "A": "Would affect upstream vitamin D supply.",
+            "B": "Would reduce 25-hydroxyvitamin D.",
+            "C": "Calcitriol is reduced.",
+            "D": "VDR resistance generally raises calcitriol.",
+            "E": "CYP27B1 converts precursor to active hormone."
+          },
+          "takeaway": "Type 1A rickets has low calcitriol despite adequate precursor.",
+          "hint": "Identify the renal hydroxylation step.",
+          "recognition": "Type 1A rickets has low calcitriol despite adequate precursor."
+        },
+        {
+          "id": 148,
+          "topic": "Psoriatic arthritis remodeling",
+          "difficulty": "Hard",
+          "stem": "A 52-year-old man presents with recurrent episodes of painful swelling involving his fingers. Radiographs reveal narrowing of several interphalangeal joint spaces, associated periarticular bone proliferation, and resorption of distal portions of several phalanges. One digit demonstrates a characteristic deformity in which the narrowed end of one bone projects into an expanded articular surface of the adjacent bone. Examination also reveals nail abnormalities and erythematous plaques involving the scalp. Which combination of inflammatory bone resorption and abnormal reparative bone formation explains coexistence of destructive and proliferative skeletal changes?",
+          "options": [
+            "Inflammatory osteoclast activation with abnormal periarticular and entheseal bone formation",
+            "Complete osteoclast suppression",
+            "Isolated CPPD deposition",
+            "Noninflammatory cartilage degeneration alone",
+            "Type I collagen synthesis failure"
+          ],
+          "answer": "A",
+          "explanation": "Inflammatory cytokines promote RANKL-dependent erosion while dysregulated bone-forming pathways produce periostitis and entheseal new bone. Both processes contribute to pencil-in-cup deformity.",
+          "optionExplanations": {
+            "A": "Both resorption and abnormal formation characterize psoriatic remodeling.",
+            "B": "Osteoclast activity is not uniformly suppressed.",
+            "C": "Does not explain the psoriatic pattern.",
+            "D": "Does not explain inflammatory erosions.",
+            "E": "Collagen disorders produce fragility rather than this pattern."
+          },
+          "takeaway": "Psoriatic arthritis combines erosion and bone proliferation.",
+          "hint": "Consider inflammatory remodeling in both directions.",
+          "recognition": "Psoriatic arthritis combines erosion and bone proliferation."
+        },
+        {
+          "id": 149,
+          "topic": "Superficial fibular neuropathy",
+          "difficulty": "Hard",
+          "stem": "A 37-year-old woman undergoes evaluation following a penetrating injury to the lateral aspect of her proximal leg. She subsequently develops localized sensory abnormalities over the distal anterolateral leg and dorsum of the foot. Examination reveals weakness of foot eversion, but ankle dorsiflexion, great toe extension, and sensation within the first dorsal interdigital web space remain intact. Imaging demonstrates focal injury to a peripheral nerve after its separation from a neighboring branch supplying the anterior compartment of the leg. Which anatomical distribution of muscular and cutaneous innervation explains the combination of impaired and preserved functions?",
+          "options": [
+            "Deep fibular innervation of tibialis anterior and first web space",
+            "Tibial innervation of posterior compartment and sole",
+            "Superficial fibular innervation of lateral compartment and most dorsal foot skin",
+            "Sural innervation of lateral compartment muscles",
+            "Saphenous innervation of ankle evertors"
+          ],
+          "answer": "C",
+          "explanation": "The superficial fibular nerve supplies fibularis longus and brevis and much of dorsal foot skin. Deep fibular functions, including dorsiflexion and first web sensation, remain preserved.",
+          "optionExplanations": {
+            "A": "Deep fibular functions are spared.",
+            "B": "Tibial injury affects plantarflexion and sole sensation.",
+            "C": "Selective lateral compartment weakness and dorsal sensory loss localize here.",
+            "D": "Sural nerve is principally sensory.",
+            "E": "Saphenous nerve is sensory."
+          },
+          "takeaway": "Superficial fibular injury weakens eversion while sparing dorsiflexion.",
+          "hint": "Separate anterior and lateral compartment innervation.",
+          "recognition": "Superficial fibular injury weakens eversion while sparing dorsiflexion."
+        },
+        {
+          "id": 150,
+          "topic": "Advanced glycation end products",
+          "difficulty": "Hard",
+          "stem": "A 64-year-old man with longstanding diabetes mellitus undergoes evaluation for progressive limitation of finger extension and stiffness of several joints. Examination demonstrates thickened, relatively inelastic skin over the dorsal surfaces of his hands. Laboratory analysis of connective tissue specimens reveals accumulation of stable molecular cross-links between long-lived extracellular matrix proteins. These modifications occur without direct enzymatic regulation and increase with prolonged exposure to elevated circulating glucose concentrations. Which biochemical process accounts for altered mechanical properties of collagen-rich tissues, and how does it interfere with normal extracellular matrix turnover?",
+          "options": [
+            "Enzymatic hydroxylation of proline and lysine",
+            "Copper-dependent lysyl oxidase activity",
+            "Procollagen terminal peptide cleavage",
+            "Nonenzymatic glycation forming AGEs and abnormal collagen cross-links",
+            "Increased cartilage GAG sulfation"
+          ],
+          "answer": "D",
+          "explanation": "Reducing sugars react nonenzymatically with protein amino groups, generating advanced glycation end products. AGE cross-links stiffen collagen and can reduce susceptibility to enzymatic turnover; RAGE signaling may promote inflammation.",
+          "optionExplanations": {
+            "A": "Hydroxylation is enzyme-dependent.",
+            "B": "Physiological extracellular cross-linking is enzyme-dependent.",
+            "C": "Normal fibril assembly process.",
+            "D": "Nonenzymatic glucose-associated modifications explain stiffness.",
+            "E": "GAG sulfation does not explain abnormal glucose-dependent cross-links."
+          },
+          "takeaway": "AGEs accumulate in long-lived proteins and stiffen diabetic connective tissue.",
+          "hint": "Distinguish enzymatic collagen maturation from spontaneous glycation.",
+          "recognition": "AGEs accumulate in long-lived proteins and stiffen diabetic connective tissue."
+        }
+      ]
     }
   }
 };
