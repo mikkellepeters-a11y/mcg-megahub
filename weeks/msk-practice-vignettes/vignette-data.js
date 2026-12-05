@@ -1890,6 +1890,636 @@ window.MSK_VIGNETTE_BANK = {
           "recognition": "Keloids extend beyond the wound; hypertrophic scars do not."
         }
       ]
+    },
+    "4": {
+      "title": "Practice Quiz 4",
+      "questions": [
+        {
+          "id": 76,
+          "topic": "Digital flexor tendons",
+          "difficulty": "Hard",
+          "stem": "A 32-year-old man sustains a deep laceration across the volar surface of his index finger while handling broken glass. Following wound closure, he cannot actively flex the distal interphalangeal joint when the examiner stabilizes the middle phalanx. Active flexion of the proximal interphalangeal joint remains possible when the other digits are held in extension. Surgical exploration reveals disruption of one of the two flexor tendons within the digital synovial sheath. Which anatomical relationship between these tendons during their passage along the proximal phalanx permits independent flexion of the two interphalangeal joints?",
+          "options": [
+            "FDP divides around FDS and inserts on middle phalanx",
+            "FDS divides around FDP, which continues to distal phalanx",
+            "Both tendons insert on distal phalanx",
+            "FDP inserts on proximal phalanx",
+            "FDS remains superficial to FDP without dividing"
+          ],
+          "answer": "B",
+          "explanation": "At Camper's chiasm the FDS splits into two slips inserting on the middle phalanx, allowing FDP to pass through to the distal phalanx. Isolated loss of DIP flexion indicates FDP injury.",
+          "optionExplanations": {
+            "A": "Reverses tendon anatomy.",
+            "B": "The split allows FDP to reach its distal insertion independently.",
+            "C": "FDS inserts on the middle phalanx.",
+            "D": "FDP inserts on the distal phalanx.",
+            "E": "FDS divides at Camper's chiasm."
+          },
+          "takeaway": "FDS flexes PIP; FDP flexes DIP.",
+          "hint": "Trace each tendon to its insertion.",
+          "recognition": "FDS flexes PIP; FDP flexes DIP."
+        },
+        {
+          "id": 77,
+          "topic": "Facioscapulohumeral muscular dystrophy",
+          "difficulty": "Hard",
+          "stem": "A 47-year-old man presents with progressive difficulty climbing stairs, facial weakness, and inability to close his eyes completely during sleep. Examination demonstrates prominent scapular winging and asymmetric upper-extremity weakness with relative deltoid preservation. Several relatives have similar symptoms of varying severity. Genetic analysis reveals contraction of a repetitive DNA sequence near the end of chromosome 4 and inappropriate expression of a transcription factor normally silenced in mature skeletal muscle. Which alteration in epigenetic regulation accounts for this abnormal expression and subsequent muscle degeneration?",
+          "options": [
+            "Increased methylation of D4Z4",
+            "Dystrophin frameshift",
+            "Expanded CUG RNA sequestration",
+            "Reduced repression of DUX4 on a permissive chromosome 4 haplotype",
+            "Autoimmune chloride channel destruction"
+          ],
+          "answer": "D",
+          "explanation": "FSHD1 involves D4Z4 repeat contraction and reduced epigenetic repression. A permissive haplotype allows stable DUX4 transcripts, whose inappropriate expression activates damaging gene programs in skeletal muscle.",
+          "optionExplanations": {
+            "A": "Methylation generally reinforces repression.",
+            "B": "Causes Duchenne muscular dystrophy.",
+            "C": "Describes DM1.",
+            "D": "DUX4 derepression accounts for the pathological transcription.",
+            "E": "Does not explain the repeat contraction."
+          },
+          "takeaway": "FSHD involves failure to silence DUX4.",
+          "hint": "Consider the effect of repeat contraction on chromatin.",
+          "recognition": "FSHD involves failure to silence DUX4."
+        },
+        {
+          "id": 78,
+          "topic": "Osteoid osteoma",
+          "difficulty": "Hard",
+          "stem": "A 14-year-old girl presents with persistent tibial pain that frequently awakens her at night. Symptoms improve dramatically within an hour of taking ibuprofen. CT demonstrates a small radiolucent nidus surrounded by extensive reactive cortical sclerosis. Histological examination reveals immature bone trabeculae surrounded by osteoblasts within highly vascular connective tissue. Biochemical analysis demonstrates increased local production of lipid-derived inflammatory mediators. Which enzymatic pathway links the activity of the lesion to the severity of her pain and its characteristic response to medication?",
+          "options": [
+            "Increased cyclooxygenase-mediated prostaglandin synthesis in the nidus",
+            "Increased xanthine oxidase activity",
+            "Increased leukotriene synthesis exclusively",
+            "Reduced histamine degradation",
+            "Increased bradykinin production through ACE activation"
+          ],
+          "answer": "A",
+          "explanation": "Osteoid osteomas produce high local prostaglandin concentrations that contribute to pain. NSAIDs inhibit cyclooxygenase, reducing prostaglandin production and explaining the dramatic symptomatic relief.",
+          "optionExplanations": {
+            "A": "This is the relevant NSAID-sensitive pathway.",
+            "B": "Xanthine oxidase degrades purines.",
+            "C": "NSAIDs do not directly inhibit leukotriene synthesis.",
+            "D": "Does not explain the characteristic medication response.",
+            "E": "ACE degrades bradykinin."
+          },
+          "takeaway": "Nocturnal focal bone pain relieved by NSAIDs suggests osteoid osteoma.",
+          "hint": "Which lipid mediator pathway does ibuprofen inhibit?",
+          "recognition": "Nocturnal focal bone pain relieved by NSAIDs suggests osteoid osteoma."
+        },
+        {
+          "id": 79,
+          "topic": "Dermatitis herpetiformis",
+          "difficulty": "Hard",
+          "stem": "A 26-year-old woman presents with recurrent intensely pruritic vesicles distributed symmetrically over her elbows, knees, and buttocks. She denies significant gastrointestinal symptoms but reports fatigue. Laboratory evaluation reveals iron deficiency anemia and antibodies directed against a protein involved in modification of dietary peptides. Skin biopsy reveals neutrophils at dermal papillary tips with subepidermal vesicle formation. Direct immunofluorescence demonstrates granular immunoglobulin deposition. Which immunological relationship between intestinal antigen processing and cutaneous autoantigen recognition explains these lesions?",
+          "options": [
+            "IgG against BP180",
+            "IgG against desmoglein 3",
+            "Gluten-associated IgA responses involving tissue and epidermal transglutaminases",
+            "IgE against epidermal keratin",
+            "CD8+ melanocyte destruction"
+          ],
+          "answer": "C",
+          "explanation": "Tissue transglutaminase modifies gliadin peptides in celiac disease. Dermatitis herpetiformis involves IgA directed against epidermal transglutaminase, with granular papillary deposits recruiting neutrophils and producing subepidermal vesicles.",
+          "optionExplanations": {
+            "A": "Describes bullous pemphigoid.",
+            "B": "Describes pemphigus vulgaris.",
+            "C": "Accounts for gluten-associated disease and granular IgA.",
+            "D": "Does not explain papillary IgA deposition.",
+            "E": "Describes vitiligo."
+          },
+          "takeaway": "Dermatitis herpetiformis connects gluten sensitivity with granular dermal IgA.",
+          "hint": "Compare transglutaminase antigens in the gut and skin.",
+          "recognition": "Dermatitis herpetiformis connects gluten sensitivity with granular dermal IgA."
+        },
+        {
+          "id": 80,
+          "topic": "Genicular collateral circulation",
+          "difficulty": "Hard",
+          "stem": "A 67-year-old man with peripheral arterial disease develops severe calf pain after walking two city blocks. Symptoms resolve after several minutes of rest. Angiography reveals substantial femoral arterial narrowing proximal to its passage through an opening in distal adductor magnus. Despite the obstruction, collateral vessels provide some flow to the popliteal system. Which anatomical arterial connections around the knee permit blood to reach the distal circulation without traversing the obstructed segment?",
+          "options": [
+            "Femoral and great saphenous venous communication",
+            "Obturator artery connection with dorsalis pedis",
+            "Posterior tibial connection with radial artery",
+            "Isolated femoral nutrient arteries",
+            "Descending genicular and lateral circumflex femoral branches anastomosing with popliteal genicular branches"
+          ],
+          "answer": "E",
+          "explanation": "Descending genicular and lateral circumflex femoral branches connect with periarticular popliteal branches. This network can supply collateral flow around an obstructed femoral segment.",
+          "optionExplanations": {
+            "A": "Venous rather than arterial pathway.",
+            "B": "Not a normal periarticular connection.",
+            "C": "These vessels lie in different limbs.",
+            "D": "Nutrient vessels do not form the described network.",
+            "E": "These branches connect proximal and distal arterial systems."
+          },
+          "takeaway": "Genicular anastomoses provide collateral pathways around the knee.",
+          "hint": "Identify arteries descending toward the knee.",
+          "recognition": "Genicular anastomoses provide collateral pathways around the knee."
+        },
+        {
+          "id": 81,
+          "topic": "Rheumatoid nodules",
+          "difficulty": "Hard",
+          "stem": "A 52-year-old woman presents with recurrent pain, swelling, and morning stiffness affecting her hands and wrists. Several firm subcutaneous nodules are present over the extensor surfaces of her forearms. Biopsy reveals central intensely eosinophilic necrotic material surrounded by radially arranged histiocytes and an outer zone of chronic inflammatory cells. No crystalline material or microorganisms are identified. Which histopathological process produces this characteristic organization and distinguishes it from a typical noncaseating granuloma?",
+          "options": [
+            "Central caseous necrosis",
+            "Dermal IgA deposition and neutrophilic microabscesses",
+            "Fibrinoid necrosis surrounded by palisading histiocytes",
+            "Urate crystal deposition alone",
+            "Nonnecrotizing aggregates of epithelioid macrophages"
+          ],
+          "answer": "C",
+          "explanation": "Rheumatoid nodules characteristically contain central fibrinoid necrosis surrounded by palisading histiocytes and peripheral chronic inflammatory tissue. The central necrobiotic material distinguishes them from typical noncaseating granulomas.",
+          "optionExplanations": {
+            "A": "Suggests tuberculosis.",
+            "B": "Describes dermatitis herpetiformis.",
+            "C": "Matches rheumatoid nodule architecture.",
+            "D": "Describes gouty tophi.",
+            "E": "Lacks the characteristic central necrosis."
+          },
+          "takeaway": "Rheumatoid nodules contain fibrinoid necrosis and palisading histiocytes.",
+          "hint": "Identify the central eosinophilic material.",
+          "recognition": "Rheumatoid nodules contain fibrinoid necrosis and palisading histiocytes."
+        },
+        {
+          "id": 82,
+          "topic": "Endurance training",
+          "difficulty": "Hard",
+          "stem": "A 28-year-old man participates in a study of skeletal muscle adaptation after six months of endurance training. Compared with baseline, muscle biopsy demonstrates increased mitochondrial density, capillary supply, and oxidative enzyme activity. During prolonged submaximal exercise, his muscles sustain force for longer periods despite little change in maximal voluntary contraction strength. Which intracellular signaling response to repeated changes in cellular energy status promotes increased mitochondrial abundance and oxidative capacity?",
+          "options": [
+            "Suppression of mitochondrial gene transcription",
+            "AMPK-associated activation of PGC-1α and mitochondrial biogenesis",
+            "Increased myostatin as principal adaptation",
+            "Persistent inhibition of oxidative enzymes",
+            "Reduced capillary growth through VEGF inhibition"
+          ],
+          "answer": "B",
+          "explanation": "Repeated energy stress activates AMPK and additional calcium-sensitive and stress-responsive pathways. These converge on PGC-1α-dependent transcription that supports mitochondrial biogenesis and oxidative metabolism.",
+          "optionExplanations": {
+            "A": "Would oppose mitochondrial adaptation.",
+            "B": "Energy sensing promotes PGC-1α activity and mitochondrial biogenesis.",
+            "C": "Myostatin primarily restrains muscle growth.",
+            "D": "Would reduce oxidative endurance.",
+            "E": "Would oppose the observed capillary increase."
+          },
+          "takeaway": "PGC-1α coordinates mitochondrial adaptations to endurance training.",
+          "hint": "Consider the sensor of an increased AMP-to-ATP ratio.",
+          "recognition": "PGC-1α coordinates mitochondrial adaptations to endurance training."
+        },
+        {
+          "id": 83,
+          "topic": "Hereditary multiple osteochondromas",
+          "difficulty": "Hard",
+          "stem": "A 10-year-old boy presents with a slowly enlarging painless prominence near the medial distal femur. Radiographs demonstrate a pedunculated osseous projection directed away from the adjacent growth plate, with cortical and medullary continuity with the femur. Histology reveals a hyaline cartilage cap. His father has multiple similar lesions. Genetic testing identifies a variant affecting an enzyme involved in heparan sulfate synthesis. Which disturbance of growth plate signaling and chondrocyte organization contributes to these projections?",
+          "options": [
+            "Constitutive FGFR3 activation",
+            "Increased type I collagen synthesis",
+            "Reduced osteoclast proton pumping",
+            "Reduced dystrophin expression",
+            "EXT-associated heparan sulfate deficiency disrupting growth plate signaling gradients"
+          ],
+          "answer": "E",
+          "explanation": "EXT1 and EXT2 participate in heparan sulfate synthesis. Dysfunction alters developmental signaling gradients and chondrocyte organization, leading to abnormal growth plate-associated cartilage and exostoses with medullary continuity.",
+          "optionExplanations": {
+            "A": "Causes achondroplasia.",
+            "B": "Does not explain cartilage-capped exostoses.",
+            "C": "Causes some osteopetrosis forms.",
+            "D": "Causes muscular dystrophy.",
+            "E": "Heparan sulfate abnormalities disrupt developmental signaling."
+          },
+          "takeaway": "Hereditary multiple osteochondromas involve EXT gene dysfunction.",
+          "hint": "Consider extracellular regulation of morphogen gradients.",
+          "recognition": "Hereditary multiple osteochondromas involve EXT gene dysfunction."
+        },
+        {
+          "id": 84,
+          "topic": "Vitiligo",
+          "difficulty": "Hard",
+          "stem": "A 44-year-old woman presents with sharply demarcated depigmented areas involving her fingers, perioral region, and trunk. Affected skin maintains normal texture and thickness. Ultraviolet illumination accentuates lesion borders. Biopsy demonstrates a marked reduction in basal epidermal melanocytes with preservation of the surrounding keratinocytes. Unlike patients with inherited defects of melanin synthesis, she initially had normal pigmentation. Which immune mechanism explains selective loss of pigment-producing cells despite preservation of epidermal architecture?",
+          "options": [
+            "Tyrosinase deficiency in preserved melanocytes",
+            "Reduced melanin transfer without melanocyte loss",
+            "Complement-mediated epidermal separation",
+            "Melanocyte-directed cytotoxic T-cell responses",
+            "Excessive melanocyte proliferation"
+          ],
+          "answer": "D",
+          "explanation": "Vitiligo involves acquired immune-mediated melanocyte loss, including CD8+ cytotoxic T-cell activity and interferon-associated inflammatory signaling. Surrounding epidermal architecture remains relatively intact.",
+          "optionExplanations": {
+            "A": "Suggests albinism rather than cell loss.",
+            "B": "Does not explain absent melanocytes.",
+            "C": "Would produce blistering.",
+            "D": "Selective cytotoxicity accounts for pigment cell depletion.",
+            "E": "Would not explain melanocyte loss."
+          },
+          "takeaway": "Vitiligo reflects melanocyte loss rather than isolated reduction of melanin synthesis.",
+          "hint": "Distinguish loss of pigment from loss of pigment-producing cells.",
+          "recognition": "Vitiligo reflects melanocyte loss rather than isolated reduction of melanin synthesis."
+        },
+        {
+          "id": 85,
+          "topic": "Fibularis longus",
+          "difficulty": "Hard",
+          "stem": "A 35-year-old man sustains a deep puncture wound near the lateral aspect of his foot. Weeks later, he reports weakness during movements requiring stabilization of the first metatarsal against the ground. Examination reveals diminished eversion and impaired plantarflexion of the first ray, with preserved ankle dorsiflexion. Imaging reveals injury to a tendon passing behind the lateral malleolus and then across the plantar foot. Which anatomical course and insertion allow this tendon to contribute to the transverse arch during weight-bearing?",
+          "options": [
+            "Crosses sole to medial cuneiform and first metatarsal base",
+            "Inserts exclusively at fifth metatarsal tuberosity",
+            "Inserts at posterior calcaneus",
+            "Terminates at navicular tuberosity",
+            "Inserts into distal phalanges"
+          ],
+          "answer": "A",
+          "explanation": "Fibularis longus travels behind the lateral malleolus through the cuboid groove and across the sole to the first metatarsal base and medial cuneiform. Its oblique course supports the transverse arch and plantarflexes the first ray.",
+          "optionExplanations": {
+            "A": "Describes fibularis longus.",
+            "B": "Describes fibularis brevis.",
+            "C": "Describes Achilles insertion.",
+            "D": "Principally describes tibialis posterior.",
+            "E": "Describes long digital flexors."
+          },
+          "takeaway": "Fibularis longus stabilizes the medial forefoot and transverse arch.",
+          "hint": "Trace the lateral-compartment tendon across the plantar foot.",
+          "recognition": "Fibularis longus stabilizes the medial forefoot and transverse arch."
+        },
+        {
+          "id": 86,
+          "topic": "Multiple myeloma bone disease",
+          "difficulty": "Hard",
+          "stem": "A 73-year-old woman presents with worsening thoracic back pain, fatigue, and two fractures following minor trauma. Laboratory evaluation reveals anemia, hypercalcemia, and elevated total serum protein. Imaging demonstrates multiple sharply demarcated lytic lesions without substantial surrounding sclerosis. Bone marrow examination reveals clonal plasma cells. Despite extensive skeletal destruction, alkaline phosphatase is not substantially elevated. Which imbalance between osteoclast-promoting signals and osteoblast differentiation pathways explains the absence of a proportional bone-forming response?",
+          "options": [
+            "Suppressed RANKL with increased Wnt activity",
+            "Increased osteoblast activity without osteoclast activation",
+            "Increased osteoprotegerin alone",
+            "Enhanced osteoclast signaling with inhibition of osteoblast Wnt signaling",
+            "Isolated failure of osteoid mineralization"
+          ],
+          "answer": "D",
+          "explanation": "Myeloma-associated cells promote osteoclast activity through signals including RANKL and suppress osteoblast differentiation through Wnt inhibitors such as DKK1. Resorption becomes uncoupled from formation, producing destructive lytic lesions.",
+          "optionExplanations": {
+            "A": "Would favor preservation of bone.",
+            "B": "Would favor new bone formation.",
+            "C": "OPG inhibits RANKL.",
+            "D": "Enhanced resorption and suppressed formation explain lytic lesions.",
+            "E": "Describes osteomalacia rather than focal lysis."
+          },
+          "takeaway": "Myeloma increases resorption and suppresses formation.",
+          "hint": "Consider why the osteoblast response fails to compensate.",
+          "recognition": "Myeloma increases resorption and suppresses formation."
+        },
+        {
+          "id": 87,
+          "topic": "Musculocutaneous nerve",
+          "difficulty": "Hard",
+          "stem": "A 31-year-old woman develops upper-extremity weakness after a period of severe shoulder pain. Examination reveals weakness of biceps brachii and brachialis with reduced sensation over the lateral forearm. Shoulder abduction, wrist extension, and intrinsic hand function remain intact. Electrodiagnostic testing localizes the predominant abnormality to a peripheral nerve traveling through a muscle in the anterior arm. Which anatomical course and terminal sensory continuation explain the combination of motor and sensory findings?",
+          "options": [
+            "Pierces coracobrachialis and continues as lateral cutaneous nerve of forearm",
+            "Passes through carpal tunnel to palmar sensory branches",
+            "Passes through quadrangular space to superior lateral arm",
+            "Passes through radial groove to posterior forearm",
+            "Passes through cubital tunnel to medial hand"
+          ],
+          "answer": "A",
+          "explanation": "The musculocutaneous nerve generally pierces coracobrachialis, supplies anterior arm muscles, and continues as the lateral cutaneous nerve of the forearm. This accounts for elbow flexor weakness and lateral forearm sensory loss.",
+          "optionExplanations": {
+            "A": "Correct musculocutaneous course.",
+            "B": "Median nerve pathway.",
+            "C": "Axillary nerve pathway.",
+            "D": "Radial nerve pathway.",
+            "E": "Ulnar nerve pathway."
+          },
+          "takeaway": "Musculocutaneous neuropathy causes anterior arm weakness and lateral forearm sensory loss.",
+          "hint": "Match biceps and brachialis to their shared nerve.",
+          "recognition": "Musculocutaneous neuropathy causes anterior arm weakness and lateral forearm sensory loss."
+        },
+        {
+          "id": 88,
+          "topic": "UV-associated squamous cell carcinoma",
+          "difficulty": "Hard",
+          "stem": "A 59-year-old man presents with a persistent ulcerated lower-lip lesion after decades of outdoor work. The area was previously rough and scaly. Histology demonstrates atypical keratinocytes invading through the basement membrane, with intercellular bridges and concentric keratin deposits. Molecular analysis identifies characteristic nucleotide substitutions associated with chronic ultraviolet exposure. Which form of DNA damage and subsequent failure of repair most directly account for these mutations?",
+          "options": [
+            "Failure to repair replication mismatches exclusively",
+            "Defective homologous recombination alone",
+            "Increased RNA transcription errors",
+            "Defective removal of oxidized lipids",
+            "UV-induced pyrimidine photoproducts with inadequate nucleotide excision repair"
+          ],
+          "answer": "E",
+          "explanation": "UV radiation forms cyclobutane pyrimidine dimers and other photoproducts. Unrepaired lesions can produce characteristic C-to-T substitutions at dipyrimidine sites. Nucleotide excision repair removes bulky helix-distorting lesions.",
+          "optionExplanations": {
+            "A": "Mismatch repair addresses replication errors.",
+            "B": "Homologous recombination primarily repairs double-strand breaks.",
+            "C": "RNA errors do not explain somatic DNA changes.",
+            "D": "Does not explain the DNA mutation signature.",
+            "E": "Photoproducts are the characteristic UV-associated lesions."
+          },
+          "takeaway": "UV-induced photoproducts are removed by nucleotide excision repair.",
+          "hint": "Which repair pathway excises bulky helix-distorting lesions?",
+          "recognition": "UV-induced photoproducts are removed by nucleotide excision repair."
+        },
+        {
+          "id": 89,
+          "topic": "Rhabdomyolysis-associated AKI",
+          "difficulty": "Hard",
+          "stem": "A 34-year-old man sustains a severe crush injury involving both thighs. Following extrication, he develops diffuse muscle swelling and dark brown urine. Laboratory testing reveals markedly elevated creatine kinase, hyperkalemia, hyperphosphatemia, and reduced serum calcium. Urine dipstick is strongly positive for heme despite very few erythrocytes on microscopy. His serum creatinine subsequently rises. Which combination of released intracellular material and renal tubular changes accounts for the acute kidney injury?",
+          "options": [
+            "Hemoglobin exclusively from erythrocyte rupture",
+            "Myoglobin-associated oxidative tubular injury, cast formation, and renal hypoperfusion",
+            "Glomerular immune complex deposition",
+            "Isolated urinary obstruction by calcium stones",
+            "Increased renal perfusion from potassium release"
+          ],
+          "answer": "B",
+          "explanation": "Injured myofibers release myoglobin, which causes oxidative tubular injury and contributes to pigment casts. Fluid sequestration in damaged muscle reduces effective circulating volume and renal perfusion. Myoglobin explains the heme-positive urine without substantial hematuria.",
+          "optionExplanations": {
+            "A": "Describes hemolysis rather than muscle breakdown.",
+            "B": "These processes contribute to pigment-associated acute tubular injury.",
+            "C": "Describes glomerular immune injury.",
+            "D": "Not the characteristic acute mechanism.",
+            "E": "Potassium release does not explain pigment nephropathy."
+          },
+          "takeaway": "Heme-positive urine with few erythrocytes and high CK suggests myoglobinuria.",
+          "hint": "Consider the heme-containing protein released by skeletal muscle.",
+          "recognition": "Heme-positive urine with few erythrocytes and high CK suggests myoglobinuria."
+        },
+        {
+          "id": 90,
+          "topic": "Atlantoaxial instability",
+          "difficulty": "Hard",
+          "stem": "A 55-year-old woman with longstanding inflammatory arthritis presents with new occipital pain and intermittent bilateral hand paresthesias. Symptoms worsen with neck flexion. Dynamic cervical radiographs demonstrate abnormal anterior displacement of the atlas relative to the axis during flexion. MRI reveals inflammatory tissue surrounding the odontoid process and narrowing of the space available for the spinal cord. Which ligament normally prevents this displacement and is susceptible to damage from chronic synovial inflammation?",
+          "options": [
+            "Anterior longitudinal ligament",
+            "Ligamentum flavum",
+            "Transverse ligament of atlas",
+            "Supraspinous ligament",
+            "Posterior atlanto-occipital membrane"
+          ],
+          "answer": "C",
+          "explanation": "The transverse ligament holds the dens against the anterior arch of C1, limiting anterior displacement of the atlas. Rheumatoid pannus and synovitis can damage the ligament and adjacent bone, causing instability and potential spinal cord compression.",
+          "optionExplanations": {
+            "A": "Primarily limits extension.",
+            "B": "Connects adjacent laminae.",
+            "C": "Provides the principal restraint of the dens against the anterior arch.",
+            "D": "Connects spinous processes.",
+            "E": "Does not provide the primary dens restraint."
+          },
+          "takeaway": "RA can damage the transverse atlantal ligament.",
+          "hint": "Identify the structure immediately posterior to the dens.",
+          "recognition": "RA can damage the transverse atlantal ligament."
+        },
+        {
+          "id": 91,
+          "topic": "Vascular Ehlers–Danlos syndrome",
+          "difficulty": "Hard",
+          "stem": "A 24-year-old woman presents with easy bruising and a family history of spontaneous arterial rupture at relatively young ages. Examination reveals thin translucent skin, prominent superficial veins, and mild hypermobility of the small joints. Genetic testing reveals a pathogenic variant affecting a fibrillar collagen abundant in distensible connective tissues. Which alteration in vascular wall structure explains the predisposition to arterial dissection and rupture despite the absence of the prominent skeletal manifestations associated with other fibrillar collagen defects?",
+          "options": [
+            "Abnormal type III collagen impairing arterial wall integrity",
+            "Type II collagen deficiency affecting hyaline cartilage",
+            "Type IV collagen deficiency affecting basement membranes",
+            "Type VII collagen deficiency affecting anchoring fibrils",
+            "Type X collagen deficiency affecting hypertrophic cartilage"
+          ],
+          "answer": "A",
+          "explanation": "Pathogenic COL3A1 variants affect type III collagen. Abnormal connective tissue compromises arterial and hollow-organ wall integrity, predisposing to dissection, rupture, and visceral perforation.",
+          "optionExplanations": {
+            "A": "Type III collagen defects explain vascular fragility.",
+            "B": "Type II predominates in hyaline cartilage.",
+            "C": "Type IV forms basement membrane networks.",
+            "D": "Type VII forms anchoring fibrils.",
+            "E": "Type X is associated with hypertrophic cartilage."
+          },
+          "takeaway": "COL3A1 defects cause vascular and hollow-organ fragility.",
+          "hint": "Identify the fibrillar collagen associated with distensible organs.",
+          "recognition": "COL3A1 defects cause vascular and hollow-organ fragility."
+        },
+        {
+          "id": 92,
+          "topic": "Venous thoracic outlet syndrome",
+          "difficulty": "Hard",
+          "stem": "A 19-year-old collegiate swimmer develops arm aching during prolonged overhead activity. Following a strenuous training session, the affected arm becomes swollen and cyanotic. Ultrasonography demonstrates thrombosis of a large vein at the junction of the upper extremity and thorax. Imaging reveals compression between the clavicle and first rib. Unlike the nearby artery and brachial plexus, the vein does not traverse the interval between anterior and middle scalene muscles. Which anatomical relationship explains its distinct course and susceptibility to compression?",
+          "options": [
+            "Subclavian vein passes between anterior and middle scalene",
+            "Axillary vein passes through quadrangular space",
+            "Subclavian vein passes anterior to anterior scalene and beneath clavicle",
+            "Subclavian vein passes posterior to middle scalene",
+            "Subclavian vein passes through transverse foramina"
+          ],
+          "answer": "C",
+          "explanation": "The subclavian vein passes anterior to anterior scalene; the subclavian artery and plexus traverse the interscalene interval. Costoclavicular compression may cause endothelial injury and effort thrombosis.",
+          "optionExplanations": {
+            "A": "Describes the artery and plexus interval.",
+            "B": "Not the normal axillary venous course.",
+            "C": "Explains the separate venous pathway and compression site.",
+            "D": "Not the normal venous route.",
+            "E": "The vertebral artery traverses cervical transverse foramina."
+          },
+          "takeaway": "The subclavian vein lies anterior to anterior scalene.",
+          "hint": "Compare venous and arterial relations to anterior scalene.",
+          "recognition": "The subclavian vein lies anterior to anterior scalene."
+        },
+        {
+          "id": 93,
+          "topic": "Acromegaly",
+          "difficulty": "Hard",
+          "stem": "A 46-year-old man reports that his wedding ring and shoes no longer fit despite stable body weight. Over several years, photographs demonstrate increasing mandibular prominence and coarsening of facial features. Examination reveals enlarged hands and feet, interdental spacing, and reduced joint mobility. Serum IGF-1 is elevated, and imaging identifies a pituitary adenoma. His adult height has remained unchanged. Which skeletal growth process accounts for the progressive enlargement of bones despite the absence of further longitudinal growth?",
+          "options": [
+            "Reopening of fused growth plates",
+            "Increased longitudinal endochondral growth exclusively",
+            "Suppressed periosteal osteoblast function",
+            "Appositional bone growth and soft-tissue enlargement after epiphyseal fusion",
+            "Renewed long-bone physeal proliferation"
+          ],
+          "answer": "D",
+          "explanation": "After epiphyseal closure, GH and IGF-1 cannot drive significant longitudinal growth through the fused physes. Appositional bone formation, cartilage changes and soft-tissue enlargement remain possible and explain acromegalic changes.",
+          "optionExplanations": {
+            "A": "Growth plates do not reopen normally.",
+            "B": "Describes preclosure growth.",
+            "C": "Would oppose appositional growth.",
+            "D": "Explains enlargement without increasing adult height.",
+            "E": "Fused physes cannot resume normal proliferation."
+          },
+          "takeaway": "GH excess before closure causes gigantism; afterward it causes acromegaly.",
+          "hint": "Consider which form of bone growth remains possible after physeal closure.",
+          "recognition": "GH excess before closure causes gigantism; afterward it causes acromegaly."
+        },
+        {
+          "id": 94,
+          "topic": "Selective IL-23 inhibition",
+          "difficulty": "Hard",
+          "stem": "A 41-year-old woman with extensive plaque psoriasis begins a monoclonal antibody directed against the p19 component of a heterodimeric cytokine. Her plaques improve markedly. In a laboratory study, the medication diminishes signaling that sustains pathogenic Th17 responses while preserving direct activation of another pathway important for Th1 differentiation. Which molecular distinction between the two heterodimeric cytokines explains this selectivity?",
+          "options": [
+            "Blockade of shared p40 subunit of IL-12 and IL-23",
+            "Selective inhibition of IL-12-induced STAT4",
+            "Simultaneous neutralization of IL-4 and IL-13",
+            "Selective TNF receptor blockade",
+            "Selective IL-23 inhibition preserving direct IL-12 signaling"
+          ],
+          "answer": "E",
+          "explanation": "IL-23 consists of p19 and p40; IL-12 consists of p35 and p40. Blocking p19 selectively inhibits IL-23-mediated maintenance of pathogenic Th17 responses without directly neutralizing IL-12.",
+          "optionExplanations": {
+            "A": "Anti-p40 affects both cytokines.",
+            "B": "Targets the pathway that is preserved.",
+            "C": "These cytokines mediate type 2 responses.",
+            "D": "TNF is a different cytokine.",
+            "E": "p19 is specific to IL-23."
+          },
+          "takeaway": "Anti-p19 blocks IL-23; anti-p40 blocks IL-12 and IL-23.",
+          "hint": "Compare the shared and unique cytokine subunits.",
+          "recognition": "Anti-p19 blocks IL-23; anti-p40 blocks IL-12 and IL-23."
+        },
+        {
+          "id": 95,
+          "topic": "Patellofemoral biomechanics",
+          "difficulty": "Hard",
+          "stem": "A 20-year-old woman develops anterior knee pain during stair descent, prolonged sitting, and repeated squatting. Examination reveals increased lateral patellar tracking during active knee extension. Imaging demonstrates a relatively shallow femoral trochlear groove, while biomechanical analysis shows an increased lateral component of the quadriceps force vector. There is no evidence of a complete ligament or tendon rupture. Which interaction between force orientation and local joint geometry explains the elevated stress experienced by the lateral patellofemoral articulation?",
+          "options": [
+            "Reduced lateral quadriceps force",
+            "Increased lateral patellar force with reduced trochlear bony constraint",
+            "Complete loss of patellar tendon tension",
+            "Increased stabilization from a deeper trochlear groove",
+            "Elimination of patellofemoral compression during flexion"
+          ],
+          "answer": "B",
+          "explanation": "A larger lateral force component can bias patellar tracking laterally. A shallow trochlea provides less osseous constraint, allowing abnormal tracking and load distribution during flexed-knee activities.",
+          "optionExplanations": {
+            "A": "Would reduce lateral displacement tendency.",
+            "B": "Both changes favor abnormal lateral tracking.",
+            "C": "Would disrupt the knee extensor mechanism.",
+            "D": "Would improve bony constraint.",
+            "E": "Flexed-knee activities load the patellofemoral joint."
+          },
+          "takeaway": "Patellar tracking depends on soft-tissue vectors and trochlear geometry.",
+          "hint": "Combine the lateral force component with the depth of the bony groove.",
+          "recognition": "Patellar tracking depends on soft-tissue vectors and trochlear geometry."
+        },
+        {
+          "id": 96,
+          "topic": "Relapsing polychondritis",
+          "difficulty": "Hard",
+          "stem": "A 49-year-old woman presents with recurrent episodes of painful swelling and erythema involving both external ears. The inferior lobules remain unaffected. She subsequently develops nasal bridge tenderness, hoarseness, and episodic respiratory difficulty. Imaging reveals inflammatory changes involving tracheal cartilaginous structures. Biopsy demonstrates inflammation and degradation of cartilage matrix. Which underlying tissue-specific immune injury explains involvement of anatomically distant structures while sparing the noncartilaginous portions of the external ear?",
+          "options": [
+            "Type I collagen destruction restricted to cortical bone",
+            "Inflammation targeting melanin-containing cells",
+            "Skeletal sarcomere degeneration",
+            "Selective adipose injury",
+            "Immune-mediated cartilage matrix injury involving components such as type II collagen"
+          ],
+          "answer": "E",
+          "explanation": "Relapsing polychondritis involves inflammatory injury to cartilage, including auricular elastic cartilage and airway hyaline cartilage. Both contain type II collagen and other cartilage-specific matrix components. The lobule lacks cartilage and is characteristically spared.",
+          "optionExplanations": {
+            "A": "Cannot explain the auricular and airway distribution.",
+            "B": "Concerns pigmentation.",
+            "C": "Concerns muscle pathology.",
+            "D": "Would not explain lobule sparing.",
+            "E": "Cartilage-specific inflammation explains the distribution."
+          },
+          "takeaway": "Painful auricular inflammation sparing the lobule suggests relapsing polychondritis.",
+          "hint": "Identify the tissue common to the affected structures.",
+          "recognition": "Painful auricular inflammation sparing the lobule suggests relapsing polychondritis."
+        },
+        {
+          "id": 97,
+          "topic": "Disuse muscle atrophy",
+          "difficulty": "Hard",
+          "stem": "A 38-year-old man undergoes immobilization of his lower extremity for six weeks following surgical repair of a fracture. After cast removal, the affected thigh has markedly reduced circumference and force production compared with the contralateral side. Muscle biopsy demonstrates reduced myofiber cross-sectional area without widespread necrosis. Molecular analysis reveals changes in signaling pathways controlling protein synthesis and degradation. Which alteration in intracellular protein turnover most directly accounts for the reduction in muscle fiber size during prolonged mechanical unloading?",
+          "options": [
+            "Increased Akt–mTOR signaling and reduced proteolysis",
+            "Increased satellite cell-mediated fiber formation",
+            "Increased muscle protein synthesis",
+            "Reduced anabolic signaling with increased ubiquitin–proteasome degradation",
+            "Complete destruction of affected fibers"
+          ],
+          "answer": "D",
+          "explanation": "Unloading reduces anabolic Akt–mTOR signaling and increases catabolic programs involving ubiquitin ligases such as atrogin-1 and MuRF1. Net protein loss reduces fiber size without requiring complete myofiber destruction.",
+          "optionExplanations": {
+            "A": "Would favor muscle preservation.",
+            "B": "Would favor muscle regeneration.",
+            "C": "Would oppose atrophy.",
+            "D": "Reduced synthesis and increased proteolysis explain net protein loss.",
+            "E": "Contradicts preserved but atrophic fibers."
+          },
+          "takeaway": "Disuse atrophy reflects net protein loss.",
+          "hint": "Consider how reduced mechanical loading alters anabolism and proteolysis.",
+          "recognition": "Disuse atrophy reflects net protein loss."
+        },
+        {
+          "id": 98,
+          "topic": "Tenosynovial giant cell tumor",
+          "difficulty": "Hard",
+          "stem": "A 39-year-old woman presents with progressive knee swelling, stiffness, and intermittent discomfort. MRI demonstrates nodular synovial thickening with signal changes consistent with hemosiderin deposition. Histology reveals a mixture of mononuclear cells, macrophages, and multinucleated giant cells. Molecular testing identifies a genetic alteration in only a small fraction of the cells, yet most of the tumor mass consists of recruited cells expressing a receptor for a macrophage growth factor. Which mechanism explains the disproportionate size of the reactive cellular population?",
+          "options": [
+            "EWSR1–FLI1-dependent osteoid production",
+            "CSF1 overexpression recruiting CSF1 receptor-positive macrophages",
+            "Increased osteoprotegerin suppression of macrophage differentiation",
+            "Loss of stromal cytokine production",
+            "Melanocyte-directed cytotoxicity"
+          ],
+          "answer": "B",
+          "explanation": "A small neoplastic population overexpresses CSF1, recruiting CSF1 receptor-positive macrophages and related cells. This landscape effect produces a large reactive population disproportionate to the number of neoplastic cells.",
+          "optionExplanations": {
+            "A": "EWSR1–FLI1 is a different tumor fusion and does not define osteoid production.",
+            "B": "CSF1 drives macrophage recruitment.",
+            "C": "Would not explain the recruitment signal.",
+            "D": "Would oppose cytokine-dependent recruitment.",
+            "E": "Concerns pigmentary disease."
+          },
+          "takeaway": "CSF1 overexpression produces the landscape effect in tenosynovial giant cell tumor.",
+          "hint": "Identify the growth factor associated with macrophage survival.",
+          "recognition": "CSF1 overexpression produces the landscape effect in tenosynovial giant cell tumor."
+        },
+        {
+          "id": 99,
+          "topic": "Age-related motor unit remodeling",
+          "difficulty": "Hard",
+          "stem": "A 79-year-old man reports difficulty recovering his balance after unexpected disturbances despite retaining the ability to walk independently. Testing demonstrates a disproportionately large reduction in rapid force production compared with maximal isometric strength. Muscle biopsy reveals selective fast-fiber atrophy and groups of fibers with similar histochemical characteristics. Electromyography demonstrates fewer but larger functioning motor units. Which age-associated neurophysiological process explains these combined findings?",
+          "options": [
+            "Increased recruitment of large fast motor units",
+            "Increased total motor neuron number",
+            "Motor unit loss with collateral reinnervation and preferential fast-fiber atrophy",
+            "Selective type II fiber hypertrophy",
+            "Increased maximal shortening velocity"
+          ],
+          "answer": "C",
+          "explanation": "Age-related motor neuron loss leads to denervation and collateral reinnervation by surviving neurons, producing fewer larger motor units and fiber-type grouping. Preferential fast-fiber atrophy contributes to impaired rapid force generation and balance recovery.",
+          "optionExplanations": {
+            "A": "Would tend to preserve rapid power.",
+            "B": "Opposes typical age-associated motor unit loss.",
+            "C": "Explains both fiber-type grouping and reduced power.",
+            "D": "Reverses the characteristic fast-fiber change.",
+            "E": "Contradicts impaired rapid movement."
+          },
+          "takeaway": "Age-related power loss reflects motor unit remodeling and fast-fiber atrophy.",
+          "hint": "Consider the response of surviving neurons to neighboring denervated fibers.",
+          "recognition": "Age-related power loss reflects motor unit remodeling and fast-fiber atrophy."
+        },
+        {
+          "id": 100,
+          "topic": "Talar osteonecrosis",
+          "difficulty": "Hard",
+          "stem": "A 29-year-old man sustains a displaced talar neck fracture during a motor vehicle collision. Following reduction and fixation, the fracture gradually heals, but several months later he develops worsening ankle pain and stiffness. MRI reveals osteonecrosis involving the talar body. The surgeon explains that much of the surface of the talus is covered by articular cartilage and that it lacks direct muscular attachments. Which vascular characteristic explains the vulnerability of the talar body to ischemia following a displaced neck fracture?",
+          "options": [
+            "Disruption of limited nonarticular vascular entry channels supplying the talar body",
+            "Interruption of numerous direct muscular arterial attachments",
+            "Increased periosteal perfusion over all talar surfaces",
+            "Loss of a single artery within Achilles tendon",
+            "Isolated interruption of metatarsal venous drainage"
+          ],
+          "answer": "A",
+          "explanation": "Extensive cartilage coverage restricts vascular entry to nonarticular talar regions. Branches associated with the tarsal canal and sinus tarsi contribute to talar perfusion. Displaced neck fractures can interrupt these extraosseous and intraosseous connections and threaten body viability.",
+          "optionExplanations": {
+            "A": "Limited vascular entry contributes to ischemic vulnerability.",
+            "B": "The talus lacks direct muscular attachments.",
+            "C": "Articular cartilage restricts periosteal access.",
+            "D": "The Achilles tendon does not supply the talar body through a single dominant artery.",
+            "E": "Does not explain arterial ischemia of the talus."
+          },
+          "takeaway": "Talar neck fractures threaten limited blood supply to the talar body.",
+          "hint": "Think about where vessels can enter a bone covered largely by cartilage.",
+          "recognition": "Talar neck fractures threaten limited blood supply to the talar body."
+        }
+      ]
     }
   }
 };
