@@ -5040,6 +5040,636 @@ window.MSK_VIGNETTE_BANK = {
           "recognition": "Greater trochanteric pain commonly involves gluteal tendinopathy with or without bursitis."
         }
       ]
+    },
+    "9": {
+      "title": "Practice Quiz 9",
+      "questions": [
+        {
+          "id": 201,
+          "topic": "Meniscal vascularity",
+          "difficulty": "Hard",
+          "stem": "A 26-year-old man presents with persistent medial knee pain following a twisting injury during a soccer match. He reports intermittent locking and difficulty achieving full extension. MRI demonstrates a longitudinal tear involving the peripheral portion of the medial meniscus. During surgical consultation, he is informed that a similar tear located closer to the free inner edge would have substantially lower likelihood of successful biological healing. Which regional difference in vascular supply and cellular nutrition accounts for the contrasting regenerative capacities of these two portions?",
+          "options": [
+            "Inner meniscus receives greater arterial perfusion",
+            "Both regions receive equivalent genicular arterial supply",
+            "Peripheral meniscus receives capsular vascular branches while inner region depends predominantly on diffusion",
+            "Inner meniscus receives vessels from articular cartilage",
+            "Healing depends exclusively on collagen orientation"
+          ],
+          "answer": "C",
+          "explanation": "The peripheral red-red zone receives a perimeniscal vascular supply supporting reparative cells and nutrient delivery. The inner white-white zone is relatively avascular and depends predominantly on diffusion from synovial fluid, limiting intrinsic healing.",
+          "optionExplanations": {
+            "A": "Reverses normal vascular distribution.",
+            "B": "Vascular penetration decreases toward the inner edge.",
+            "C": "Regional perfusion explains differing healing potential.",
+            "D": "Articular cartilage is itself avascular.",
+            "E": "Vascularity also influences repair."
+          },
+          "takeaway": "Peripheral meniscal tears generally heal better than central tears.",
+          "hint": "Compare the capsular attachment with the free inner edge.",
+          "recognition": "Peripheral meniscal tears generally heal better than central tears."
+        },
+        {
+          "id": 202,
+          "topic": "Congenital end-plate acetylcholinesterase deficiency",
+          "difficulty": "Hard",
+          "stem": "A 32-year-old woman presents with proximal muscle weakness, bilateral ptosis and difficulty maintaining upward gaze. Symptoms began during childhood and have gradually worsened. Testing for acquired neuromuscular junction antibodies is negative. Genetic analysis identifies a COLQ variant affecting anchoring of acetylcholinesterase within the synaptic basal lamina. Electrophysiological studies demonstrate prolonged end-plate potentials followed by repetitive depolarization and impaired transmission. Which sequence of changes in postsynaptic excitability explains how excessive persistence of acetylcholine can paradoxically reduce skeletal muscle force?",
+          "options": [
+            "Prolonged acetylcholine signaling causing repetitive excitation, receptor desensitization and sustained depolarization",
+            "Reduced release due to presynaptic calcium channel blockade",
+            "Reduced receptor clustering from MuSK antibodies",
+            "Accelerated acetylcholine degradation",
+            "Complete inhibition of initial postsynaptic sodium entry"
+          ],
+          "answer": "A",
+          "explanation": "COLQ encodes a collagen-like acetylcholinesterase anchoring protein. End-plate enzyme deficiency prolongs acetylcholine exposure, causing repetitive action potentials, receptor desensitization, depolarization-associated sodium channel inactivation and potentially structural end-plate injury.",
+          "optionExplanations": {
+            "A": "Persistent stimulation ultimately impairs excitability.",
+            "B": "Describes Lambert–Eaton syndrome.",
+            "C": "Describes MuSK-associated myasthenia.",
+            "D": "Degradation is reduced, not accelerated.",
+            "E": "Initial receptor-mediated depolarization is not absent."
+          },
+          "takeaway": "COLQ dysfunction causes congenital myasthenia through excessive end-plate acetylcholine exposure.",
+          "hint": "Consider how prolonged stimulation eventually prevents further excitation.",
+          "recognition": "COLQ dysfunction causes congenital myasthenia through excessive end-plate acetylcholine exposure."
+        },
+        {
+          "id": 203,
+          "topic": "Conventional chondrosarcoma",
+          "difficulty": "Hard",
+          "stem": "A 58-year-old man presents with progressive pelvic and proximal femoral pain. Imaging reveals a destructive skeletal lesion containing multiple areas of internal mineralization. Histology demonstrates malignant cells producing abundant cartilage matrix without malignant osteoid. The lesion is classified as conventional chondrosarcoma. Analysis reveals relatively low vascular density and extensive diffusion distances between neoplastic cells and nearby blood vessels. Which combination of matrix composition, vascular organization and cellular proliferation may contribute to limited effectiveness of conventional systemic chemotherapy?",
+          "options": [
+            "Extensive vascularization providing unrestricted drug delivery",
+            "Complete dependence on rapidly dividing endothelial cells",
+            "Absence of extracellular matrix",
+            "Uniformly rapid proliferation increasing cytotoxic susceptibility",
+            "Dense cartilage matrix, relatively limited vascularity and variable proliferative activity"
+          ],
+          "answer": "E",
+          "explanation": "Conventional chondrosarcoma may have dense cartilage matrix, limited perfusion and relatively low proliferative activity. These features and intrinsic resistance mechanisms contribute to poor conventional chemotherapy response, although sensitivity differs by subtype.",
+          "optionExplanations": {
+            "A": "Limited vascularity can restrict drug delivery.",
+            "B": "Malignant cells are cartilage-producing mesenchymal cells.",
+            "C": "Cartilage matrix is abundant.",
+            "D": "Proliferation and response are not uniformly high.",
+            "E": "Matrix, perfusion and tumor biology contribute collectively."
+          },
+          "takeaway": "Conventional chondrosarcoma is generally relatively chemotherapy-resistant.",
+          "hint": "Consider how systemic drugs reach cells embedded in cartilage.",
+          "recognition": "Conventional chondrosarcoma is generally relatively chemotherapy-resistant."
+        },
+        {
+          "id": 204,
+          "topic": "Epidermolysis bullosa simplex",
+          "difficulty": "Hard",
+          "stem": "A 4-year-old girl presents with recurrent skin blistering following relatively minor friction. Lesions predominantly affect palms and soles and generally heal without significant scarring. Electron microscopy demonstrates structural disruption within basal epidermal keratinocytes rather than separation beneath the basement membrane. Genetic testing identifies a variant affecting one of two intermediate filament proteins normally expressed together within basal epidermis. Which mechanical function of these intracellular proteins explains trauma-induced blistering despite preservation of extracellular basement membrane attachment?",
+          "options": [
+            "Type VII collagen anchoring fibrils",
+            "Keratin 5 and keratin 14 intermediate filament networks providing intracellular resilience",
+            "Desmoglein 3 intercellular adhesion",
+            "Type IV collagen basement membrane networks",
+            "Laminin-mediated basal cell attachment"
+          ],
+          "answer": "B",
+          "explanation": "K5 and K14 form basal keratinocyte intermediate filaments that distribute mechanical stress. Pathogenic variants weaken cells, producing intraepidermal cleavage with relatively little scarring.",
+          "optionExplanations": {
+            "A": "Type VII defects cause dystrophic EB.",
+            "B": "Intracellular keratin fragility explains basal cell rupture.",
+            "C": "Desmoglein 3 is a desmosomal target in pemphigus.",
+            "D": "Type IV forms extracellular networks.",
+            "E": "Laminin defects may cause junctional EB."
+          },
+          "takeaway": "EB simplex commonly involves KRT5 or KRT14.",
+          "hint": "Identify whether cleavage occurs within cells or between layers.",
+          "recognition": "EB simplex commonly involves KRT5 or KRT14."
+        },
+        {
+          "id": 205,
+          "topic": "Rituximab and CD20",
+          "difficulty": "Hard",
+          "stem": "A 47-year-old woman with rheumatoid arthritis develops recurrent respiratory infections after receiving a monoclonal antibody against a surface protein expressed during several stages of B-cell differentiation. Laboratory evaluation demonstrates substantial reduction of mature circulating B lymphocytes, but previously established concentrations of several vaccine-specific antibodies remain relatively preserved. Which difference in surface antigen expression between mature B lymphocytes and terminally differentiated plasma cells explains why treatment reduces the precursor population without immediately eliminating all established humoral immunity?",
+          "options": [
+            "CD20 is exclusive to terminal plasma cells",
+            "CD20 is uniform across hematopoietic differentiation",
+            "Mature B cells lack CD20 while plasma cells express it",
+            "Most mature B lymphocytes express CD20 while terminal plasma cells generally lack it",
+            "CD20 predominantly marks activated neutrophils"
+          ],
+          "answer": "D",
+          "explanation": "Rituximab targets CD20-positive B cells. Long-lived plasma cells generally lack CD20 and can continue secreting existing antibodies, although repeated therapy can impair new responses and cause hypogammaglobulinemia.",
+          "optionExplanations": {
+            "A": "Plasma cells generally lack CD20.",
+            "B": "Expression is restricted to particular B-cell stages.",
+            "C": "Reverses the expression pattern.",
+            "D": "Explains relative preservation of existing antibodies.",
+            "E": "Neutrophils are not the target population."
+          },
+          "takeaway": "Anti-CD20 therapy generally spares established mature plasma cells.",
+          "hint": "Identify the antibody-secreting terminal B-cell stage.",
+          "recognition": "Anti-CD20 therapy generally spares established mature plasma cells."
+        },
+        {
+          "id": 206,
+          "topic": "Pectoralis major and latissimus dorsi",
+          "difficulty": "Hard",
+          "stem": "A 35-year-old man sustains a deep penetrating injury to the anterior axilla. Following surgical repair, examination reveals weakness of humeral adduction and internal rotation, accompanied by difficulty pushing heavy objects away from his chest. Shoulder extension and scapular depression remain relatively preserved. Electromyography demonstrates abnormalities involving a large superficial anterior thoracic muscle, while a muscle inserting onto the floor of the intertubercular sulcus remains functional. Which difference in peripheral nerve origin and muscular attachment explains preservation of the latter despite overlapping shoulder actions?",
+          "options": [
+            "Both receive medial pectoral nerve innervation exclusively",
+            "Latissimus dorsi receives thoracodorsal innervation and inserts on floor of intertubercular sulcus",
+            "Latissimus receives axillary innervation and inserts on greater tubercle",
+            "Pectoralis major receives long thoracic innervation",
+            "Both receive musculocutaneous innervation"
+          ],
+          "answer": "B",
+          "explanation": "Pectoralis major receives medial and lateral pectoral nerves and inserts on the lateral lip of the groove. Latissimus dorsi receives thoracodorsal innervation from posterior cord and inserts on its floor. Distinct nerves permit selective dysfunction.",
+          "optionExplanations": {
+            "A": "Latissimus receives thoracodorsal innervation.",
+            "B": "Distinct nerve supply explains preservation.",
+            "C": "Axillary nerve supplies deltoid and teres minor.",
+            "D": "Long thoracic supplies serratus anterior.",
+            "E": "Musculocutaneous supplies anterior arm."
+          },
+          "takeaway": "Pectoralis major inserts lateral lip, latissimus floor, teres major medial lip.",
+          "hint": "Recall the three muscular attachments around the groove.",
+          "recognition": "Pectoralis major inserts lateral lip, latissimus floor, teres major medial lip."
+        },
+        {
+          "id": 207,
+          "topic": "Collagen prolyl hydroxylation",
+          "difficulty": "Hard",
+          "stem": "A 16-year-old boy presents with recurrent fractures, progressive hearing impairment and skeletal deformities. Laboratory analysis of collagen synthesized by cultured fibroblasts demonstrates reduced 3-hydroxylation of a specific proline residue in type I collagen despite adequate vitamin C intake. Molecular testing identifies a defect in a component of the prolyl 3-hydroxylation complex within the endoplasmic reticulum. Newly synthesized collagen exhibits delayed triple-helix folding and abnormal posttranslational processing. Which mechanism explains compromised extracellular bone matrix integrity?",
+          "options": [
+            "Extracellular copper-dependent lysine oxidation as sole determinant of triple-helix folding",
+            "Propeptide removal within mature mineralized bone",
+            "Nonenzymatic glycation of extracellular collagen",
+            "Defective ER collagen modification and folding impairing normal matrix production",
+            "Increased hydroxyapatite deposition independent of collagen"
+          ],
+          "answer": "D",
+          "explanation": "The prolyl 3-hydroxylation complex, including CRTAP and P3H1, contributes to collagen processing and folding. Dysfunction can produce recessive osteogenesis imperfecta through altered modification, delayed folding and abnormal matrix integrity. This is distinct from generalized vitamin C deficiency.",
+          "optionExplanations": {
+            "A": "Lysyl oxidase acts extracellularly after secretion.",
+            "B": "Propeptide cleavage occurs after secretion.",
+            "C": "Glycation is distinct from ER collagen processing.",
+            "D": "Defective processing can compromise matrix structure.",
+            "E": "Mineral cannot fully compensate for collagen abnormalities."
+          },
+          "takeaway": "ER collagen modification and folding defects can cause osteogenesis imperfecta.",
+          "hint": "Distinguish intracellular processing from extracellular cross-linking.",
+          "recognition": "ER collagen modification and folding defects can cause osteogenesis imperfecta."
+        },
+        {
+          "id": 208,
+          "topic": "Septic prepatellar bursitis",
+          "difficulty": "Hard",
+          "stem": "A 43-year-old woman presents with rapidly progressive pain, swelling and erythema over the anterior knee after kneeling for prolonged periods at work. Ultrasonography identifies a fluid collection in the superficial prepatellar bursa. Aspiration reveals neutrophils and growth of Staphylococcus aureus. Despite considerable discomfort during direct pressure over the swelling, passive movement of the underlying knee remains relatively preserved. Which anatomical distinction explains why substantial localized inflammation can occur without the severe restriction of passive motion characteristic of intra-articular infection?",
+          "options": [
+            "The prepatellar bursa is extra-articular and facilitates movement between adjacent tissues",
+            "Every bursa directly communicates with articular cavity",
+            "Bursae cannot accumulate inflammatory fluid",
+            "Articular cavities are located within superficial skin",
+            "Passive motion directly compresses every adjacent bursa"
+          ],
+          "answer": "A",
+          "explanation": "The prepatellar bursa lies superficial to the patella and usually does not communicate with the knee joint. Infection may cause local pain and swelling with relatively preserved passive joint movement, unlike intra-articular infection. This finding alone cannot exclude septic arthritis.",
+          "optionExplanations": {
+            "A": "Extra-articular location explains the differing examination.",
+            "B": "Many bursae do not communicate with joints.",
+            "C": "Bursae can contain infected fluid.",
+            "D": "Joint cavities lie between articulating structures.",
+            "E": "Passive movement need not substantially compress a superficial bursa."
+          },
+          "takeaway": "Septic bursitis may preserve passive motion more than septic arthritis.",
+          "hint": "Determine whether infection is inside the joint cavity.",
+          "recognition": "Septic bursitis may preserve passive motion more than septic arthritis."
+        },
+        {
+          "id": 209,
+          "topic": "Dystrophic calcification",
+          "difficulty": "Hard",
+          "stem": "A 29-year-old woman presents with progressive tightening of skin over several fingers and firm subcutaneous nodules near areas exposed to repetitive mechanical stress. Laboratory evaluation reveals normal serum calcium and phosphate. Histology demonstrates calcium-containing deposits within previously injured connective tissue. Her physician explains that these deposits can develop despite normal systemic mineral homeostasis. Which local biochemical and structural changes promote mineral deposition independently of an elevated circulating calcium–phosphate product?",
+          "options": [
+            "Obligatory hypercalcemia",
+            "Excess calcitriol causing generalized mineral deposition",
+            "Local mineral nucleation within damaged tissue despite normal circulating calcium and phosphate",
+            "Primary osteoblast differentiation throughout affected tissues",
+            "Monosodium urate precipitation"
+          ],
+          "answer": "C",
+          "explanation": "Damaged tissues can provide calcium phosphate nucleation sites through altered membranes, local phosphate-containing structures and matrix abnormalities. Dystrophic calcification occurs without systemic mineral excess and may produce calcinosis cutis in systemic sclerosis.",
+          "optionExplanations": {
+            "A": "Hypercalcemia is not required.",
+            "B": "Systemic abnormalities suggest metastatic calcification.",
+            "C": "Local damage promotes mineral deposition.",
+            "D": "Calcification need not represent true bone formation.",
+            "E": "Urate produces gouty tophi."
+          },
+          "takeaway": "Dystrophic calcification occurs in damaged tissue with normal systemic mineral levels.",
+          "hint": "Distinguish local injury from systemic mineral excess.",
+          "recognition": "Dystrophic calcification occurs in damaged tissue with normal systemic mineral levels."
+        },
+        {
+          "id": 210,
+          "topic": "Glucocorticoid myopathy",
+          "difficulty": "Hard",
+          "stem": "A 67-year-old man presents with proximal weakness several months after beginning high-dose glucocorticoid therapy for an inflammatory disorder. Examination reveals symmetrical hip and shoulder girdle weakness without substantial tenderness. Serum creatine kinase remains within the reference range. Muscle biopsy demonstrates selective atrophy of a skeletal muscle fiber population without prominent inflammation or necrosis. Which combination of altered protein turnover and preferential fiber susceptibility explains weakness without biochemical evidence of substantial muscle membrane destruction?",
+          "options": [
+            "Complement-mediated microvascular injury",
+            "Extensive sarcolemmal rupture with marked CK elevation",
+            "Acetylcholine receptor autoimmunity",
+            "Selective intrafusal fiber destruction",
+            "Reduced anabolic signaling and increased proteolysis preferentially affecting type II fibers"
+          ],
+          "answer": "E",
+          "explanation": "Chronic glucocorticoid exposure suppresses muscle protein synthesis and promotes catabolic pathways including ubiquitin–proteasome degradation. Preferential type II fiber atrophy produces painless proximal weakness without extensive necrosis, so CK may remain normal.",
+          "optionExplanations": {
+            "A": "Classic dermatomyositis mechanism.",
+            "B": "Would typically elevate CK.",
+            "C": "Myasthenia affects transmission.",
+            "D": "Muscle spindles are not selectively targeted.",
+            "E": "Altered protein balance explains selective atrophy."
+          },
+          "takeaway": "Steroid myopathy commonly causes painless proximal weakness and normal CK.",
+          "hint": "Consider fiber shrinkage without widespread destruction.",
+          "recognition": "Steroid myopathy commonly causes painless proximal weakness and normal CK."
+        },
+        {
+          "id": 211,
+          "topic": "Flexor carpi radialis",
+          "difficulty": "Hard",
+          "stem": "A 24-year-old man presents with persistent wrist pain and weakness following a deep laceration of the distal anterior forearm. Attempted wrist flexion produces ulnar deviation. Flexion of the interphalangeal joints remains intact and no cutaneous sensory abnormalities are present. Imaging demonstrates isolated disruption of a tendon traveling through a separate fibro-osseous passage adjacent to the carpal tunnel. Which anatomical course, distal attachment and force direction explain altered wrist movement following injury?",
+          "options": [
+            "FCU insertion onto pisiform producing ulnar deviation",
+            "Palmaris longus insertion onto palmar aponeurosis",
+            "FDS insertion onto middle phalanges",
+            "FCR travels through a separate canal to second metacarpal base and radially deviates wrist",
+            "FPL travels through carpal tunnel to distal thumb phalanx"
+          ],
+          "answer": "D",
+          "explanation": "FCR passes through a separate canal associated with trapezium and retinaculum, inserting mainly on the second metacarpal base, often with third metacarpal contribution. It flexes and radially deviates wrist; injury leaves FCU relatively unopposed.",
+          "optionExplanations": {
+            "A": "FCU produces the remaining ulnar bias.",
+            "B": "Primarily tensions palmar aponeurosis.",
+            "C": "Flexes PIP joints.",
+            "D": "Loss of radial flexor explains abnormal movement.",
+            "E": "Flexes thumb IP joint."
+          },
+          "takeaway": "FCR lies outside the main carpal tunnel and produces radial deviation.",
+          "hint": "Identify the flexor pulling toward the radial side.",
+          "recognition": "FCR lies outside the main carpal tunnel and produces radial deviation."
+        },
+        {
+          "id": 212,
+          "topic": "COMP-associated pseudoachondroplasia",
+          "difficulty": "Hard",
+          "stem": "A 13-year-old girl presents with disproportionate short stature, bilateral lower-extremity deformities and joint widening. Radiographs demonstrate abnormalities of epiphyses and metaphyses of multiple long bones. Molecular testing identifies a COMP variant associated with pseudoachondroplasia. Cultured chondrocytes demonstrate retention of abnormal matrix protein within rough endoplasmic reticulum and increased cellular stress-response proteins. Which interaction between defective matrix protein processing and premature chondrocyte dysfunction explains impaired longitudinal skeletal growth?",
+          "options": [
+            "Increased osteoclast hydroxyapatite degradation",
+            "Intracellular retention of abnormal cartilage oligomeric matrix protein causing chondrocyte stress and dysfunction",
+            "Defective epidermal anchoring fibrils",
+            "Increased dystrophin degradation",
+            "Excess FGF23-mediated phosphate wasting"
+          ],
+          "answer": "B",
+          "explanation": "COMP supports cartilage matrix organization. Abnormal protein can accumulate in rough ER, induce stress and premature chondrocyte loss, and disrupt extracellular matrix organization. These changes compromise growth plate activity.",
+          "optionExplanations": {
+            "A": "Does not explain protein retention.",
+            "B": "Intracellular stress and matrix abnormalities impair growth.",
+            "C": "Type VII collagen mechanism.",
+            "D": "Muscular dystrophy mechanism.",
+            "E": "Phosphate-wasting mechanism."
+          },
+          "takeaway": "COMP mutations can cause pseudoachondroplasia through matrix abnormalities and ER stress.",
+          "hint": "Consider how a misfolded extracellular protein damages its producing cell.",
+          "recognition": "COMP mutations can cause pseudoachondroplasia through matrix abnormalities and ER stress."
+        },
+        {
+          "id": 213,
+          "topic": "Rheumatoid arthritis citrullination",
+          "difficulty": "Hard",
+          "stem": "A 59-year-old woman presents with progressive pain and swelling of small hand joints, most pronounced during the first several hours after awakening. Laboratory evaluation identifies antibodies against proteins containing an amino acid produced through posttranslational modification of arginine. Genetic testing identifies an HLA class II allele associated with inflammatory arthritis susceptibility. Which relationship between enzymatic modification, peptide binding and adaptive immune activation explains how normally tolerated self-proteins may become autoimmune targets?",
+          "options": [
+            "Lysyl hydroxylase converts lysine to hydroxylysine",
+            "Vitamin K-dependent γ-carboxylation of glutamate",
+            "Nonenzymatic advanced glycation",
+            "Protein dephosphorylation",
+            "PAD converts protein-bound arginine to citrulline, generating modified peptides capable of promoting autoreactivity"
+          ],
+          "answer": "E",
+          "explanation": "PAD enzymes convert arginine to citrulline, altering charge and antigenic properties. Susceptible HLA-DRB1 shared-epitope alleles can influence presentation of modified peptides, contributing to autoreactive responses and anti-citrullinated protein antibodies.",
+          "optionExplanations": {
+            "A": "Collagen maturation mechanism.",
+            "B": "Calcium-binding protein modification.",
+            "C": "Chemically distinct from citrullination.",
+            "D": "Does not generate citrulline.",
+            "E": "Explains modified self-antigen recognition."
+          },
+          "takeaway": "Citrullination and HLA-DRB1 susceptibility contribute to RA pathogenesis.",
+          "hint": "Identify the enzyme modifying protein-bound arginine.",
+          "recognition": "Citrullination and HLA-DRB1 susceptibility contribute to RA pathogenesis."
+        },
+        {
+          "id": 214,
+          "topic": "Alopecia areata",
+          "difficulty": "Hard",
+          "stem": "A 38-year-old man presents with sharply demarcated areas of scalp hair loss. Examination reveals smooth skin without fibrosis and short hairs narrowing toward proximal ends. Histology demonstrates lymphocytic infiltration surrounding bulbs of actively growing follicles, while epithelial stem cell compartments remain relatively preserved. Which alteration in local immune regulation permits inflammatory cells to disrupt hair growth, and why does preservation of follicular stem cells permit subsequent regeneration?",
+          "options": [
+            "Collapse of follicular immune privilege with T-cell injury to hair bulb and preserved stem cells",
+            "Permanent stem cell destruction through fibrosis",
+            "Autoantibodies against type VII collagen",
+            "Primary loss of sebaceous lipid production",
+            "Fungal destruction of nail matrix"
+          ],
+          "answer": "A",
+          "explanation": "Alopecia areata involves collapse of anagen follicle immune privilege and cytotoxic T-cell/interferon-associated responses. Preserved epithelial stem cells allow regrowth when inflammation subsides, unlike scarring alopecia.",
+          "optionExplanations": {
+            "A": "Bulb inflammation impairs growth without eliminating regenerative capacity.",
+            "B": "Produces scarring alopecia.",
+            "C": "Associated with blistering disorders.",
+            "D": "Does not explain follicular immune response.",
+            "E": "Unrelated to patchy scalp hair loss."
+          },
+          "takeaway": "Alopecia areata is nonscarring and may permit regrowth.",
+          "hint": "Determine whether follicular regenerative structures survive.",
+          "recognition": "Alopecia areata is nonscarring and may permit regrowth."
+        },
+        {
+          "id": 215,
+          "topic": "Temporal summation and tetanus",
+          "difficulty": "Hard",
+          "stem": "A 21-year-old woman participates in a physiological study of skeletal muscle responses to repeated electrical stimulation. During successive stimuli delivered at increasingly short intervals, tension progressively increases despite preservation of individual action potential amplitude. At high stimulation frequencies, individual mechanical responses become indistinguishable. Intracellular calcium does not completely return to baseline between stimuli. Which difference between electrical excitation and calcium-dependent contraction explains progressive summation of force without summation of individual action potentials?",
+          "options": [
+            "Fusion of action potentials into larger electrical potentials",
+            "Progressive elimination of calcium during stimulation",
+            "Repeated calcium release before complete reuptake allowing mechanical summation",
+            "Increasing action potential amplitude determines force",
+            "Complete inhibition of cross-bridges between stimuli"
+          ],
+          "answer": "C",
+          "explanation": "Muscle action potentials are much shorter than mechanical twitches. Additional stimuli before complete calcium reuptake maintain activation and produce overlapping mechanical responses, progressing from summation to unfused or fused tetanus.",
+          "optionExplanations": {
+            "A": "Action potentials remain discrete.",
+            "B": "Incomplete calcium removal supports summation.",
+            "C": "Mechanical contraction outlasts electrical excitation.",
+            "D": "Action potential amplitude is relatively constant.",
+            "E": "Continued cross-bridge activity contributes to force."
+          },
+          "takeaway": "Temporal summation is mechanical, not summation of action potential amplitudes.",
+          "hint": "Compare electrical and mechanical response durations.",
+          "recognition": "Temporal summation is mechanical, not summation of action potential amplitudes."
+        },
+        {
+          "id": 216,
+          "topic": "Cubital tunnel syndrome",
+          "difficulty": "Hard",
+          "stem": "A 46-year-old man presents with medial elbow pain and intermittent paresthesias in the little finger and medial ring finger. Symptoms worsen with prolonged elbow flexion while speaking on the telephone. Dynamic ultrasonography demonstrates changes in the dimensions of a fibro-osseous tunnel posterior to the medial epicondyle during flexion. Electrophysiological testing reveals slowed conduction across the region. Which interaction between nerve excursion, tunnel geometry and tensile stress explains worsening neurological symptoms even without direct external pressure?",
+          "options": [
+            "Flexion enlarges tunnel and reduces nerve tension",
+            "Flexion selectively compresses median nerve at carpal tunnel",
+            "Flexion eliminates need for nerve excursion",
+            "Extension invariably obstructs ulnar nerve",
+            "Flexion reduces available cubital tunnel space and increases ulnar strain and pressure"
+          ],
+          "answer": "E",
+          "explanation": "Flexion changes cubital tunnel geometry, increasing the length the ulnar nerve must accommodate and potentially reducing cross-sectional area. Increased traction and pressure may impair perfusion and conduction.",
+          "optionExplanations": {
+            "A": "Flexion generally increases mechanical stress.",
+            "B": "Median carpal tunnel compression is distinct.",
+            "C": "The nerve must accommodate changing geometry.",
+            "D": "Obstruction is not inevitable in extension.",
+            "E": "Combined traction and compression explain positional symptoms."
+          },
+          "takeaway": "Elbow flexion can increase cubital tunnel pressure and nerve strain.",
+          "hint": "Consider a nerve passing behind a flexing joint.",
+          "recognition": "Elbow flexion can increase cubital tunnel pressure and nerve strain."
+        },
+        {
+          "id": 217,
+          "topic": "Adynamic bone disease",
+          "difficulty": "Hard",
+          "stem": "A 62-year-old woman with longstanding chronic kidney disease presents with diffuse bone pain and recurrent fractures. She previously underwent treatment for secondary hyperparathyroidism and now has persistently low PTH. Bone biopsy reveals markedly reduced osteoblast and osteoclast activity with minimal new bone formation. Unlike patients with severe vitamin D deficiency, she does not demonstrate substantial accumulation of unmineralized osteoid. Which alteration in skeletal remodeling coupling explains increased fracture susceptibility despite absence of excessive osteoclastic resorption?",
+          "options": [
+            "Excessive resorption due to secondary hyperparathyroidism",
+            "Isolated mineralization failure with extensive osteoid",
+            "Suppression of both resorption and formation limiting repair of microdamage",
+            "Excessive Wnt-driven bone formation",
+            "Increased growth plate proliferation"
+          ],
+          "answer": "C",
+          "explanation": "Adynamic bone disease is a low-turnover renal osteodystrophy. Excessive PTH suppression and other factors reduce remodeling, limiting replacement of mechanically fatigued or damaged bone even without marked osteoid accumulation.",
+          "optionExplanations": {
+            "A": "Describes high-turnover renal disease.",
+            "B": "Suggests osteomalacia.",
+            "C": "Inadequate remodeling compromises material quality.",
+            "D": "Excessive formation is not characteristic.",
+            "E": "Unrelated to adult renal bone disease."
+          },
+          "takeaway": "Adynamic bone disease is low-turnover renal osteodystrophy.",
+          "hint": "Consider why remodeling is required even without excessive bone loss.",
+          "recognition": "Adynamic bone disease is low-turnover renal osteodystrophy."
+        },
+        {
+          "id": 218,
+          "topic": "Acne vulgaris",
+          "difficulty": "Hard",
+          "stem": "A 19-year-old man presents with recurrent inflammatory lesions of face, upper chest and back. Examination demonstrates open and closed comedones, inflammatory papules and deeper nodules. Histology reveals keratinous material within dilated pilosebaceous units followed by follicular wall disruption and dermal inflammation. Microbiology identifies activity of an anaerobic organism normally associated with human skin. Which sequence involving follicular keratinization, sebaceous lipids, microbial metabolism and innate immune activation explains progression from obstruction to a potentially scarring lesion?",
+          "options": [
+            "Primary cytotoxic melanocyte destruction",
+            "Autoimmune hemidesmosomal disruption",
+            "Bacterial skeletal muscle invasion",
+            "Follicular hyperkeratinization and sebum accumulation with microbial-associated inflammation and possible rupture",
+            "Absence of resident microorganisms"
+          ],
+          "answer": "D",
+          "explanation": "Abnormal follicular keratinization and sebum contribute to microcomedones. Cutibacterium acnes activity and host inflammation can promote follicular wall rupture, releasing contents into dermis and causing nodules and scars.",
+          "optionExplanations": {
+            "A": "Vitiligo mechanism.",
+            "B": "Bullous pemphigoid mechanism.",
+            "C": "Does not explain comedones.",
+            "D": "Integrates the principal acne mechanisms.",
+            "E": "C. acnes is part of normal microbiota."
+          },
+          "takeaway": "Acne involves follicular obstruction, sebum, C. acnes and inflammation.",
+          "hint": "Trace obstruction through follicular rupture.",
+          "recognition": "Acne involves follicular obstruction, sebum, C. acnes and inflammation."
+        },
+        {
+          "id": 219,
+          "topic": "Coracoclavicular ligament injury",
+          "difficulty": "Hard",
+          "stem": "A 33-year-old woman presents with lateral shoulder pain and instability after falling onto her upper extremity. Radiographs demonstrate superior displacement of the distal clavicle relative to the acromion. Examination reveals discomfort during movements transferring upper-extremity weight through the shoulder girdle. MRI demonstrates disruption of two ligamentous structures extending between the clavicle and coracoid process. Which mechanical relationship explains substantial vertical displacement despite preservation of the sternoclavicular articulation?",
+          "options": [
+            "Conoid and trapezoid ligaments suspend and stabilize scapula relative to clavicle",
+            "Coracoacromial ligament connects scapula to sternum",
+            "Transverse humeral ligament provides principal AC vertical stability",
+            "Inferior glenohumeral ligament prevents clavicular displacement",
+            "Sternoclavicular joint directly fixes acromion to axial skeleton"
+          ],
+          "answer": "A",
+          "explanation": "Conoid and trapezoid ligaments form the coracoclavicular complex, providing vertical AC stability. Disruption allows scapula and upper limb to descend relative to the clavicle, which remains attached to axial skeleton through SC joint.",
+          "optionExplanations": {
+            "A": "These ligaments maintain scapula–clavicle relationship.",
+            "B": "Coracoacromial ligament joins two scapular processes.",
+            "C": "Associated with biceps tendon stability.",
+            "D": "Stabilizes glenohumeral joint.",
+            "E": "SC joint connects clavicle, not acromion."
+          },
+          "takeaway": "Coracoclavicular disruption causes substantial vertical AC instability.",
+          "hint": "Identify ligaments suspending scapular weight from clavicle.",
+          "recognition": "Coracoclavicular disruption causes substantial vertical AC instability."
+        },
+        {
+          "id": 220,
+          "topic": "Myotonia congenita",
+          "difficulty": "Hard",
+          "stem": "A 41-year-old man presents with longstanding recurrent muscle stiffness, especially when initiating movement after rest. He occasionally experiences brief weakness at the onset of activity but has no persistent progressive weakness. Genetic analysis identifies a pathogenic variant affecting a skeletal muscle chloride channel. Electrophysiology demonstrates repetitive action potentials following voluntary contraction, particularly after inactivity. His stiffness improves with repeated activity. Which normal contribution of chloride conductance explains why reduced channel function increases repetitive excitation after a normal motor neuron stimulus?",
+          "options": [
+            "Increased sodium channel inactivation alone",
+            "Reduced ClC-1-mediated chloride conductance decreasing membrane electrical stability",
+            "Acetylcholine receptor autoimmunity",
+            "Increased lysosomal glycogen accumulation",
+            "Persistent osteoclast calcium channel activation"
+          ],
+          "answer": "B",
+          "explanation": "CLCN1 encodes ClC-1, which contributes substantially to resting muscle membrane conductance. Reduced chloride conductance allows depolarizing influences such as tubular potassium accumulation to trigger repetitive action potentials. Repeated activity often improves stiffness through the warm-up phenomenon.",
+          "optionExplanations": {
+            "A": "Sodium channel disorders are distinct.",
+            "B": "Reduced stabilizing conductance increases excitability.",
+            "C": "Myasthenia causes fatigable weakness.",
+            "D": "Pompe disease mechanism.",
+            "E": "Unrelated to muscle excitation."
+          },
+          "takeaway": "CLCN1 dysfunction causes myotonia congenita with warm-up phenomenon.",
+          "hint": "Identify the conductance buffering depolarizing disturbances.",
+          "recognition": "CLCN1 dysfunction causes myotonia congenita with warm-up phenomenon."
+        },
+        {
+          "id": 221,
+          "topic": "Undifferentiated pleomorphic sarcoma",
+          "difficulty": "Hard",
+          "stem": "A 70-year-old man presents with a rapidly enlarging painless deep posterior thigh mass. MRI reveals a heterogeneous lesion with hemorrhage and necrosis. Histology demonstrates markedly pleomorphic spindle cells, atypical multinucleated cells and abnormal mitoses. Extensive immunohistochemical and molecular evaluation fails to identify skeletal muscle, smooth muscle, adipocytic, neural or other specific differentiation. Which diagnostic principle explains why the lesion must be classified after exclusion of other malignancies with overlapping morphology rather than solely on cellular appearance?",
+          "options": [
+            "All pleomorphic malignancies are osteosarcomas",
+            "Giant cells establish giant cell tumor",
+            "Pleomorphism establishes smooth muscle differentiation",
+            "Undifferentiated pleomorphic sarcoma requires exclusion of other malignancies with identifiable differentiation",
+            "All high-grade spindle tumors are synovial sarcomas"
+          ],
+          "answer": "D",
+          "explanation": "UPS is a high-grade mesenchymal malignancy lacking specific demonstrable differentiation after appropriate evaluation. Pleomorphism and atypical mitoses are shared by multiple tumor types; ancillary testing and clinicoradiological correlation help exclude alternative diagnoses.",
+          "optionExplanations": {
+            "A": "Osteosarcoma requires malignant osteoid.",
+            "B": "Giant cells are nonspecific.",
+            "C": "Smooth muscle lineage requires supporting evidence.",
+            "D": "UPS is a diagnosis of exclusion.",
+            "E": "Synovial sarcoma has characteristic molecular findings."
+          },
+          "takeaway": "UPS lacks identifiable differentiation after diagnostic exclusion.",
+          "hint": "Determine whether pleomorphism establishes lineage.",
+          "recognition": "UPS lacks identifiable differentiation after diagnostic exclusion."
+        },
+        {
+          "id": 222,
+          "topic": "Inherited erythromelalgia",
+          "difficulty": "Hard",
+          "stem": "A 30-year-old woman presents with recurrent painful erythema of hands and feet precipitated by warmth and prolonged exercise and relieved by cooling. Affected extremities become visibly red and hot during episodes. Genetic analysis identifies a gain-of-function variant in a peripheral sensory neuron sodium channel. Electrophysiological testing demonstrates activation at more negative potentials than normal. Which alteration in nociceptor excitability explains severe burning pain in response to relatively innocuous physiological changes in tissue temperature?",
+          "options": [
+            "Nav1.7 loss preventing nociceptor activation",
+            "Nav1.7 gain shifting activation toward negative potentials and lowering excitation threshold",
+            "Loss of skeletal muscle Nav1.4",
+            "Reduced sensory neuron thermal responsiveness",
+            "Acetylcholine receptor autoimmunity"
+          ],
+          "answer": "B",
+          "explanation": "SCN9A gain-of-function variants affecting Nav1.7 may shift activation toward more negative potentials. Smaller generator potentials can initiate action potentials, contributing to nociceptor hyperexcitability and burning pain. Loss-of-function variants can instead cause congenital pain insensitivity.",
+          "optionExplanations": {
+            "A": "Loss of function may produce pain insensitivity.",
+            "B": "Lower threshold explains hyperexcitability.",
+            "C": "Nav1.4 predominantly regulates muscle excitability.",
+            "D": "Responsiveness is increased.",
+            "E": "Concerns neuromuscular transmission."
+          },
+          "takeaway": "SCN9A gain and loss can cause opposite pain phenotypes.",
+          "hint": "Consider how a negative activation shift affects firing threshold.",
+          "recognition": "SCN9A gain and loss can cause opposite pain phenotypes."
+        },
+        {
+          "id": 223,
+          "topic": "Adhesive capsulitis",
+          "difficulty": "Hard",
+          "stem": "A 55-year-old man develops progressive restriction of shoulder motion several months after surgery for an unrelated upper-extremity injury. Examination reveals marked limitation of both active and passive glenohumeral motion, particularly external rotation. MRI demonstrates capsular thickening and rotator interval inflammation without a full-thickness rotator cuff tear. Histology reveals activated fibroblasts, collagen deposition and contractile myofibroblasts. Which interaction between capsular remodeling and humeral rotation explains restricted passive movement even when surrounding muscles are relaxed?",
+          "options": [
+            "Isolated loss of voluntary deltoid activation",
+            "Complete long-head biceps rupture",
+            "Selective supraspinatus weakness without capsular abnormality",
+            "Radial nerve compression in humeral groove",
+            "Capsular fibrosis and contracture reducing compliance and mechanically limiting rotation"
+          ],
+          "answer": "E",
+          "explanation": "Inflammation and fibrosis of the capsule and rotator interval increase collagen accumulation and tissue contraction. Reduced compliance restricts humeral movement independently of muscle activation, prominently affecting external rotation.",
+          "optionExplanations": {
+            "A": "Would mainly limit active motion.",
+            "B": "Does not usually cause global capsular restriction.",
+            "C": "Does not explain passive limitation.",
+            "D": "Produces different motor and sensory findings.",
+            "E": "Fibrotic contracture explains restriction of passive motion."
+          },
+          "takeaway": "Adhesive capsulitis restricts both active and passive shoulder motion.",
+          "hint": "Identify the structure capable of mechanically limiting relaxed movement.",
+          "recognition": "Adhesive capsulitis restricts both active and passive shoulder motion."
+        },
+        {
+          "id": 224,
+          "topic": "Mastocytosis",
+          "difficulty": "Hard",
+          "stem": "A 36-year-old woman presents with recurrent generalized urticaria, flushing, abdominal cramping and lightheadedness. Examination reveals brownish cutaneous macules that become erythematous and elevated after gentle mechanical irritation. Skin biopsy demonstrates increased cells containing abundant metachromatic granules. Molecular analysis identifies constitutive activation of a receptor tyrosine kinase involved in survival and proliferation of these cells. Which relationship between abnormal receptor signaling, expansion of the cell population and release of preformed inflammatory mediators explains persistent lesions and intermittent systemic symptoms?",
+          "options": [
+            "Constitutive KIT signaling promoting mast cell expansion with episodic mediator release",
+            "Constitutive RANK signaling producing osteoclast proliferation in skin",
+            "Dystrophin loss causing degranulation",
+            "Desmoglein 1 cleavage",
+            "Increased melanin synthesis alone"
+          ],
+          "answer": "A",
+          "explanation": "Activating KIT variants can promote mast cell survival and accumulation. Mechanical or other triggers can induce histamine, tryptase and other mediator release, producing Darier sign and systemic symptoms. Additional evaluation is needed to classify systemic involvement.",
+          "optionExplanations": {
+            "A": "Explains abnormal mast cell burden and episodic symptoms.",
+            "B": "RANK primarily regulates osteoclasts.",
+            "C": "Dystrophin loss causes muscular dystrophy.",
+            "D": "Causes toxin-mediated blistering.",
+            "E": "Pigment alone does not explain whealing."
+          },
+          "takeaway": "Mastocytosis may involve KIT activation and mediator release.",
+          "hint": "Identify the granulated cell regulated by stem cell factor receptor.",
+          "recognition": "Mastocytosis may involve KIT activation and mediator release."
+        },
+        {
+          "id": 225,
+          "topic": "Anabolic resistance",
+          "difficulty": "Hard",
+          "stem": "A 72-year-old woman presents with progressive difficulty rising from a chair and climbing stairs. She has engaged in minimal physical activity for years and consumes little dietary protein. Imaging demonstrates reduced contractile tissue volume and intramuscular adipose infiltration. After a protein-rich meal, measurements reveal a smaller increase in skeletal muscle protein synthesis than in younger adults consuming comparable protein. Which age-associated alteration in nutrient-responsive anabolic signaling explains reduced ability to maintain muscle protein mass despite circulating amino acids?",
+          "options": [
+            "Increased synthesis following all nutritional stimuli",
+            "Complete absence of amino acid absorption",
+            "Reduced anabolic responsiveness to amino acids involving impaired protein synthesis signaling such as mTORC1",
+            "Constitutive myosin synthesis regardless of nutrition",
+            "Increased fast motor unit formation"
+          ],
+          "answer": "C",
+          "explanation": "Anabolic resistance is a diminished protein synthesis response to stimuli such as amino acids and exercise. Aging, inactivity and metabolic or inflammatory factors can impair nutrient-responsive signaling, including mTORC1 pathways, contributing to net protein loss.",
+          "optionExplanations": {
+            "A": "Response is reduced.",
+            "B": "Can occur despite amino acid availability.",
+            "C": "Reduced muscle responsiveness explains the measured deficit.",
+            "D": "Increased synthesis would favor mass preservation.",
+            "E": "Aging commonly involves motor unit loss and remodeling."
+          },
+          "takeaway": "Anabolic resistance contributes to sarcopenia.",
+          "hint": "Distinguish nutrient availability from tissue responsiveness.",
+          "recognition": "Anabolic resistance contributes to sarcopenia."
+        }
+      ]
     }
   }
 };
