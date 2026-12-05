@@ -50,14 +50,15 @@ main{max-width:1160px;margin:auto;padding:24px 18px 70px}.dashboard{display:grid
   </div>
  </section>
 
- <div class="section-head"><div><div class="panel-kicker">Practice Library</div><h2>20 Practice Quizzes</h2></div><div class="section-note">Each set contains 25 questions across mixed module topics. Scores shown here are isolated from every other MegaHub quiz. All 20 sets are currently awaiting publication.</div></div>
+ <div class="section-head"><div><div class="panel-kicker">Practice Library</div><h2>20 Practice Quizzes</h2></div><div class="section-note">Each set contains 25 questions across mixed module topics. Scores shown here are isolated from every other MegaHub quiz. Sets unlock as their complete question banks are published.</div></div>
  <div class="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="not-started">Not Started</button><button class="filter" data-filter="in-progress">In Progress</button><button class="filter" data-filter="completed">Completed</button></div>
  <section class="grid" id="quizGrid"></section>
  <div class="callout"><strong>Interaction model:</strong> one question at a time → motivation toast → highlight/strikeout/hint/confidence → submit → immediate grading → Advanced Explanation → next question. Your running score stays out of the way until the quiz is finished.</div>
 </main>
 
+<script src="vignette-data.js?v=20261205"></script>
 <script>
-const BANK={totalQuizzes:20,quizzes:{}};
+const BANK=window.MSK_VIGNETTE_BANK||{totalQuizzes:20,quizzes:{}};
 const PREFIX='msk:vignette:quiz:';
 const TARGET_KEY='msk:vignette:target-average:v1';
 const REVIEW_KEY='msk:vignette:review-bank:v1';
@@ -67,7 +68,7 @@ function readState(n){try{return JSON.parse(localStorage.getItem(PREFIX+n+':v1')
 function readReview(){try{return JSON.parse(localStorage.getItem(REVIEW_KEY)||'[]')}catch(e){return []}}
 function statusFor(s){if(!s)return 'not-started';if(s.completed)return 'completed';if((s.currentIndex||0)>0||Object.keys(s.answers||{}).length)return 'in-progress';return 'not-started'}
 function renderCards(){grid.innerHTML='';for(let n=1;n<=BANK.totalQuizzes;n++){
- const s=readState(n),status=statusFor(s),hasData=!!BANK.quizzes[n];
+ const s=readState(n),status=statusFor(s),hasData=Array.isArray(BANK.quizzes[n]?.questions)&&BANK.quizzes[n].questions.length===25;
  if(filter!=='all'&&filter!==status)continue;
  const card=document.createElement(hasData?'a':'article');card.className='card'+(hasData?'':' disabled');if(hasData)card.href='quiz.html?quiz='+n;
  const label=status==='completed'?'Completed':status==='in-progress'?'In Progress':hasData?'Ready':'Coming soon';
