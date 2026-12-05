@@ -1260,6 +1260,636 @@ window.MSK_VIGNETTE_BANK = {
           "recognition": "Ligaments provide sensory as well as mechanical stability."
         }
       ]
+    },
+    "3": {
+      "title": "Practice Quiz 3",
+      "questions": [
+        {
+          "id": 51,
+          "topic": "Femoral head vascular supply",
+          "difficulty": "Hard",
+          "stem": "A 28-year-old man sustains a displaced intracapsular fracture of the femoral neck following a motor vehicle collision. Despite successful reduction and internal fixation, he develops progressively worsening groin pain several months later. MRI demonstrates a region of abnormal marrow signal within the femoral head, followed by subchondral collapse. The orthopedic surgeon explains that the original fracture disrupted vessels traveling along the surface of the femoral neck, whereas a smaller vessel entering through the ligament of the femoral head remained intact. Which anatomical origin and course of the disrupted vessels explain why preservation of the latter vessel was insufficient to prevent this complication?",
+          "options": [
+            "Inferior gluteal branches entering through greater trochanter",
+            "Obturator branches supplying the entire adult femoral head",
+            "Superior gluteal branches traveling through the labrum",
+            "Lateral circumflex femoral branches entering exclusively through the fovea",
+            "Retinacular branches predominantly arising from the medial circumflex femoral artery"
+          ],
+          "answer": "E",
+          "explanation": "The medial circumflex femoral artery supplies most of the adult femoral head through retinacular vessels along the neck. Intracapsular fractures disrupt these vessels; the foveal artery generally cannot compensate.",
+          "optionExplanations": {
+            "A": "Not the dominant epiphyseal circulation.",
+            "B": "Overstates the foveal artery contribution.",
+            "C": "Not the principal femoral head circulation.",
+            "D": "Misidentifies the dominant source and entry site.",
+            "E": "These vessels are vulnerable to intracapsular fracture."
+          },
+          "takeaway": "Displaced intracapsular neck fractures threaten retinacular perfusion.",
+          "hint": "Consider which vessels run along the femoral neck.",
+          "recognition": "Displaced intracapsular neck fractures threaten retinacular perfusion."
+        },
+        {
+          "id": 52,
+          "topic": "Osteogenesis imperfecta",
+          "difficulty": "Hard",
+          "stem": "A 4-year-old boy is evaluated for recurrent fractures, progressive bowing of the lower extremities, and delayed acquisition of motor milestones. Examination reveals blue discoloration of the sclerae and abnormal development of the teeth. Genetic analysis identifies a missense mutation that replaces a glycine residue with a bulkier amino acid within the repeating sequence of a structural protein. Cultured fibroblasts demonstrate delayed assembly and excessive posttranslational modification of the affected protein. Which feature of its normal three-dimensional organization explains why substitution of this particular amino acid produces widespread connective tissue abnormalities?",
+          "options": [
+            "Glycine-mediated disulfide bonds",
+            "Glycine-dependent basement membrane sheet assembly",
+            "Small glycine residues permitting tight packing within collagen triple helix",
+            "Glycine phosphorylation regulating mineralization",
+            "Glycine-mediated elastin cross-links"
+          ],
+          "answer": "C",
+          "explanation": "Every third residue in collagen is glycine. Its small side chain fits into the helix core; bulkier substitutions delay folding and disrupt type I collagen structure, causing systemic tissue fragility.",
+          "optionExplanations": {
+            "A": "Disulfide bonds involve cysteine.",
+            "B": "Type I collagen is fibrillar, not a basement membrane sheet.",
+            "C": "Glycine permits close packing of the three chains.",
+            "D": "This is not glycine's structural role.",
+            "E": "Elastin cross-linking involves lysine derivatives."
+          },
+          "takeaway": "Gly-X-Y repeats are essential to the collagen triple helix.",
+          "hint": "Consider steric constraints at the center of the helix.",
+          "recognition": "Gly-X-Y repeats are essential to the collagen triple helix."
+        },
+        {
+          "id": 53,
+          "topic": "Atopic dermatitis",
+          "difficulty": "Hard",
+          "stem": "A 19-year-old woman presents with intensely pruritic skin lesions involving the antecubital and popliteal fossae. She has a history of allergic rhinitis and childhood asthma. Examination reveals excoriations, dry skin, and thickening of chronically affected areas. Genetic testing identifies a loss-of-function variant affecting a protein involved in aggregation of keratin intermediate filaments during terminal epidermal differentiation. Measurements demonstrate increased transepidermal water loss even in clinically unaffected skin. Which alteration in the biochemical composition and organization of the outermost epidermal layer most directly links this genetic defect to her increased susceptibility to cutaneous inflammation?",
+          "options": [
+            "Loss of type VII collagen anchoring fibrils",
+            "Reduced filaggrin-dependent keratin organization and natural moisturizing factors",
+            "Autoantibody-mediated desmoglein 3 destruction",
+            "Increased melanocyte proliferation",
+            "Excess epidermal calcium deposition"
+          ],
+          "answer": "B",
+          "explanation": "Filaggrin aggregates keratin during differentiation. Its degradation products contribute to natural moisturizing factors and skin acidity. Deficiency impairs stratum corneum barrier function, increases water loss, and facilitates allergen entry.",
+          "optionExplanations": {
+            "A": "Type VII collagen defects cause a different blistering disorder.",
+            "B": "Filaggrin loss compromises hydration and barrier integrity.",
+            "C": "Desmoglein 3 autoimmunity causes pemphigus.",
+            "D": "Melanocyte proliferation does not account for water loss.",
+            "E": "Calcium deposition is not the mechanism."
+          },
+          "takeaway": "Filaggrin deficiency links barrier dysfunction to atopic inflammation.",
+          "hint": "Identify a protein whose breakdown products retain moisture.",
+          "recognition": "Filaggrin deficiency links barrier dysfunction to atopic inflammation."
+        },
+        {
+          "id": 54,
+          "topic": "Bisphosphonates",
+          "difficulty": "Hard",
+          "stem": "A 61-year-old woman with osteoporosis begins treatment with a medication that selectively binds to mineralized bone surfaces and is subsequently internalized by cells actively resorbing bone. Several months later, biochemical markers of bone resorption have declined substantially. Laboratory studies demonstrate impaired formation of the specialized membrane structures these cells require for attachment to bone and secretion of resorptive substances. The medication inhibits an enzyme within the mevalonate pathway. Which downstream posttranslational modification is impaired, and how does this alteration interfere with the normal cellular machinery of bone resorption?",
+          "options": [
+            "Impaired collagen hydroxylation",
+            "Impaired histone acetylation",
+            "Reduced osteoblast receptor glycosylation",
+            "Reduced prenylation of small GTP-binding proteins",
+            "Increased phosphorylation of osteoclast contractile proteins"
+          ],
+          "answer": "D",
+          "explanation": "Nitrogen-containing bisphosphonates inhibit farnesyl pyrophosphate synthase, reducing isoprenoids necessary for small GTPase prenylation. This disrupts cytoskeletal organization, vesicular trafficking and ruffled border function.",
+          "optionExplanations": {
+            "A": "Hydroxylation concerns collagen maturation.",
+            "B": "Acetylation regulates transcription.",
+            "C": "This is not the principal drug target.",
+            "D": "Small GTPases require lipid modifications for membrane-associated function.",
+            "E": "This does not explain mevalonate pathway inhibition."
+          },
+          "takeaway": "Nitrogen-containing bisphosphonates impair osteoclast protein prenylation.",
+          "hint": "Think of lipid modifications that anchor signaling proteins to membranes.",
+          "recognition": "Nitrogen-containing bisphosphonates impair osteoclast protein prenylation."
+        },
+        {
+          "id": 55,
+          "topic": "Posterior interosseous neuropathy",
+          "difficulty": "Hard",
+          "stem": "A 46-year-old man presents with progressive difficulty extending his fingers following several months of repetitive occupational forearm movements. Examination demonstrates marked weakness of metacarpophalangeal joint extension and thumb extension. Wrist extension is preserved but accompanied by radial deviation. Sensation throughout the hand and forearm is intact. Electrodiagnostic testing identifies a focal motor neuropathy near the proximal radius. Which anatomical branching relationship and pattern of muscular innervation explain the direction of wrist deviation and absence of sensory abnormalities?",
+          "options": [
+            "Preserved ECRL and superficial radial sensory function",
+            "Preserved ulnar wrist extension with absent radial extension",
+            "Loss of superficial radial sensory branches alone",
+            "Loss of all radial branches proximal to elbow",
+            "Preserved digital extensor innervation"
+          ],
+          "answer": "A",
+          "explanation": "The posterior interosseous nerve supplies digital extensors and ECU. ECRL is innervated proximal to the lesion; its preserved action causes radial deviation. The separate superficial radial sensory branch is intact.",
+          "optionExplanations": {
+            "A": "This accounts for radial deviation and sensory sparing.",
+            "B": "Would favor ulnar deviation.",
+            "C": "Would cause sensory rather than motor deficits.",
+            "D": "Would produce wider deficits including sensory loss.",
+            "E": "Contradicts the finger extension weakness."
+          },
+          "takeaway": "PIN neuropathy produces finger drop without cutaneous sensory loss.",
+          "hint": "Trace motor and sensory divisions of the radial nerve.",
+          "recognition": "PIN neuropathy produces finger drop without cutaneous sensory loss."
+        },
+        {
+          "id": 56,
+          "topic": "Inclusion body myositis",
+          "difficulty": "Hard",
+          "stem": "A 72-year-old man presents with gradually progressive weakness of his hands and lower extremities. He reports difficulty opening jars, frequent falls, and increasing difficulty descending stairs. Examination demonstrates disproportionate weakness of the deep finger flexors and quadriceps muscles, with greater involvement on the right side. Serum creatine kinase is mildly elevated. Muscle biopsy reveals endomysial inflammation, rimmed vacuoles, and intracellular accumulations of abnormal proteins. Unlike many patients with autoimmune inflammatory myopathies, he demonstrates minimal improvement following immunosuppressive treatment. Which combination of cellular pathological processes best explains the coexistence of inflammatory findings and progressive degeneration of skeletal muscle fibers?",
+          "options": [
+            "Isolated presynaptic release failure",
+            "Cytotoxic inflammatory injury with abnormal protein aggregation and impaired proteostasis",
+            "Complement-mediated microvascular injury alone",
+            "Isolated dystrophin deficiency",
+            "Lysosomal glycogen accumulation alone"
+          ],
+          "answer": "B",
+          "explanation": "Inclusion body myositis combines endomysial inflammatory injury and abnormal protein handling, with aggregates and rimmed vacuoles. Asymmetric finger flexor and quadriceps weakness and poor response to immunosuppression support the diagnosis.",
+          "optionExplanations": {
+            "A": "This describes a transmission disorder.",
+            "B": "Inflammatory and degenerative pathology coexist.",
+            "C": "Microvascular injury is a classic dermatomyositis mechanism.",
+            "D": "This causes muscular dystrophy.",
+            "E": "This describes Pompe disease."
+          },
+          "takeaway": "IBM combines inflammation and protein aggregation.",
+          "hint": "Use age, muscle distribution and rimmed vacuoles together.",
+          "recognition": "IBM combines inflammation and protein aggregation."
+        },
+        {
+          "id": 57,
+          "topic": "Giant cell tumor of bone",
+          "difficulty": "Hard",
+          "stem": "A 31-year-old woman presents with persistent pain and swelling around her knee. Radiographs demonstrate an eccentric, expansile lytic lesion involving the distal femoral epiphysis and extending toward the subchondral bone. Histological examination reveals numerous multinucleated giant cells distributed among relatively uniform mononuclear stromal cells. Molecular testing identifies a characteristic mutation within the stromal population but not within the multinucleated cells. Following treatment with a monoclonal antibody that inhibits osteoclast differentiation, the number of giant cells decreases markedly. Which cellular interaction explains how the genetically altered stromal population produces extensive bone destruction through recruitment of nonneoplastic cells?",
+          "options": [
+            "Stromal RANKL secretion recruiting osteoclast-lineage cells",
+            "Malignant giant cells synthesizing osteoid",
+            "Stromal osteoprotegerin suppressing resorption",
+            "Direct keratinocyte recruitment into bone",
+            "Inhibition of monocyte differentiation"
+          ],
+          "answer": "A",
+          "explanation": "Neoplastic mononuclear stromal cells commonly harbor H3F3A mutations and express RANKL. RANK activation recruits and differentiates osteoclast-lineage giant cells that resorb bone. Denosumab interrupts this pathway.",
+          "optionExplanations": {
+            "A": "RANKL recruits the reactive resorptive population.",
+            "B": "Giant cells are largely nonneoplastic and do not synthesize malignant osteoid.",
+            "C": "OPG inhibits RANKL and would reduce resorption.",
+            "D": "Keratinocytes are not relevant to this lesion.",
+            "E": "Inhibiting monocyte differentiation would reduce giant cells."
+          },
+          "takeaway": "Stromal cells are neoplastic; giant cells are recruited.",
+          "hint": "Identify the signaling ligand targeted by denosumab.",
+          "recognition": "Stromal cells are neoplastic; giant cells are recruited."
+        },
+        {
+          "id": 58,
+          "topic": "Basal cell carcinoma",
+          "difficulty": "Hard",
+          "stem": "A 68-year-old man presents with a slowly enlarging lesion on the side of his nose. Examination reveals a translucent papule with a raised border, superficial telangiectasias, and central ulceration. Histological examination demonstrates nests of basophilic cells with peripheral nuclear palisading and separation from the surrounding stromal tissue. Molecular analysis identifies loss of function of a transmembrane protein that normally suppresses developmental signaling in the absence of its extracellular ligand. Which downstream signaling alteration permits continued proliferation of the affected epidermal cell population despite the absence of the normal activating ligand?",
+          "options": [
+            "Increased APC-dependent beta-catenin degradation",
+            "Loss of RANK activation",
+            "Suppression of GLI transcriptional activity",
+            "Inhibition of receptor tyrosine kinase signaling",
+            "Constitutive Smoothened activation with GLI-dependent transcription"
+          ],
+          "answer": "E",
+          "explanation": "PTCH1 normally inhibits Smoothened when Hedgehog ligand is absent. PTCH1 loss removes this restraint, causing inappropriate GLI-dependent transcription and proliferation.",
+          "optionExplanations": {
+            "A": "This concerns Wnt signaling.",
+            "B": "This concerns osteoclast regulation.",
+            "C": "This would oppose oncogenic signaling.",
+            "D": "This does not explain Hedgehog activation.",
+            "E": "Loss of PTCH1 releases Smoothened inhibition."
+          },
+          "takeaway": "PTCH1 loss activates Smoothened–GLI signaling.",
+          "hint": "Consider a developmental pathway with a constitutive inhibitory receptor.",
+          "recognition": "PTCH1 loss activates Smoothened–GLI signaling."
+        },
+        {
+          "id": 59,
+          "topic": "Piriformis-related compression",
+          "difficulty": "Hard",
+          "stem": "A 38-year-old man presents with persistent unilateral buttock pain radiating down the posterior aspect of his thigh. His symptoms worsen during prolonged sitting and when the hip is passively flexed, adducted, and internally rotated. Lumbar imaging reveals no evidence of nerve root compression. Pelvic imaging demonstrates an anatomical variation in the relationship between a deep gluteal muscle and a major peripheral nerve. During surgical exploration, the common fibular component of the affected nerve is found passing through the muscle rather than beneath it. Which normal anatomical relationship and muscular function explain why the provocative hip maneuver reproduces his symptoms?",
+          "options": [
+            "Sciatic nerve traverses obturator canal",
+            "Sciatic nerve normally emerges superior to piriformis",
+            "Sciatic nerve accompanies femoral artery",
+            "Sciatic nerve usually passes inferior to piriformis, which externally rotates extended hip",
+            "Sciatic nerve normally passes through gluteus medius"
+          ],
+          "answer": "D",
+          "explanation": "The sciatic nerve normally exits the greater sciatic foramen inferior to piriformis. Variants can pass through the muscle. Flexion, adduction and internal rotation can tension the deep gluteal region and irritate adjacent nerve fibers.",
+          "optionExplanations": {
+            "A": "The obturator nerve uses the obturator canal.",
+            "B": "Reverses the usual relationship.",
+            "C": "The femoral artery is anterior.",
+            "D": "This describes the normal relationship and relevant action.",
+            "E": "This is not the normal nerve course."
+          },
+          "takeaway": "Piriformis-related sciatic irritation depends on deep gluteal anatomy.",
+          "hint": "Identify the muscle dividing the greater sciatic foramen.",
+          "recognition": "Piriformis-related sciatic irritation depends on deep gluteal anatomy."
+        },
+        {
+          "id": 60,
+          "topic": "Osteomalacia",
+          "difficulty": "Hard",
+          "stem": "A 67-year-old woman presents with progressive difficulty walking, diffuse bone pain, and proximal muscle weakness. She underwent an intestinal bypass procedure several years earlier. Laboratory evaluation reveals reduced serum 25-hydroxyvitamin D, elevated alkaline phosphatase, and secondary elevation of parathyroid hormone. Radiographs demonstrate several incomplete transverse radiolucent lines surrounded by narrow regions of sclerosis. Bone histomorphometry reveals increased osteoid thickness and prolonged mineralization lag time. Which distinction between organic matrix production and subsequent mineral deposition explains why this patient's skeletal abnormalities differ fundamentally from those observed in uncomplicated osteoporosis?",
+          "options": [
+            "Excess mineral deposition within osteoid",
+            "Reduced bone mass with normal mineralization alone",
+            "Impaired mineral deposition into existing organic matrix",
+            "Complete absence of osteoblast activity",
+            "Increased endochondral growth"
+          ],
+          "answer": "C",
+          "explanation": "Vitamin D deficiency reduces calcium and phosphate availability for mineralization. Osteoblasts continue producing matrix, but delayed deposition yields excess unmineralized osteoid, unlike osteoporosis with reduced normally mineralized bone.",
+          "optionExplanations": {
+            "A": "Reverses the defect.",
+            "B": "Describes osteoporosis.",
+            "C": "Explains excess osteoid and prolonged lag time.",
+            "D": "Cannot explain continued osteoid accumulation.",
+            "E": "Concerns longitudinal growth rather than adult mineralization."
+          },
+          "takeaway": "Osteomalacia is defective mineralization; osteoporosis is reduced bone quantity.",
+          "hint": "Distinguish osteoid amount from mineral content.",
+          "recognition": "Osteomalacia is defective mineralization; osteoporosis is reduced bone quantity."
+        },
+        {
+          "id": 61,
+          "topic": "Sjögren syndrome and lymphoma",
+          "difficulty": "Hard",
+          "stem": "A 42-year-old woman presents with symmetrical joint pain, intermittent fever, and a persistent sensation of dryness affecting her eyes and mouth. She reports increasing difficulty swallowing dry foods and has developed several dental caries despite maintaining good oral hygiene. Examination reveals bilateral enlargement of the parotid glands. A minor salivary gland biopsy demonstrates dense lymphocytic infiltrates surrounding glandular ducts. Several years later, she develops persistent unilateral parotid enlargement, and biopsy reveals a clonal population of mature B lymphocytes. Which aspect of the underlying autoimmune process most directly predisposes this patient to the development of a lymphoid malignancy within the affected glandular tissue?",
+          "options": [
+            "Loss of keratinocyte adhesion",
+            "Reduced B-cell survival",
+            "Chronic neutrophil depletion",
+            "Persistent antigen-driven B-cell activation and clonal selection",
+            "Complete suppression of immunoglobulin production"
+          ],
+          "answer": "D",
+          "explanation": "Chronic autoimmune stimulation of B cells within affected glands promotes repeated proliferation and selection, increasing opportunities for additional oncogenic alterations. MALT-type extranodal marginal zone lymphoma is a characteristic association.",
+          "optionExplanations": {
+            "A": "Unrelated to lymphoid transformation.",
+            "B": "Would limit clonal expansion.",
+            "C": "Does not account for B-cell malignancy.",
+            "D": "Persistent activation creates conditions for malignant clonal evolution.",
+            "E": "Opposes ongoing humoral activity."
+          },
+          "takeaway": "Persistent gland enlargement in Sjögren warrants lymphoma evaluation.",
+          "hint": "Consider the consequences of prolonged local lymphocyte stimulation.",
+          "recognition": "Persistent gland enlargement in Sjögren warrants lymphoma evaluation."
+        },
+        {
+          "id": 62,
+          "topic": "Malignant hyperthermia",
+          "difficulty": "Hard",
+          "stem": "A 25-year-old man is undergoing general anesthesia for repair of a mandibular fracture. Shortly after administration of an inhalational anesthetic and a depolarizing neuromuscular blocking agent, he develops generalized muscle rigidity, tachycardia, rapidly increasing end-tidal carbon dioxide, and metabolic acidosis. Laboratory evaluation subsequently demonstrates hyperkalemia and a markedly elevated creatine kinase concentration. Genetic testing reveals a pathogenic variant affecting a calcium-regulating protein within skeletal muscle. Which disruption of excitation–contraction coupling accounts for the simultaneous development of sustained muscle contraction, excessive heat production, and depletion of intracellular energy stores?",
+          "options": [
+            "Failure of acetylcholine receptor activation",
+            "Reduced sarcoplasmic reticulum calcium release",
+            "Excessive RYR1-mediated calcium release and ATP consumption",
+            "Decreased actin–myosin interaction",
+            "Selective blockade of glycolysis"
+          ],
+          "answer": "C",
+          "explanation": "Abnormal RYR1-mediated calcium release causes sustained cross-bridge activation, increased ATP use by calcium pumps and contractile machinery, and hypermetabolism. Dantrolene reduces abnormal SR calcium release.",
+          "optionExplanations": {
+            "A": "Would reduce contraction.",
+            "B": "Would reduce cytoplasmic calcium.",
+            "C": "Uncontrolled calcium release explains rigidity and hypermetabolism.",
+            "D": "Would reduce force generation.",
+            "E": "Does not explain the calcium-mediated crisis."
+          },
+          "takeaway": "Malignant hyperthermia involves uncontrolled skeletal muscle calcium release.",
+          "hint": "Identify the calcium release channel of the sarcoplasmic reticulum.",
+          "recognition": "Malignant hyperthermia involves uncontrolled skeletal muscle calcium release."
+        },
+        {
+          "id": 63,
+          "topic": "Synovial sarcoma",
+          "difficulty": "Hard",
+          "stem": "A 34-year-old woman presents with a painless, gradually enlarging mass along the plantar aspect of her foot. MRI reveals a lesion arising near a tendon sheath, with no evidence of involvement of the adjacent bone. Histological examination demonstrates a biphasic population consisting of spindle-shaped cells and epithelial cells arranged into gland-like structures. Despite its location, the tumor does not originate from normal synovial tissue. Molecular analysis identifies a fusion involving a gene associated with chromatin remodeling. Which alteration in the regulation of cellular differentiation best explains the coexistence of epithelial and mesenchymal features within this malignant population?",
+          "options": [
+            "SS18–SSX fusion reprogramming BAF chromatin-remodeling complexes",
+            "EWSR1–FLI1 fusion-mediated transcription",
+            "NF2-mediated contact inhibition",
+            "PTCH1-dependent Hedgehog activation",
+            "BCR–ABL constitutive kinase signaling"
+          ],
+          "answer": "A",
+          "explanation": "The t(X;18) SS18–SSX fusion disrupts and redirects BAF chromatin-remodeling complex activity, altering transcription and differentiation programs. This supports the abnormal epithelial and mesenchymal phenotype.",
+          "optionExplanations": {
+            "A": "The fusion directly alters chromatin remodeling.",
+            "B": "Characteristic of Ewing sarcoma.",
+            "C": "Concerns merlin-associated tumors.",
+            "D": "Concerns Hedgehog signaling.",
+            "E": "Characteristic of Philadelphia chromosome-associated neoplasms."
+          },
+          "takeaway": "Synovial sarcoma is defined by SS18–SSX rather than synovial origin.",
+          "hint": "Distinguish a chromatin-remodeling fusion from a kinase fusion.",
+          "recognition": "Synovial sarcoma is defined by SS18–SSX rather than synovial origin."
+        },
+        {
+          "id": 64,
+          "topic": "Behçet disease",
+          "difficulty": "Hard",
+          "stem": "A 29-year-old man presents with recurrent episodes of painful oral ulceration, genital ulceration, and blurred vision. Examination during an acute episode demonstrates inflammatory lesions of the lower extremities and evidence of intraocular inflammation. Forty-eight hours after a sterile needle puncture performed during diagnostic evaluation, a small inflammatory pustule develops at the puncture site. Biopsy of an active skin lesion reveals prominent neutrophilic inflammation involving small blood vessels. Which abnormal inflammatory response to minor tissue injury explains the diagnostic significance of the reaction observed at the needle puncture site?",
+          "options": [
+            "IgE-mediated immediate mast cell degranulation",
+            "Exaggerated neutrophilic inflammation after minor sterile trauma",
+            "Autoantibody-mediated hemidesmosome disruption",
+            "Impaired complement production alone",
+            "Suppression of innate cell recruitment"
+          ],
+          "answer": "B",
+          "explanation": "Pathergy reflects exaggerated inflammation following minor trauma. Dysregulated innate and adaptive responses in Behçet disease can produce a neutrophil-rich pustule after a sterile puncture.",
+          "optionExplanations": {
+            "A": "Immediate hypersensitivity has a different time course.",
+            "B": "This describes the pathergy phenomenon.",
+            "C": "This describes bullous pemphigoid.",
+            "D": "Not the principal explanation.",
+            "E": "Would reduce rather than amplify inflammation."
+          },
+          "takeaway": "Pathergy is an exaggerated sterile injury response.",
+          "hint": "Consider why no microbial inoculation is required.",
+          "recognition": "Pathergy is an exaggerated sterile injury response."
+        },
+        {
+          "id": 65,
+          "topic": "Suprascapular nerve",
+          "difficulty": "Hard",
+          "stem": "A 53-year-old woman develops progressive weakness of shoulder external rotation several months after sustaining a traction injury during a recreational sporting event. Examination reveals visible wasting of the infraspinatus muscle, whereas supraspinatus bulk and initiation of shoulder abduction remain preserved. Deltoid and teres minor function are intact. MRI demonstrates a paralabral cyst extending posteriorly from the glenoid. Which anatomical site of nerve compression accounts for the selective muscular involvement, and which preceding branch of the affected nerve explains preservation of the other rotator cuff muscle?",
+          "options": [
+            "Axillary nerve at quadrangular space",
+            "Suprascapular notch before supraspinatus innervation",
+            "Long thoracic nerve",
+            "Upper trunk of brachial plexus",
+            "Spinoglenoid notch after supraspinatus branches arise"
+          ],
+          "answer": "E",
+          "explanation": "The suprascapular nerve supplies supraspinatus before crossing the spinoglenoid notch to infraspinatus. A distal cyst at the spinoglenoid notch selectively affects infraspinatus.",
+          "optionExplanations": {
+            "A": "Would affect deltoid and teres minor.",
+            "B": "Would usually affect both suprascapular-innervated muscles.",
+            "C": "Would impair serratus anterior.",
+            "D": "Would cause wider deficits.",
+            "E": "The lesion is distal to branches supplying supraspinatus."
+          },
+          "takeaway": "Isolated infraspinatus weakness suggests spinoglenoid compression.",
+          "hint": "Trace the order in which the nerve supplies its two muscles.",
+          "recognition": "Isolated infraspinatus weakness suggests spinoglenoid compression."
+        },
+        {
+          "id": 66,
+          "topic": "Achondroplasia",
+          "difficulty": "Hard",
+          "stem": "A 12-year-old boy is evaluated for disproportionate short stature. Examination reveals shortening of the proximal segments of the upper and lower extremities, frontal prominence, and relatively normal trunk length. His parents have normal stature. Radiographs demonstrate shortened long bones and characteristic changes involving the metaphyses. Molecular testing identifies an activating mutation in a receptor expressed by proliferating chondrocytes within the growth plate. Despite the mutation producing increased receptor signaling, longitudinal skeletal growth is impaired. Which normal regulatory function of this receptor explains the reduction in endochondral bone formation associated with its constitutive activation?",
+          "options": [
+            "Increased osteoclast activation through RANK",
+            "Reduced chondrocyte proliferation through excessive FGFR3 signaling",
+            "Increased growth plate proliferation",
+            "Impaired intramembranous ossification alone",
+            "Reduced type I collagen production"
+          ],
+          "answer": "B",
+          "explanation": "FGFR3 restrains growth plate chondrocyte proliferation and differentiation. Activating mutations exaggerate this inhibitory influence and impair endochondral growth.",
+          "optionExplanations": {
+            "A": "Concerns remodeling rather than physeal growth.",
+            "B": "FGFR3 gain of function enhances an inhibitory signal.",
+            "C": "Reverses the receptor effect.",
+            "D": "Does not explain disproportionate long-bone shortening.",
+            "E": "Suggests osteogenesis imperfecta."
+          },
+          "takeaway": "Achondroplasia activates a negative regulator of longitudinal growth.",
+          "hint": "Consider a receptor acting as a brake on chondrocytes.",
+          "recognition": "Achondroplasia activates a negative regulator of longitudinal growth."
+        },
+        {
+          "id": 67,
+          "topic": "Borrelia immune evasion",
+          "difficulty": "Hard",
+          "stem": "A 35-year-old woman presents with an expanding annular rash on her thigh several weeks after hiking in a wooded area. The lesion is minimally pruritic and demonstrates partial central clearing. Several months later, after receiving no treatment, she develops recurrent episodes of substantial swelling involving one knee. Synovial fluid demonstrates an inflammatory leukocyte count, but routine bacterial cultures remain negative. Serological testing supports the diagnosis of a previously acquired spirochetal infection. Which biological characteristic of the causative organism facilitates persistence within the host through alteration of its surface antigens during the course of infection?",
+          "options": [
+            "Dormant bacterial endospore formation",
+            "Polysaccharide capsule as sole mechanism",
+            "Intracellular destruction of host ribosomes",
+            "Antigenic variation by recombination at variable surface protein loci",
+            "Permanent suppression of surface protein expression"
+          ],
+          "answer": "D",
+          "explanation": "Borrelia burgdorferi varies the VlsE surface protein by recombination involving silent genetic cassettes. This creates antigenic diversity and can evade existing antibody responses.",
+          "optionExplanations": {
+            "A": "Borrelia does not form endospores.",
+            "B": "Does not describe the variable antigen mechanism.",
+            "C": "Unrelated to surface antigen variation.",
+            "D": "Recombination changes epitopes recognized by antibodies.",
+            "E": "Surface antigens are varied, not permanently eliminated."
+          },
+          "takeaway": "VlsE antigenic variation facilitates immune evasion.",
+          "hint": "Consider how an organism changes the epitopes already recognized by antibodies.",
+          "recognition": "VlsE antigenic variation facilitates immune evasion."
+        },
+        {
+          "id": 68,
+          "topic": "Subacromial impingement",
+          "difficulty": "Hard",
+          "stem": "A 48-year-old man presents with chronic shoulder pain that worsens when he reaches overhead. Examination demonstrates pain during the middle portion of active shoulder abduction, with substantially less discomfort near the beginning and end of the movement. Passive glenohumeral motion remains largely preserved. Ultrasonography reveals thickening of a rotator cuff tendon and inflammation of an adjacent bursa. During dynamic imaging, the affected structures are compressed between the proximal humerus and a rigid superior anatomical arch. Which structures form this arch, and how does the normal movement of the humeral head during abduction contribute to compression within this region?",
+          "options": [
+            "Acromion, coracoid and coracoacromial ligament over greater tubercle and cuff",
+            "Clavicle, first rib and costoclavicular ligament",
+            "Scapular spine and spinoglenoid ligament",
+            "Teres major and long head of triceps",
+            "Glenoid labrum and inferior glenohumeral ligament alone"
+          ],
+          "answer": "A",
+          "explanation": "The coracoacromial arch overlies the humeral head, cuff and bursa. Elevation brings the greater tubercle toward the arch, especially if scapular rotation or humeral head control is altered, potentially compressing subacromial tissues.",
+          "optionExplanations": {
+            "A": "These form the superior subacromial boundary.",
+            "B": "Thoracic outlet region.",
+            "C": "Associated with suprascapular nerve passage.",
+            "D": "Posterior shoulder spaces.",
+            "E": "These stabilize the joint rather than form the arch."
+          },
+          "takeaway": "The coracoacromial arch forms the superior subacromial boundary.",
+          "hint": "Identify the ligament linking two scapular processes.",
+          "recognition": "The coracoacromial arch forms the superior subacromial boundary."
+        },
+        {
+          "id": 69,
+          "topic": "TNF inhibition",
+          "difficulty": "Hard",
+          "stem": "A 59-year-old woman with longstanding inflammatory arthritis begins treatment with a medication that binds a circulating proinflammatory cytokine and prevents its interaction with cellular receptors. Her joint symptoms improve substantially. Several months later, she develops persistent cough, night sweats, and weight loss. Chest imaging demonstrates upper-lobe cavitary lesions, and microbiological testing confirms reactivation of a previously contained intracellular infection. Which normal function of the inhibited cytokine within the cellular immune response explains why suppression of this pathway compromises the host's ability to contain the organism?",
+          "options": [
+            "Stimulation of eosinophil degranulation",
+            "Production of circulating IgE",
+            "Maintenance of macrophage activation and organized granulomatous containment",
+            "Inhibition of monocyte recruitment",
+            "Suppression of intracellular immune responses normally"
+          ],
+          "answer": "C",
+          "explanation": "TNF contributes to macrophage activation, inflammatory cell recruitment and granuloma maintenance. TNF blockade may disrupt containment of latent tuberculosis and permit reactivation.",
+          "optionExplanations": {
+            "A": "More relevant to parasitic and allergic responses.",
+            "B": "IgE is associated with type 2 immunity.",
+            "C": "Granuloma integrity depends partly on TNF.",
+            "D": "TNF promotes recruitment rather than simply inhibiting it.",
+            "E": "TNF supports protective inflammatory responses."
+          },
+          "takeaway": "TNF inhibition increases latent TB reactivation risk.",
+          "hint": "What immune structure contains latent intracellular bacteria?",
+          "recognition": "TNF inhibition increases latent TB reactivation risk."
+        },
+        {
+          "id": 70,
+          "topic": "CPT II deficiency",
+          "difficulty": "Hard",
+          "stem": "A 17-year-old girl presents with progressive exercise intolerance and recurrent episodes of dark urine following prolonged physical activity. Symptoms are particularly severe during fasting, febrile illnesses, and extended periods of low-intensity exercise. Unlike patients with certain disorders of skeletal muscle glycogen metabolism, she tolerates brief periods of intense activity relatively well. During an acute episode, laboratory evaluation demonstrates markedly elevated creatine kinase and accumulation of long-chain acylcarnitines. Genetic testing identifies a defect affecting an enzyme located on the inner mitochondrial membrane. Which specific step in mitochondrial fatty acid utilization is impaired, and why does this defect become particularly consequential during prolonged exercise and fasting?",
+          "options": [
+            "Impaired muscle glycogen phosphorylase",
+            "Impaired glucose-to-glucose-6-phosphate conversion",
+            "Impaired acylcarnitine formation at outer mitochondrial membrane",
+            "Impaired lysosomal glycogen degradation",
+            "Impaired reconversion of long-chain acylcarnitine to fatty acyl-CoA in mitochondria"
+          ],
+          "answer": "E",
+          "explanation": "CPT II regenerates long-chain fatty acyl-CoA at the matrix side of the inner mitochondrial membrane, enabling beta-oxidation. Deficiency limits energy production during fasting or sustained exercise when fatty acid utilization increases.",
+          "optionExplanations": {
+            "A": "McArdle disease affects glycogen mobilization.",
+            "B": "This is an early glycolytic step.",
+            "C": "This describes CPT I.",
+            "D": "Pompe disease affects lysosomal glycogen.",
+            "E": "CPT II supplies acyl-CoA for mitochondrial oxidation."
+          },
+          "takeaway": "CPT II deficiency causes rhabdomyolysis under sustained lipid-dependent conditions.",
+          "hint": "Trace the carnitine shuttle from cytosol to matrix.",
+          "recognition": "CPT II deficiency causes rhabdomyolysis under sustained lipid-dependent conditions."
+        },
+        {
+          "id": 71,
+          "topic": "Chronic osteomyelitis",
+          "difficulty": "Hard",
+          "stem": "A 63-year-old man with poorly controlled diabetes mellitus presents with a chronic ulcer over the plantar surface of his foot. Despite minimal discomfort, the ulcer extends into the underlying soft tissues. Several weeks later, he develops localized swelling and drainage. MRI demonstrates abnormal marrow signal within an adjacent metatarsal, and surgical exploration reveals a fragment of devitalized bone surrounded by inflammatory tissue and reactive new bone formation. Despite administration of an antimicrobial agent to which the isolated organism is susceptible, infection persists. Which vascular and structural characteristics of the devitalized bone fragment explain why it can serve as a persistent reservoir of infection despite otherwise appropriate antimicrobial therapy?",
+          "options": [
+            "Hypervascular bone with increased drug penetration",
+            "Increased viable osteocyte metabolism",
+            "Avascular sequestrum with impaired immune and antimicrobial access",
+            "Excessively perfused periosteum alone",
+            "Isolated articular cartilage inflammation"
+          ],
+          "answer": "C",
+          "explanation": "A sequestrum is separated devitalized bone. Absent perfusion impairs delivery of antibiotics and immune cells and permits microbial persistence or biofilm. Surrounding reactive new bone is the involucrum.",
+          "optionExplanations": {
+            "A": "Increased perfusion improves access.",
+            "B": "Necrotic bone lacks viable metabolism.",
+            "C": "Avascular bone provides a protected reservoir.",
+            "D": "Does not explain poor drug penetration into dead bone.",
+            "E": "Describes a different anatomical process."
+          },
+          "takeaway": "Sequestrum is dead bone; involucrum is reactive new bone.",
+          "hint": "Consider how systemic drugs reach avascular tissue.",
+          "recognition": "Sequestrum is dead bone; involucrum is reactive new bone."
+        },
+        {
+          "id": 72,
+          "topic": "Tarsal tunnel syndrome",
+          "difficulty": "Hard",
+          "stem": "A 38-year-old woman presents with progressive numbness and burning discomfort affecting the plantar surface of her foot. Symptoms worsen following prolonged standing and improve with rest. Examination demonstrates reproduction of the discomfort when pressure is applied immediately posterior to the medial malleolus. Motor testing reveals mild weakness of several intrinsic foot muscles, whereas ankle plantarflexion and inversion remain intact. Imaging identifies compression of neurovascular structures beneath a fibrous band extending between the medial malleolus and calcaneus. Which anatomical relationship between the affected nerve, the surrounding tendons, and the origins of its proximal muscular branches explains the distribution of her neurological deficits?",
+          "options": [
+            "Common fibular compression at fibular neck",
+            "Saphenous compression in adductor canal",
+            "Deep fibular compression beneath extensor retinaculum",
+            "Sural compression behind lateral malleolus",
+            "Tibial compression beneath flexor retinaculum distal to major leg muscle branches"
+          ],
+          "answer": "E",
+          "explanation": "The tibial nerve traverses the tarsal tunnel posterior to the medial malleolus alongside posterior tibial vessels and flexor tendons. Distal compression affects plantar sensory and intrinsic foot motor fibers while sparing proximal leg branches.",
+          "optionExplanations": {
+            "A": "Would affect dorsiflexion and eversion.",
+            "B": "Would affect medial leg sensation.",
+            "C": "Would affect dorsal foot structures.",
+            "D": "Would affect lateral foot sensation.",
+            "E": "Correct location and branching explain plantar symptoms."
+          },
+          "takeaway": "Tarsal tunnel syndrome is distal tibial neuropathy.",
+          "hint": "Map the plantar nerves to their parent nerve.",
+          "recognition": "Tarsal tunnel syndrome is distal tibial neuropathy."
+        },
+        {
+          "id": 73,
+          "topic": "Streptococcal superantigens",
+          "difficulty": "Hard",
+          "stem": "A 44-year-old man develops a rapidly expanding area of erythema and swelling following a minor laceration of his lower extremity. Within hours, he experiences severe pain extending beyond the visibly affected skin, followed by fever, hypotension, and formation of hemorrhagic bullae. Surgical exploration demonstrates necrosis along deep fascial planes. Tissue cultures identify group A streptococci, and laboratory studies demonstrate widespread activation of T lymphocytes accompanied by markedly elevated circulating inflammatory cytokines. Which unconventional molecular interaction between a bacterial virulence factor, antigen-presenting cells, and T lymphocytes explains the magnitude of the systemic inflammatory response?",
+          "options": [
+            "Cross-linking MHC II to T-cell receptor V-beta regions outside conventional peptide recognition",
+            "Conventional peptide-specific activation of a single clone",
+            "Direct inhibition of all T-cell receptor signaling",
+            "B-cell activation exclusively through IgE receptors",
+            "Selective blockade of inflammatory cytokine production"
+          ],
+          "answer": "A",
+          "explanation": "Streptococcal pyrogenic exotoxins can function as superantigens, bridging MHC II and TCR V-beta outside normal peptide recognition. This activates many T-cell clones and drives massive cytokine release.",
+          "optionExplanations": {
+            "A": "Explains broad nonconventional activation.",
+            "B": "Conventional specificity would activate a narrower population.",
+            "C": "Would suppress inflammation.",
+            "D": "Does not account for T-cell activation.",
+            "E": "Would oppose the systemic response."
+          },
+          "takeaway": "Superantigens bypass conventional antigen specificity.",
+          "hint": "Consider activation independent of the normal peptide-binding interaction.",
+          "recognition": "Superantigens bypass conventional antigen specificity."
+        },
+        {
+          "id": 74,
+          "topic": "Lumbar radiculopathy",
+          "difficulty": "Hard",
+          "stem": "A 57-year-old man develops progressive weakness of ankle dorsiflexion and great toe extension after several weeks of lower back pain radiating into his lower extremity. Examination demonstrates weakness of hip abduction and foot inversion in addition to dorsiflexion. Sensation is diminished over the dorsum of the foot, but the patellar and Achilles tendon reflexes remain intact. Lumbar MRI demonstrates a posterolateral intervertebral disc herniation at the L4–L5 level. Which anatomical relationship between the intervertebral disc, neural foramen, and descending spinal nerve roots explains why the neurological deficits involve a root originating below the level suggested by the superior vertebral body?",
+          "options": [
+            "L4 traverses central canal below L4–L5 disc",
+            "L5 traverses lateral recess beside L4–L5 disc before exiting next level",
+            "L5 exits directly at L4–L5 foramen",
+            "S1 exits at L4–L5 foramen",
+            "L4 supplies all foot invertors"
+          ],
+          "answer": "B",
+          "explanation": "At L4–L5, L4 exits through the corresponding foramen while L5 descends through the lateral recess. A typical posterolateral herniation compresses the traversing L5 root, causing deficits across several peripheral nerves.",
+          "optionExplanations": {
+            "A": "L4 is the exiting root.",
+            "B": "This is the normal traversing root relationship.",
+            "C": "L5 exits at L5–S1.",
+            "D": "S1 exits through the sacrum.",
+            "E": "Inversion includes substantial L5 contribution."
+          },
+          "takeaway": "Typical posterolateral L4–L5 herniation affects L5.",
+          "hint": "Distinguish the exiting root from the traversing root.",
+          "recognition": "Typical posterolateral L4–L5 herniation affects L5."
+        },
+        {
+          "id": 75,
+          "topic": "Keloid formation",
+          "difficulty": "Hard",
+          "stem": "A 32-year-old woman presents with a progressively enlarging, firm, raised lesion at the site of a previous surgical incision. The original wound healed without evidence of infection, but the lesion continued to expand beyond its initial boundaries over the following year. Histological examination reveals broad, irregularly arranged bundles of densely eosinophilic collagen. Analysis of cultured fibroblasts demonstrates increased extracellular matrix synthesis and reduced responsiveness to signals that normally terminate the reparative phase of wound healing. Which imbalance between extracellular matrix production and degradation explains the continued expansion of this lesion, and how does its growth pattern distinguish it from a hypertrophic scar?",
+          "options": [
+            "Reduced collagen synthesis with excess degradation",
+            "Scarring confined to original wound",
+            "Complete loss of fibroblast proliferation",
+            "Persistent profibrotic signaling and collagen accumulation beyond wound",
+            "Isolated epidermal keratinocyte hyperplasia"
+          ],
+          "answer": "D",
+          "explanation": "Keloids reflect sustained fibroblast activity and dysregulated matrix turnover, resulting in excess collagen. Unlike hypertrophic scars, keloids extend beyond the original injury boundaries.",
+          "optionExplanations": {
+            "A": "Would produce net matrix loss.",
+            "B": "Describes hypertrophic scar growth.",
+            "C": "Would oppose expansion.",
+            "D": "Explains excess collagen and extension beyond original wound.",
+            "E": "Does not explain dermal fibrosis."
+          },
+          "takeaway": "Keloids extend beyond the wound; hypertrophic scars do not.",
+          "hint": "Compare scar boundaries with the original incision.",
+          "recognition": "Keloids extend beyond the wound; hypertrophic scars do not."
+        }
+      ]
     }
   }
 };
