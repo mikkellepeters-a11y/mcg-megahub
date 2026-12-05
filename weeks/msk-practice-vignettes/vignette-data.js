@@ -3780,6 +3780,636 @@ window.MSK_VIGNETTE_BANK = {
           "recognition": "AGEs accumulate in long-lived proteins and stiffen diabetic connective tissue."
         }
       ]
+    },
+    "7": {
+      "title": "Practice Quiz 7",
+      "questions": [
+        {
+          "id": 151,
+          "topic": "Bankart lesion",
+          "difficulty": "Hard",
+          "stem": "A 29-year-old man presents with persistent anterior shoulder instability following several episodes of traumatic glenohumeral dislocation. His symptoms are most pronounced when the shoulder is abducted and externally rotated. MRI demonstrates detachment of the anteroinferior glenoid labrum from the adjacent osseous rim, accompanied by disruption of an associated capsuloligamentous attachment. Despite preservation of rotator cuff strength, the patient continues to experience apprehension during overhead activities. Which passive stabilizing mechanism is compromised, and why is it particularly important during abduction and external rotation?",
+          "options": [
+            "Superior glenohumeral ligament as principal restraint in maximal abduction",
+            "Anteroinferior labrum and inferior glenohumeral ligament complex",
+            "Coracoacromial arch as primary anterior restraint",
+            "Transverse humeral ligament",
+            "Posterior capsular tension during internal rotation"
+          ],
+          "answer": "B",
+          "explanation": "The anteroinferior labrum increases glenoid depth and anchors the inferior glenohumeral ligament complex. Its anterior band restrains anterior translation during abduction and external rotation; Bankart injury compromises this restraint.",
+          "optionExplanations": {
+            "A": "Superior ligament is more important in adduction.",
+            "B": "This complex restrains anterior translation in the described position.",
+            "C": "The arch limits superior displacement.",
+            "D": "Associated with biceps tendon stability.",
+            "E": "Does not explain anterior instability in this position."
+          },
+          "takeaway": "Bankart injury compromises anteroinferior labral and capsuloligamentous stability.",
+          "hint": "Identify the ligament most important during abduction.",
+          "recognition": "Bankart injury compromises anteroinferior labral and capsuloligamentous stability."
+        },
+        {
+          "id": 152,
+          "topic": "Mitochondrial heteroplasmy",
+          "difficulty": "Hard",
+          "stem": "A 17-year-old girl presents with progressive difficulty walking and maintaining balance. Symptoms worsen following prolonged physical activity. Examination demonstrates proximal muscle weakness, reduced deep tendon reflexes, and bilateral eyelid ptosis. Laboratory evaluation reveals elevated circulating lactate concentrations, and muscle biopsy demonstrates irregular accumulation of mitochondria beneath the sarcolemmal membrane. Genetic testing identifies a pathogenic mitochondrial DNA variant. Several maternal relatives carrying the same variant demonstrate substantially different degrees of clinical impairment. Which cellular genetic phenomenon explains this variability?",
+          "options": [
+            "X-chromosome inactivation",
+            "Genomic imprinting of paternal alleles",
+            "Trinucleotide repeat anticipation",
+            "Autosomal recessive segregation",
+            "Heteroplasmy with variable mutant burden and tissue-specific thresholds"
+          ],
+          "answer": "E",
+          "explanation": "Normal and mutant mitochondrial genomes coexist in heteroplasmy. Replicative segregation produces variable mutant proportions across tissues and individuals; dysfunction occurs when tissue-specific thresholds are exceeded.",
+          "optionExplanations": {
+            "A": "Affects X-linked nuclear genes.",
+            "B": "Concerns parent-specific nuclear gene expression.",
+            "C": "Explains anticipation in repeat disorders.",
+            "D": "Does not explain mitochondrial mutant burden.",
+            "E": "Variable mutant proportions explain differences in severity."
+          },
+          "takeaway": "Heteroplasmy and tissue thresholds modify mitochondrial disease severity.",
+          "hint": "Consider whether all mitochondrial genomes are identical.",
+          "recognition": "Heteroplasmy and tissue thresholds modify mitochondrial disease severity."
+        },
+        {
+          "id": 153,
+          "topic": "Hemophilic arthropathy",
+          "difficulty": "Hard",
+          "stem": "A 36-year-old man presents with persistent pain and swelling involving his right knee following several episodes of spontaneous intra-articular bleeding. He has a congenital coagulation factor deficiency and reports progressively declining joint mobility despite receiving replacement therapy during acute bleeding episodes. MRI demonstrates synovial hypertrophy, extensive hemosiderin deposition, and progressive articular cartilage loss. Histology reveals iron accumulation within synovial macrophages and increased inflammatory mediator expression. Which interaction between recurrent exposure to blood-derived products and synovial cell activity contributes to progressive cartilage destruction?",
+          "options": [
+            "Iron-associated oxidative injury and inflammatory synovial activation",
+            "Isolated CPPD deposition",
+            "Obligatory type II collagen autoantibodies",
+            "Increased cartilage regeneration after erythrocyte exposure",
+            "Bacterial proliferation in synovial macrophages"
+          ],
+          "answer": "A",
+          "explanation": "Recurrent hemarthrosis exposes cartilage and synovium to blood-derived iron, promoting oxidative stress, synovial hypertrophy and matrix-degrading signaling. Blood can directly impair chondrocytes, and neovascularization may perpetuate bleeding.",
+          "optionExplanations": {
+            "A": "Iron and inflammatory signaling drive joint damage.",
+            "B": "Separate crystal arthropathy.",
+            "C": "Primary collagen autoimmunity is not required.",
+            "D": "Blood exposure damages cartilage.",
+            "E": "Infection is not required."
+          },
+          "takeaway": "Recurrent hemarthrosis produces iron-associated synovial injury.",
+          "hint": "Consider erythrocyte breakdown within a joint.",
+          "recognition": "Recurrent hemarthrosis produces iron-associated synovial injury."
+        },
+        {
+          "id": 154,
+          "topic": "Porphyria cutanea tarda",
+          "difficulty": "Hard",
+          "stem": "A 42-year-old woman presents with recurrent fragile blisters and erosions involving sun-exposed surfaces of her hands. Several lesions have healed with scarring and small keratin-filled cysts. Examination reveals increased facial hair growth and hyperpigmentation. Laboratory evaluation demonstrates accumulation of partially oxidized intermediates of heme synthesis. She has chronic hepatitis C and regularly consumes alcohol. Which biochemical interaction between accumulated metabolites and electromagnetic radiation accounts for preferential tissue injury in sun-exposed skin?",
+          "options": [
+            "UV activation of acetylcholine receptor antibodies",
+            "Tyrosinase deficiency",
+            "Photoexcitation of accumulated porphyrins generating reactive oxygen species",
+            "Vitamin D synthesis causing calcium deposition",
+            "Direct ultraviolet cleavage of type VII collagen"
+          ],
+          "answer": "C",
+          "explanation": "Reduced hepatic uroporphyrinogen decarboxylase activity leads to porphyrin accumulation. Photoexcited porphyrins transfer energy to oxygen, generating reactive species that damage tissues and cause photosensitive blistering.",
+          "optionExplanations": {
+            "A": "Unrelated to porphyrin injury.",
+            "B": "Does not explain porphyrin accumulation.",
+            "C": "Photoexcitation generates oxidative damage.",
+            "D": "Does not explain blistering.",
+            "E": "Type VII collagen defects cause dystrophic EB."
+          },
+          "takeaway": "PCT causes photosensitive blistering through porphyrin-mediated oxidative injury.",
+          "hint": "Consider what happens when accumulated pigments absorb light.",
+          "recognition": "PCT causes photosensitive blistering through porphyrin-mediated oxidative injury."
+        },
+        {
+          "id": 155,
+          "topic": "Romosozumab",
+          "difficulty": "Hard",
+          "stem": "A 68-year-old woman with severe osteoporosis begins treatment with a monoclonal antibody directed against a protein predominantly secreted by osteocytes. Follow-up laboratory testing demonstrates an initial increase in markers of bone formation accompanied by decreased markers of resorption. Histology reveals enhanced osteoblast activity along trabecular surfaces. Under normal conditions, the targeted protein limits signaling through a developmental pathway involved in osteoblast differentiation. Which molecular interaction is interrupted, and how does removal of the inhibitory influence promote bone formation?",
+          "options": [
+            "Inhibition of farnesyl pyrophosphate synthase",
+            "Direct RANK activation",
+            "Inhibition of renal 1α-hydroxylase",
+            "Sclerostin neutralization removing inhibition of canonical Wnt signaling",
+            "Permanent suppression of PTH receptors"
+          ],
+          "answer": "D",
+          "explanation": "Sclerostin inhibits canonical Wnt signaling through LRP5/6 interactions. Romosozumab neutralizes it, promoting osteoblast differentiation and activity while also reducing resorption through remodeling signals.",
+          "optionExplanations": {
+            "A": "Nitrogen bisphosphonate mechanism.",
+            "B": "Promotes resorption.",
+            "C": "Would compromise mineral homeostasis.",
+            "D": "Removes an osteocyte-derived Wnt inhibitor.",
+            "E": "Does not directly block PTH receptors."
+          },
+          "takeaway": "Romosozumab increases formation and decreases resorption.",
+          "hint": "Identify an osteocyte-derived inhibitor of bone formation.",
+          "recognition": "Romosozumab increases formation and decreases resorption."
+        },
+        {
+          "id": 156,
+          "topic": "Lower trunk brachial plexus",
+          "difficulty": "Hard",
+          "stem": "A 24-year-old man presents with intrinsic right hand weakness several months after a traction injury to his upper extremity. Examination demonstrates impaired finger abduction, weakened thumb opposition, and reduced sensation along medial forearm and hand. Electromyography identifies denervation involving muscles supplied by both median and ulnar nerves. Radial nerve-mediated wrist extension remains relatively preserved. Which proximal organization of spinal nerve fibers explains why a single lesion produces abnormalities spanning multiple terminal nerves and cutaneous territories?",
+          "options": [
+            "Posterior cord injury",
+            "Upper trunk injury containing C5–C6",
+            "Musculocutaneous nerve injury",
+            "Lower trunk injury involving C8–T1 before redistribution into terminal nerves",
+            "Recurrent median motor branch injury"
+          ],
+          "answer": "D",
+          "explanation": "C8–T1 fibers form the lower trunk before redistribution through divisions and cords. Injury can affect median and ulnar intrinsic muscles and medial cutaneous territories while relatively sparing C6–C7 wrist extension.",
+          "optionExplanations": {
+            "A": "Mainly affects radial and axillary functions.",
+            "B": "Mainly affects shoulder and elbow flexion.",
+            "C": "Affects anterior arm and lateral forearm.",
+            "D": "C8–T1 fibers span multiple terminal nerves.",
+            "E": "Would selectively impair thenar muscles."
+          },
+          "takeaway": "Lower trunk plexopathy affects C8–T1 functions across nerves.",
+          "hint": "Localize before redistribution into terminal nerves.",
+          "recognition": "Lower trunk plexopathy affects C8–T1 functions across nerves."
+        },
+        {
+          "id": 157,
+          "topic": "Type X collagen",
+          "difficulty": "Hard",
+          "stem": "A 5-year-old girl presents with short stature and progressive angular deformities involving both lower extremities. Radiographs demonstrate metaphyseal irregularities of multiple long bones. Genetic analysis identifies a pathogenic variant affecting a collagen protein predominantly expressed within the extracellular matrix of hypertrophic chondrocytes. Histological examination demonstrates disruption of the organization of the hypertrophic growth plate, while earlier stages of chondrocyte proliferation are relatively preserved. Which normal function of this collagen-containing matrix explains its importance in the transition from hypertrophic cartilage to newly formed bone?",
+          "options": [
+            "Matrix supporting hypertrophic cartilage organization and endochondral ossification",
+            "Principal tensile fibers of mature cortical bone",
+            "Anchoring fibrils beneath epidermal basement membrane",
+            "Endothelial basement membrane networks",
+            "Regulation of actin–myosin interactions"
+          ],
+          "answer": "A",
+          "explanation": "Type X collagen is produced by hypertrophic chondrocytes and supports specialized matrix organization during endochondral ossification. COL10A1 variants can cause Schmid metaphyseal chondrodysplasia; intracellular retention and ER stress may contribute.",
+          "optionExplanations": {
+            "A": "Type X supports hypertrophic cartilage.",
+            "B": "Type I is major bone collagen.",
+            "C": "Type VII forms anchoring fibrils.",
+            "D": "Type IV forms basement membrane networks.",
+            "E": "Troponin and tropomyosin regulate contraction."
+          },
+          "takeaway": "Type X collagen is characteristic of hypertrophic growth plate cartilage.",
+          "hint": "Focus on collagen produced during chondrocyte hypertrophy.",
+          "recognition": "Type X collagen is characteristic of hypertrophic growth plate cartilage."
+        },
+        {
+          "id": 158,
+          "topic": "Botulinum toxin",
+          "difficulty": "Hard",
+          "stem": "A 32-year-old woman develops progressive facial weakness, dysphagia, and descending symmetrical paralysis after consuming improperly preserved food. Examination reveals dilated pupils and markedly reduced muscle strength without substantial sensory abnormalities. Electrophysiology demonstrates impaired neurotransmitter release at peripheral cholinergic synapses despite preserved postsynaptic acetylcholine receptor function. Molecular studies identify proteolytic cleavage of proteins involved in vesicle fusion. Which stage of neurotransmitter release is disrupted, and why does increasing postsynaptic receptor density fail to correct the primary defect?",
+          "options": [
+            "Competitive nicotinic receptor antagonism",
+            "Permanent activation of muscle sodium channels",
+            "Acetylcholinesterase inhibition",
+            "Destruction of MuSK receptor complexes",
+            "SNARE protein cleavage preventing vesicle fusion"
+          ],
+          "answer": "E",
+          "explanation": "Botulinum toxins cleave specific SNARE proteins, disrupting presynaptic vesicle fusion and acetylcholine release. More postsynaptic receptors cannot fully compensate for severe failure of transmitter release.",
+          "optionExplanations": {
+            "A": "Postsynaptic blockade is a different mechanism.",
+            "B": "Describes channelopathies.",
+            "C": "Would prolong acetylcholine signaling.",
+            "D": "Affects postsynaptic receptor organization.",
+            "E": "SNARE cleavage blocks vesicle fusion."
+          },
+          "takeaway": "Botulinum toxin impairs presynaptic acetylcholine release.",
+          "hint": "Identify machinery that merges vesicles with plasma membranes.",
+          "recognition": "Botulinum toxin impairs presynaptic acetylcholine release."
+        },
+        {
+          "id": 159,
+          "topic": "Fusion-positive alveolar rhabdomyosarcoma",
+          "difficulty": "Hard",
+          "stem": "A 47-year-old man presents with a painless, slowly enlarging deep thigh mass. Histology demonstrates malignant round cells and primitive skeletal muscle precursors, with fibrous septa separating groups of loosely cohesive cells. Immunohistochemistry demonstrates nuclear expression of myogenic regulatory proteins. Molecular analysis of this fusion-positive alveolar tumor identifies a rearrangement joining a developmental transcription factor with another transcriptional regulator. Which alteration in control of skeletal muscle differentiation permits these cells to retain myogenic characteristics while continuing to proliferate without completing terminal differentiation?",
+          "options": [
+            "SS18–SSX fusion",
+            "PAX3–FOXO1 or PAX7–FOXO1 fusion altering myogenic transcription",
+            "EWSR1–FLI1 fusion producing osteogenic phenotype",
+            "MDM2 amplification promoting adipocytic differentiation",
+            "EXT1 loss"
+          ],
+          "answer": "B",
+          "explanation": "PAX–FOXO1 fusion proteins dysregulate developmental transcription, proliferation and differentiation. Cells retain myogenic markers such as myogenin and MyoD1 but fail to complete normal terminal differentiation.",
+          "optionExplanations": {
+            "A": "Characteristic of synovial sarcoma.",
+            "B": "Fusion alters myogenic developmental programs.",
+            "C": "Typical of Ewing sarcoma, not osteogenic differentiation.",
+            "D": "Associated with liposarcoma.",
+            "E": "Associated with hereditary osteochondromas."
+          },
+          "takeaway": "Fusion-positive alveolar rhabdomyosarcoma commonly contains PAX–FOXO1.",
+          "hint": "Identify a fusion involving developmental muscle lineage.",
+          "recognition": "Fusion-positive alveolar rhabdomyosarcoma commonly contains PAX–FOXO1."
+        },
+        {
+          "id": 160,
+          "topic": "Anterior talofibular ligament",
+          "difficulty": "Hard",
+          "stem": "A 25-year-old woman presents with painful lateral ankle swelling after stepping onto an uneven surface while running. Her foot was plantarflexed when it abruptly rotated inward. Examination demonstrates tenderness anterior to the lateral malleolus and increased anterior displacement of the talus relative to the tibia. There is no radiographic fracture. Which relationship between ligament orientation, talar geometry and ankle position explains why this particular ligament is especially susceptible to injury during inversion in plantarflexion?",
+          "options": [
+            "Increased PTFL tension as principal mechanism",
+            "Increased deltoid tension during inversion",
+            "Increased ATFL vulnerability in plantarflexion and inversion",
+            "Complete unloading of lateral ligament complex",
+            "Increased PCL tension during ankle inversion"
+          ],
+          "answer": "C",
+          "explanation": "In plantarflexion the narrower posterior talar trochlea occupies the mortise, reducing bony constraint. The ATFL resists anterior talar translation and is especially vulnerable to plantarflexion-inversion injury.",
+          "optionExplanations": {
+            "A": "PTFL injury generally occurs with more severe instability.",
+            "B": "Deltoid primarily resists eversion.",
+            "C": "ATFL is stressed in this position.",
+            "D": "Lateral ligaments remain important.",
+            "E": "PCL is in the knee."
+          },
+          "takeaway": "Plantarflexion-inversion commonly injures the ATFL.",
+          "hint": "Identify the lateral ligament resisting anterior talar translation.",
+          "recognition": "Plantarflexion-inversion commonly injures the ATFL."
+        },
+        {
+          "id": 161,
+          "topic": "Skeletal muscle fiber types",
+          "difficulty": "Hard",
+          "stem": "A 59-year-old man presents with progressive muscle weakness after several years of poorly controlled alcohol use and inadequate nutritional intake. Muscle biopsy reveals disproportionate atrophy of fibers characterized by high glycolytic enzyme activity and relatively limited mitochondrial density. During physiological testing, the patient demonstrates greater impairment in rapid force generation than in maintaining low-intensity contractions over extended periods. Which differences in myosin isoform expression, ATP utilization and fatigue resistance explain this pattern of functional impairment?",
+          "options": [
+            "Type I fibers have highest shortening velocity and lowest oxidative capacity",
+            "Type IIx fibers have rapid shortening, high glycolytic capacity and low fatigue resistance",
+            "Type II fibers exclusively use mitochondrial fatty acid oxidation",
+            "Type I fibers lack myosin ATPase",
+            "All fiber types have identical contractile properties"
+          ],
+          "answer": "B",
+          "explanation": "Type IIx fibers express fast myosin isoforms with relatively high ATPase activity and glycolytic capacity. Preferential fast-fiber atrophy disproportionately reduces power and rapid force generation, with relatively preserved low-intensity endurance.",
+          "optionExplanations": {
+            "A": "Type I fibers are slow and oxidative.",
+            "B": "These properties explain the functional deficit.",
+            "C": "Fast fibers use glycolysis; IIa also have oxidative capacity.",
+            "D": "All contractile fibers have myosin ATPase.",
+            "E": "Fiber populations differ in metabolism and speed."
+          },
+          "takeaway": "Fast-fiber loss disproportionately reduces power.",
+          "hint": "Identify fibers specialized for short-duration high-power activity.",
+          "recognition": "Fast-fiber loss disproportionately reduces power."
+        },
+        {
+          "id": 162,
+          "topic": "Secondary Raynaud phenomenon",
+          "difficulty": "Hard",
+          "stem": "A 41-year-old woman presents with recurrent painful purplish discoloration of her fingers during cold exposure. Several digits have developed persistent ulceration despite cold avoidance. Examination reveals dilated nailfold capillaries interspersed with regions of reduced density. Skin biopsy demonstrates endothelial injury, intimal proliferation and surrounding fibrosis. Unlike patients with uncomplicated primary vasospastic disorders, she has persistent impairment of tissue perfusion between episodes. Which interaction between structural remodeling and abnormal vascular tone explains the transition to chronic digital ischemia?",
+          "options": [
+            "Increased nitric oxide with preserved vascular architecture",
+            "Physiological vasoconstriction without structural disease",
+            "Increased capillary density compensating for narrowing",
+            "Endothelial dysfunction, abnormal vasoconstrictor signaling and structural narrowing",
+            "Isolated venous valve failure"
+          ],
+          "answer": "D",
+          "explanation": "Systemic sclerosis-associated Raynaud combines dysregulated vasomotor mediators, including nitric oxide and endothelin, with intimal proliferation and capillary loss. Fixed narrowing compounds episodic vasospasm and predisposes to ischemia and ulceration.",
+          "optionExplanations": {
+            "A": "Nitric oxide favors dilation.",
+            "B": "More consistent with primary Raynaud.",
+            "C": "Capillary loss contributes to ischemia.",
+            "D": "Structural and functional vascular abnormalities coexist.",
+            "E": "Venous insufficiency does not explain this pattern."
+          },
+          "takeaway": "Secondary Raynaud can combine vasospasm and structural vasculopathy.",
+          "hint": "Distinguish transient contraction from fixed lumen loss.",
+          "recognition": "Secondary Raynaud can combine vasospasm and structural vasculopathy."
+        },
+        {
+          "id": 163,
+          "topic": "Nonossifying fibroma mechanics",
+          "difficulty": "Hard",
+          "stem": "A 16-year-old boy presents with worsening pain localized to the medial distal femur. Imaging reveals an eccentric metaphyseal lesion with a well-defined sclerotic border and no aggressive periosteal reaction. Histology demonstrates spindle-shaped fibroblasts in a storiform pattern, multinucleated giant cells and hemosiderin-containing macrophages. The lesion is expected to involute spontaneously but may predispose to fracture if it occupies a substantial portion of the bone diameter. Which alteration in load distribution and resistance to bending explains the mechanical consequences of this benign lesion?",
+          "options": [
+            "Increased cortical thickness",
+            "Increased moment of inertia from cortical destruction",
+            "Reduced load-bearing cross-section and resistance to bending",
+            "Increased collagen tensile strength in lesion",
+            "Elimination of stress concentration"
+          ],
+          "answer": "C",
+          "explanation": "Large nonossifying fibromas can thin cortex, reduce effective cross-sectional area and bending resistance, and produce stress concentrations. Benign biological behavior does not ensure mechanical stability.",
+          "optionExplanations": {
+            "A": "Large lesions may thin cortex.",
+            "B": "Loss of cortical material generally reduces bending resistance.",
+            "C": "Reduced structural integrity increases fracture risk.",
+            "D": "Fibrous replacement does not restore cortical strength.",
+            "E": "Discontinuities may increase local stress."
+          },
+          "takeaway": "Large nonossifying fibromas may cause pathological fractures.",
+          "hint": "Consider loss of load-bearing material during bending.",
+          "recognition": "Large nonossifying fibromas may cause pathological fractures."
+        },
+        {
+          "id": 164,
+          "topic": "Tibial nerve localization",
+          "difficulty": "Hard",
+          "stem": "A 28-year-old man presents with weakness of ankle plantarflexion following a penetrating injury to the posterior lower leg. Examination demonstrates diminished plantar sensation and weakness of inversion. Knee flexion remains intact, and electrodiagnostic testing confirms preservation of hamstring innervation. Imaging identifies injury to a nerve in the posterior compartment alongside posterior tibial vessels. Which anatomical relationship between proximal branching and subsequent course explains preservation of posterior thigh musculature despite extensive distal deficits?",
+          "options": [
+            "Hamstring motor branches arise proximally from tibial division of sciatic nerve",
+            "All hamstrings receive femoral innervation",
+            "Tibial nerve supplies only cutaneous sensation below knee",
+            "Hamstring motor fibers travel exclusively in common fibular nerve",
+            "Posterior tibial artery provides motor innervation"
+          ],
+          "answer": "A",
+          "explanation": "Most hamstrings receive motor branches from the tibial division of sciatic nerve in the thigh, proximal to a leg lesion. The short head of biceps femoris receives common fibular division innervation.",
+          "optionExplanations": {
+            "A": "Proximal branches are spared.",
+            "B": "Femoral nerve supplies anterior thigh.",
+            "C": "Tibial nerve supplies posterior leg and plantar muscles.",
+            "D": "Most hamstrings receive tibial division fibers.",
+            "E": "Arteries supply blood, not motor innervation."
+          },
+          "takeaway": "Distal tibial lesions spare proximally innervated hamstrings.",
+          "hint": "Locate the branches to posterior thigh.",
+          "recognition": "Distal tibial lesions spare proximally innervated hamstrings."
+        },
+        {
+          "id": 165,
+          "topic": "Morphea",
+          "difficulty": "Hard",
+          "stem": "A 53-year-old woman presents with erythematous, indurated plaques involving the trunk and proximal extremities. Skin biopsy demonstrates dense collagen bundles extending into the reticular dermis with entrapment and loss of normal cutaneous appendages. She denies dysphagia, digital vasospasm or respiratory symptoms, and evaluation reveals no internal organ involvement. Despite absence of systemic disease, affected skin becomes increasingly restricted in mobility over underlying tissues. Which local changes in extracellular matrix and dermal cellular composition explain altered mechanical properties?",
+          "options": [
+            "Primary desmosome destruction",
+            "Selective melanocyte loss",
+            "Skeletal sarcomere degeneration",
+            "Urate accumulation in keratinocytes",
+            "Localized fibroblast activation, collagen deposition and appendage entrapment"
+          ],
+          "answer": "E",
+          "explanation": "Morphea produces localized fibrosis through activated fibroblasts and excessive extracellular matrix deposition, increasing skin stiffness and entrapping appendages without typical systemic sclerosis vasculopathy or visceral disease.",
+          "optionExplanations": {
+            "A": "Pemphigus mechanism.",
+            "B": "Vitiligo mechanism.",
+            "C": "Does not explain dermal sclerosis.",
+            "D": "Not the defining process.",
+            "E": "Localized fibrotic remodeling explains induration."
+          },
+          "takeaway": "Morphea is localized skin and connective tissue fibrosis.",
+          "hint": "Identify the cells producing excess collagen.",
+          "recognition": "Morphea is localized skin and connective tissue fibrosis."
+        },
+        {
+          "id": 166,
+          "topic": "Compensatory calcitriol production",
+          "difficulty": "Hard",
+          "stem": "A 39-year-old woman presents with progressive lower-extremity weakness several months after bariatric surgery. She reports diffuse skeletal discomfort and difficulty rising from seated positions. Laboratory evaluation reveals reduced serum calcium, elevated PTH, and markedly reduced 25-hydroxyvitamin D. Despite vitamin deficiency, circulating active vitamin D initially remains within the reference range. Which compensatory endocrine response explains this apparently preserved concentration, and why is it ultimately insufficient to maintain normal skeletal mineralization?",
+          "options": [
+            "PTH suppression of renal calcitriol production",
+            "Increased hepatic degradation of all vitamin D metabolites",
+            "Complete inhibition of phosphate excretion",
+            "FGF23 as primary stimulus of calcitriol production",
+            "PTH stimulation of renal 1α-hydroxylase despite declining substrate"
+          ],
+          "answer": "E",
+          "explanation": "Reduced calcium absorption increases PTH, stimulating renal 1α-hydroxylase and temporarily maintaining calcitriol. Severe substrate depletion and PTH-associated phosphate wasting eventually compromise mineralization.",
+          "optionExplanations": {
+            "A": "PTH stimulates the enzyme.",
+            "B": "Does not explain preservation.",
+            "C": "PTH increases phosphate excretion.",
+            "D": "FGF23 suppresses calcitriol.",
+            "E": "Compensation can temporarily preserve active hormone."
+          },
+          "takeaway": "Normal calcitriol does not exclude vitamin D deficiency.",
+          "hint": "Determine the PTH response to low calcium.",
+          "recognition": "Normal calcitriol does not exclude vitamin D deficiency."
+        },
+        {
+          "id": 167,
+          "topic": "Lateral epicondylosis",
+          "difficulty": "Hard",
+          "stem": "A 44-year-old man presents with persistent lateral elbow pain following several months of repetitive occupational wrist movements. Symptoms worsen when gripping objects or extending his wrist against resistance. Histology from surgical treatment reveals disorganized collagen fibers, increased fibroblast cellularity and proliferation of small blood vessels, with relatively few acute inflammatory cells. Which relationship between repetitive loading, tendon matrix remodeling and the anatomical origin of the affected muscle explains why this is predominantly degenerative tendinopathy rather than purely acute inflammation?",
+          "options": [
+            "Acute inflammation of distal biceps insertion",
+            "Degenerative remodeling of common wrist extensor origin, particularly ECRB",
+            "Primary ulnar collateral ligament degeneration",
+            "Ulnar nerve compression at cubital tunnel",
+            "Autoimmune olecranon bursa destruction"
+          ],
+          "answer": "B",
+          "explanation": "Repeated loading of the common extensor origin, especially ECRB, can cause maladaptive matrix remodeling, collagen disorganization, fibroblast activity and neovascularization. Inflammatory signaling can contribute without dominant acute infiltrates.",
+          "optionExplanations": {
+            "A": "Distal biceps pathology is anterior.",
+            "B": "Repeated wrist extensor loading affects this origin.",
+            "C": "UCL pathology is medial.",
+            "D": "Causes ulnar neurological symptoms.",
+            "E": "Causes posterior elbow swelling."
+          },
+          "takeaway": "Lateral epicondylosis commonly involves ECRB.",
+          "hint": "Identify the extensor origin implicated in tennis elbow.",
+          "recognition": "Lateral epicondylosis commonly involves ECRB."
+        },
+        {
+          "id": 168,
+          "topic": "Leukocyte adhesion deficiency type 1",
+          "difficulty": "Hard",
+          "stem": "A 3-year-old boy is evaluated for recurrent bacterial skin infections and delayed umbilical cord separation in infancy. Examination reveals poorly healing cutaneous lesions with minimal purulent drainage despite marked peripheral neutrophilia. Genetic testing identifies a defect in a cell-surface adhesion molecule required for leukocyte interaction with endothelium. In an experimental model, neutrophils demonstrate relatively preserved initial rolling but fail to establish stable attachment. Which molecular interaction is defective, and why does disruption prevent recruitment into infected cutaneous tissue?",
+          "options": [
+            "β2-integrin-mediated binding to endothelial adhesion molecules",
+            "Complete loss of selectin rolling alone",
+            "NADPH oxidase respiratory burst defect",
+            "Defective lysosomal trafficking",
+            "Excessive neutrophil adhesion"
+          ],
+          "answer": "A",
+          "explanation": "CD18 deficiency impairs β2 integrins such as LFA-1 and Mac-1. Binding to endothelial ICAM proteins is required for firm adhesion and migration; failure causes circulating neutrophilia and poor tissue recruitment.",
+          "optionExplanations": {
+            "A": "β2 integrin deficiency impairs firm adhesion.",
+            "B": "Selectins mediate rolling, relatively preserved here.",
+            "C": "Causes chronic granulomatous disease.",
+            "D": "Suggests Chediak–Higashi syndrome.",
+            "E": "Adhesion is inadequate, not excessive."
+          },
+          "takeaway": "LAD1 involves CD18 and defective firm adhesion.",
+          "hint": "Identify the molecules mediating attachment after rolling.",
+          "recognition": "LAD1 involves CD18 and defective firm adhesion."
+        },
+        {
+          "id": 169,
+          "topic": "Amyotrophic lateral sclerosis",
+          "difficulty": "Hard",
+          "stem": "A 61-year-old man presents with progressive hand weakness and difficulty performing fine motor activities. Examination reveals intrinsic hand muscle atrophy, fasciculations and reduced grip strength. Lower-extremity reflexes are exaggerated and plantar stimulation produces an extensor response. Sensation remains intact. Muscle biopsy demonstrates angular atrophic fibers and fiber-type grouping. Which combination of neurological injury and compensatory motor unit remodeling explains coexistence of atrophy, fasciculations and pathological reflexes?",
+          "options": [
+            "Isolated sensory degeneration",
+            "Primary inflammatory myofiber destruction",
+            "Combined upper and lower motor neuron degeneration with collateral reinnervation",
+            "Isolated postsynaptic receptor dysfunction",
+            "Dorsal column degeneration"
+          ],
+          "answer": "C",
+          "explanation": "Lower motor neuron loss causes denervation, atrophy and fasciculations. Collateral sprouting produces fiber-type grouping. Upper motor neuron degeneration causes hyperreflexia and pathological reflexes, with sensation generally preserved.",
+          "optionExplanations": {
+            "A": "Does not explain combined motor signs.",
+            "B": "Does not produce UMN signs.",
+            "C": "Explains denervation and loss of descending control.",
+            "D": "Causes fatigable weakness.",
+            "E": "Primarily affects proprioception and vibration."
+          },
+          "takeaway": "ALS combines upper and lower motor neuron signs.",
+          "hint": "Separate denervation signs from loss of descending inhibition.",
+          "recognition": "ALS combines upper and lower motor neuron signs."
+        },
+        {
+          "id": 170,
+          "topic": "Hypophosphatasia",
+          "difficulty": "Hard",
+          "stem": "A 27-year-old woman presents with recurrent spontaneous fractures and worsening musculoskeletal pain. She reports losing several deciduous teeth prematurely during childhood. Laboratory testing demonstrates persistently reduced serum alkaline phosphatase despite evidence of impaired skeletal mineralization. Genetic analysis identifies a pathogenic variant affecting an enzyme expressed along osteoblast cell surfaces. Which extracellular substrate normally degraded by this enzyme accumulates, and how does it interfere with hydroxyapatite deposition and propagation?",
+          "options": [
+            "Reduced extracellular pyrophosphate",
+            "Increased hydroxyapatite from elevated enzyme activity",
+            "Increased type I collagen synthesis",
+            "Accumulation of inorganic pyrophosphate due to deficient tissue-nonspecific alkaline phosphatase",
+            "Excessive FGF23 production"
+          ],
+          "answer": "D",
+          "explanation": "ALPL variants reduce tissue-nonspecific alkaline phosphatase activity. Inorganic pyrophosphate accumulates and inhibits hydroxyapatite formation and propagation, impairing bone and dental mineralization.",
+          "optionExplanations": {
+            "A": "Reverses defect.",
+            "B": "Mineralization is impaired.",
+            "C": "Defect primarily involves mineral deposition.",
+            "D": "Pyrophosphate is a mineralization inhibitor.",
+            "E": "FGF23 causes phosphate-wasting disorders."
+          },
+          "takeaway": "Hypophosphatasia features low alkaline phosphatase and defective mineralization.",
+          "hint": "Identify the mineralization inhibitor degraded by alkaline phosphatase.",
+          "recognition": "Hypophosphatasia features low alkaline phosphatase and defective mineralization."
+        },
+        {
+          "id": 171,
+          "topic": "Popliteus and knee unlocking",
+          "difficulty": "Hard",
+          "stem": "A 35-year-old man sustains a posterolateral knee injury during a skiing accident. Following recovery, examination reveals persistent rotational instability despite relatively preserved resistance to isolated valgus stress when the knee is fully extended. MRI demonstrates injury involving a tendinous structure crossing the posterior knee and contributing to rotational control during weight-bearing. During normal gait, this muscle initiates knee flexion from the fully extended position. Which biomechanical action reverses terminal extension rotation when the foot is planted?",
+          "options": [
+            "External rotation of tibia on fixed femur",
+            "Extension of femur through quadriceps",
+            "Internal rotation of femur on fixed tibia",
+            "Anterior tibial translation through ACL contraction",
+            "External rotation of femur on fixed tibia"
+          ],
+          "answer": "E",
+          "explanation": "Terminal extension involves external tibial rotation in open chain or internal femoral rotation in closed chain. Popliteus unlocks the knee through the opposite action: external femoral rotation on a fixed tibia.",
+          "optionExplanations": {
+            "A": "Open-chain terminal extension action.",
+            "B": "Does not unlock knee.",
+            "C": "Closed-chain terminal extension action.",
+            "D": "Ligaments do not actively contract.",
+            "E": "Reverses closed-chain screw-home rotation."
+          },
+          "takeaway": "Popliteus externally rotates femur on fixed tibia or internally rotates free tibia.",
+          "hint": "Determine which bone is fixed.",
+          "recognition": "Popliteus externally rotates femur on fixed tibia or internally rotates free tibia."
+        },
+        {
+          "id": 172,
+          "topic": "Kaposi sarcoma",
+          "difficulty": "Hard",
+          "stem": "A 46-year-old woman presents with enlarging violaceous papules involving her lower extremities. She receives immunosuppressive therapy following renal transplantation. Histology demonstrates proliferating spindle cells associated with irregular slit-like vascular spaces containing extravasated erythrocytes. Molecular testing identifies a viral genome within lesional cells. Which interaction between virally encoded signaling proteins, endothelial cell survival and angiogenic pathways promotes the vascular neoplasm in the setting of impaired immune surveillance?",
+          "options": [
+            "HHV-8-associated altered growth regulation and enhanced inflammatory and angiogenic signaling",
+            "HPV-mediated desmosomal destruction",
+            "EBV inhibition of osteoclast differentiation",
+            "Parvovirus skeletal muscle destruction",
+            "Hepatitis C porphyrin photoactivation"
+          ],
+          "answer": "A",
+          "explanation": "HHV-8 products including LANA, viral cyclin and viral FLIP contribute to abnormal growth regulation and survival. Angiogenic and inflammatory signaling and impaired immune surveillance facilitate vascular spindle-cell proliferation.",
+          "optionExplanations": {
+            "A": "HHV-8 drives the characteristic tumor.",
+            "B": "Does not cause Kaposi sarcoma.",
+            "C": "Does not explain vascular neoplasm.",
+            "D": "Not the characteristic process.",
+            "E": "Associated with PCT rather than Kaposi sarcoma."
+          },
+          "takeaway": "Kaposi sarcoma is an HHV-8-associated vascular neoplasm.",
+          "hint": "Identify the oncogenic herpesvirus.",
+          "recognition": "Kaposi sarcoma is an HHV-8-associated vascular neoplasm."
+        },
+        {
+          "id": 173,
+          "topic": "High-turnover renal osteodystrophy",
+          "difficulty": "Hard",
+          "stem": "A 54-year-old man with longstanding chronic kidney disease presents with diffuse skeletal pain and weakness. Laboratory evaluation reveals elevated phosphate, reduced calcitriol and markedly elevated PTH. Bone biopsy demonstrates increased remodeling, osteoclast-mediated resorption and replacement of portions of marrow by fibrous tissue. His physician explains that skeletal abnormalities result from sustained compensatory endocrine signaling rather than a primary bone cell mutation. Which sequence of renal abnormalities and hormonal adaptations explains high-turnover disease?",
+          "options": [
+            "Increased phosphate elimination and calcitriol production",
+            "PTH suppression caused by hypocalcemia",
+            "Isolated type I collagen failure",
+            "Phosphate retention and impaired calcitriol production causing secondary hyperparathyroidism",
+            "Increased OPG completely suppressing osteoclasts"
+          ],
+          "answer": "D",
+          "explanation": "Progressive CKD impairs phosphate elimination and calcitriol production. Reduced mineral absorption and endocrine disturbances stimulate sustained PTH, promoting increased turnover and resorption that may produce osteitis fibrosa.",
+          "optionExplanations": {
+            "A": "Reverses advanced CKD abnormalities.",
+            "B": "Hypocalcemia stimulates PTH.",
+            "C": "Does not explain renal findings.",
+            "D": "Secondary hyperparathyroidism drives high turnover.",
+            "E": "Would suppress resorption."
+          },
+          "takeaway": "CKD-associated secondary hyperparathyroidism can cause osteitis fibrosa.",
+          "hint": "Trace renal effects on phosphate and active vitamin D.",
+          "recognition": "CKD-associated secondary hyperparathyroidism can cause osteitis fibrosa."
+        },
+        {
+          "id": 174,
+          "topic": "Internal snapping hip",
+          "difficulty": "Hard",
+          "stem": "A 31-year-old woman presents with anterior hip pain following months of intensive dance training. She reports an audible snapping sensation when moving her hip from a flexed, externally rotated position into extension. Dynamic ultrasound demonstrates abrupt tendon movement across an anterior osseous prominence near the hip joint. Examination reveals preserved abductor strength and no intra-articular instability. Which course of the involved musculotendinous unit explains its ability to produce internal snapping during flexion-to-extension transitions?",
+          "options": [
+            "Gluteus medius crossing lateral femoral epicondyle",
+            "Iliopsoas tendon moving across anterior hip structures",
+            "Iliotibial band moving over medial femoral condyle",
+            "Achilles tendon crossing anterior hip capsule",
+            "Obturator internus passing through femoral canal"
+          ],
+          "answer": "B",
+          "explanation": "Iliopsoas passes anterior to the hip and inserts on the lesser trochanter. Changes in tension and course over anterior hip structures can produce an internal snap during position transitions.",
+          "optionExplanations": {
+            "A": "Gluteus medius inserts around greater trochanter.",
+            "B": "Typical cause of internal snapping hip.",
+            "C": "IT band over greater trochanter can cause external snapping.",
+            "D": "Achilles is at posterior ankle.",
+            "E": "Obturator internus exits lesser sciatic foramen."
+          },
+          "takeaway": "Internal snapping hip commonly involves iliopsoas.",
+          "hint": "Identify the major anterior hip flexor.",
+          "recognition": "Internal snapping hip commonly involves iliopsoas."
+        },
+        {
+          "id": 175,
+          "topic": "Fibrodysplasia ossificans progressiva",
+          "difficulty": "Hard",
+          "stem": "A 22-year-old man presents with recurrent painful skeletal muscle swelling following relatively minor trauma. Previous episodes have resulted in progressive restriction of movement at adjacent joints. Imaging demonstrates mature bone within connective tissues that ordinarily do not ossify. Examination reveals congenital malformations of both great toes. Genetic analysis identifies an activating mutation in a receptor involved in BMP signaling. Which alteration in mesenchymal progenitor responsiveness explains inappropriate initiation of endochondral bone formation within injured soft tissues?",
+          "options": [
+            "FGFR3 inactivation",
+            "RANKL loss",
+            "Activating ACVR1 mutation permitting abnormal osteogenic signaling including responsiveness to activin A",
+            "Type I collagen loss",
+            "Suppressed BMP signaling"
+          ],
+          "answer": "C",
+          "explanation": "Mutant ACVR1 can respond abnormally to activin A, activating osteogenic SMAD signaling. Following inflammatory or mechanical triggers, susceptible progenitors undergo chondrogenic and osteogenic differentiation, producing heterotopic bone via endochondral ossification.",
+          "optionExplanations": {
+            "A": "Does not explain this heterotopic ossification syndrome.",
+            "B": "Impairs osteoclast formation.",
+            "C": "Abnormal ACVR1 signaling drives inappropriate bone formation.",
+            "D": "Causes connective tissue fragility.",
+            "E": "Would oppose osteogenic differentiation."
+          },
+          "takeaway": "FOP involves ACVR1 activation, great toe abnormalities and heterotopic ossification.",
+          "hint": "Identify the receptor acquiring abnormal activin A responsiveness.",
+          "recognition": "FOP involves ACVR1 activation, great toe abnormalities and heterotopic ossification."
+        }
+      ]
     }
   }
 };
