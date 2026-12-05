@@ -5670,6 +5670,636 @@ window.MSK_VIGNETTE_BANK = {
           "recognition": "Anabolic resistance contributes to sarcopenia."
         }
       ]
+    },
+    "10": {
+      "title": "Practice Quiz 10",
+      "questions": [
+        {
+          "id": 226,
+          "topic": "Deltoid ligament stability",
+          "difficulty": "Hard",
+          "stem": "A 27-year-old man presents with persistent medial ankle pain following an injury sustained while playing basketball. He reports that his foot was forcibly everted while the ankle was dorsiflexed. Radiographs demonstrate no obvious fracture, but stress imaging reveals widening of the medial clear space between the talus and medial malleolus. MRI identifies disruption of ligamentous fibers extending from the medial malleolus to several adjacent tarsal bones. Which arrangement of superficial and deep components normally limits talar displacement and preserves ankle mortise congruence during weight-bearing?",
+          "options": [
+            "Lateral ligament complex primarily resists excessive eversion",
+            "Anterior inferior tibiofibular ligament connects medial malleolus to navicular",
+            "Calcaneofibular ligament provides principal medial restraint",
+            "Superficial deltoid resists eversion while deep tibiotalar fibers stabilize talus within mortise",
+            "Spring ligament independently provides all medial ankle stability"
+          ],
+          "answer": "D",
+          "explanation": "The deltoid complex originates at the medial malleolus. Superficial fibers attach to navicular, calcaneus and talus, while deep fibers primarily attach to talus. Together they resist eversion, external rotation and lateral talar displacement. Deep disruption may widen the medial clear space.",
+          "optionExplanations": {
+            "A": "Lateral ligaments principally resist inversion.",
+            "B": "AITFL connects distal tibia and fibula.",
+            "C": "Calcaneofibular ligament is lateral.",
+            "D": "Superficial and deep fibers provide complementary restraints.",
+            "E": "Spring ligament supports talar head, not the entire mortise."
+          },
+          "takeaway": "Deep deltoid injury can produce medial clear space widening.",
+          "hint": "Identify the medial ligament with deep tibiotalar fibers.",
+          "recognition": "Deep deltoid injury can produce medial clear space widening."
+        },
+        {
+          "id": 227,
+          "topic": "SERCA and muscle relaxation",
+          "difficulty": "Hard",
+          "stem": "A 19-year-old woman presents with difficulty performing activities requiring repeated sustained muscle contraction. Genetic testing identifies a pathogenic variant affecting a protein transporting calcium from cytoplasm into an intracellular storage compartment. Electrophysiology demonstrates normal initiation and propagation of skeletal muscle action potentials. Intracellular calcium remains elevated after stimulation, and the mechanical relaxation phase is substantially delayed. Which ATP-dependent process is impaired, and how does dysfunction prolong cross-bridge cycling after electrical stimulation has ceased?",
+          "options": [
+            "ATP-dependent calcium transport into sarcoplasmic reticulum through SERCA",
+            "Passive calcium release through ryanodine receptors",
+            "Sodium entry through postsynaptic nicotinic receptors",
+            "ATP hydrolysis by acetylcholinesterase",
+            "Calcium binding to extracellular collagen"
+          ],
+          "answer": "A",
+          "explanation": "SERCA pumps cytoplasmic calcium back into the sarcoplasmic reticulum using ATP. Impaired reuptake prolongs troponin C binding and exposure of myosin-binding sites. ATP2A1 variants affecting SERCA1 can cause Brody disease with exercise-induced delayed relaxation.",
+          "optionExplanations": {
+            "A": "SERCA restores low cytoplasmic calcium.",
+            "B": "Ryanodine receptors release rather than sequester calcium.",
+            "C": "Nicotinic signaling initiates transmission.",
+            "D": "Acetylcholinesterase hydrolyzes acetylcholine.",
+            "E": "Extracellular collagen does not terminate contraction."
+          },
+          "takeaway": "SERCA dysfunction delays relaxation through impaired calcium reuptake.",
+          "hint": "Identify the pump restoring low cytoplasmic calcium.",
+          "recognition": "SERCA dysfunction delays relaxation through impaired calcium reuptake."
+        },
+        {
+          "id": 228,
+          "topic": "Lysyl oxidase",
+          "difficulty": "Hard",
+          "stem": "A 32-year-old woman presents with recurrent fractures and progressive skeletal pain. Bone biopsy demonstrates abnormalities in maturation of organic matrix. Laboratory analysis reveals reduced formation of stable intermolecular bonds between adjacent collagen molecules despite preserved intracellular hydroxylation of collagen residues. Additional testing identifies deficiency of a trace element required for extracellular enzymatic activity. Which biochemical reaction normally initiates formation of these covalent intermolecular bonds, and why does impairment reduce tensile strength of mineralized connective tissue?",
+          "options": [
+            "Vitamin C-dependent intracellular proline hydroxylation",
+            "Nonenzymatic glycation of collagen",
+            "Intracellular hydroxylysine glycosylation",
+            "Proteolytic cleavage of procollagen terminal peptides",
+            "Copper-dependent oxidative deamination of lysine and hydroxylysine"
+          ],
+          "answer": "E",
+          "explanation": "Extracellular lysyl oxidase uses copper to oxidatively deaminate selected lysine and hydroxylysine residues. Reactive aldehydes generated by this reaction form covalent intermolecular cross-links, stabilizing collagen fibrils and increasing tensile strength.",
+          "optionExplanations": {
+            "A": "Supports triple-helix stability, not initiation of extracellular cross-links.",
+            "B": "Produces abnormal glucose-associated modifications.",
+            "C": "Occurs during intracellular processing.",
+            "D": "Permits fibril assembly but is not oxidative deamination.",
+            "E": "Lysyl oxidase initiates physiological cross-linking."
+          },
+          "takeaway": "Lysyl oxidase requires copper for extracellular collagen and elastin maturation.",
+          "hint": "Distinguish intracellular vitamin C-dependent modification from extracellular copper-dependent maturation.",
+          "recognition": "Lysyl oxidase requires copper for extracellular collagen and elastin maturation."
+        },
+        {
+          "id": 229,
+          "topic": "Desmoglein compensation",
+          "difficulty": "Hard",
+          "stem": "A 46-year-old man presents with recurrent painful oral erosions followed by fragile flaccid blisters and crusted erosions over his scalp and upper trunk. Skin biopsy demonstrates suprabasal acantholysis. Direct immunofluorescence reveals intercellular immunoglobulin deposition. Serological studies identify antibodies against two related cell-adhesion proteins, whereas previous testing when symptoms were limited to oral mucosa identified antibodies against only one. Which difference in distribution of these adhesion molecules across cutaneous and mucosal epithelia explains expansion from mucosal to mucocutaneous involvement?",
+          "options": [
+            "Desmoglein 1 is exclusive to oral mucosa",
+            "Desmoglein 3 predominates in mucosal epithelium while cutaneous desmoglein 1 can compensate for isolated desmoglein 3 dysfunction",
+            "Both desmogleins are restricted to hemidesmosomes",
+            "Desmoglein 3 is exclusive to superficial cutaneous epidermis",
+            "Compensation depends primarily on type VII collagen"
+          ],
+          "answer": "B",
+          "explanation": "The desmoglein compensation model explains why anti-Dsg3 pemphigus may predominantly affect mucosa, where Dsg1 expression is relatively limited. Skin Dsg1 provides compensatory adhesion. Additional Dsg1 autoantibodies compromise this compensation, producing mucocutaneous disease.",
+          "optionExplanations": {
+            "A": "Dsg1 is prominent in skin.",
+            "B": "Differential expression explains the clinical transition.",
+            "C": "Desmogleins are desmosomal proteins.",
+            "D": "Dsg3 is important in mucosa and deeper epidermis.",
+            "E": "Type VII collagen provides basement membrane anchoring."
+          },
+          "takeaway": "Anti-Dsg3 alone often causes mucosal pemphigus; anti-Dsg1 plus anti-Dsg3 can cause mucocutaneous disease.",
+          "hint": "Consider which adhesion protein can compensate for the other.",
+          "recognition": "Anti-Dsg3 alone often causes mucosal pemphigus; anti-Dsg1 plus anti-Dsg3 can cause mucocutaneous disease."
+        },
+        {
+          "id": 230,
+          "topic": "Colchicine",
+          "difficulty": "Hard",
+          "stem": "A 58-year-old man with recurrent gout begins treatment with a medication reducing the frequency of acute inflammatory episodes without directly decreasing serum urate. In experimental analysis, neutrophils exposed to medication demonstrate impaired directional migration and reduced intracellular vesicular transport. At higher drug concentrations, dividing cells demonstrate arrest during mitosis. Which interaction between the medication and cytoskeletal protein assembly accounts for effects on both inflammatory cell function and cellular division?",
+          "options": [
+            "Direct actin binding inhibiting actin polymerization",
+            "Xanthine oxidase inhibition",
+            "Tubulin binding disrupting microtubule polymerization and dynamics",
+            "Irreversible cyclooxygenase inhibition",
+            "Competitive osteoclast RANK antagonism"
+          ],
+          "answer": "C",
+          "explanation": "Colchicine binds tubulin and disrupts microtubule assembly and dynamics. These structures support vesicular transport, leukocyte migration and mitotic spindle formation. Impaired neutrophil responses reduce gout inflammation without directly lowering urate.",
+          "optionExplanations": {
+            "A": "Colchicine principally targets tubulin.",
+            "B": "Allopurinol and febuxostat inhibit xanthine oxidase.",
+            "C": "Microtubule disruption explains inflammatory and antimitotic effects.",
+            "D": "NSAIDs inhibit cyclooxygenase.",
+            "E": "Colchicine does not directly block RANK."
+          },
+          "takeaway": "Colchicine suppresses gout inflammation through altered microtubule dynamics.",
+          "hint": "Identify the cytoskeletal component shared by transport systems and mitotic spindles.",
+          "recognition": "Colchicine suppresses gout inflammation through altered microtubule dynamics."
+        },
+        {
+          "id": 231,
+          "topic": "Hook of hamate and ulnar nerve",
+          "difficulty": "Hard",
+          "stem": "A 22-year-old woman presents with persistent wrist pain following a fall onto her outstretched hand. Examination reveals localized hypothenar tenderness accompanied by weakness of finger abduction and adduction. Sensation over medial digits is preserved. CT demonstrates a fracture involving a small osseous projection serving as an attachment for flexor retinaculum and forming part of the boundary of a nearby neurovascular passage. Which anatomical relationship between this projection and distal ulnar nerve branches explains predominantly motor deficits?",
+          "options": [
+            "Recurrent median motor branch compression",
+            "Superficial radial nerve injury at anatomical snuffbox",
+            "Dorsal ulnar cutaneous branch injury proximal to wrist",
+            "Median nerve compression in carpal tunnel",
+            "Deep motor ulnar branch injury near hook of hamate"
+          ],
+          "answer": "E",
+          "explanation": "The hook of hamate borders Guyon's canal and lies near the deep motor branch of ulnar nerve, which curves around it to supply most intrinsic hand muscles. Fracture or swelling may selectively affect motor fibers while sparing superficial sensory branch.",
+          "optionExplanations": {
+            "A": "Would primarily affect thenar function.",
+            "B": "Radial sensory branch follows a different course.",
+            "C": "Produces sensory rather than intrinsic motor deficits.",
+            "D": "Does not explain isolated interosseous weakness.",
+            "E": "Deep motor branch is vulnerable near hamate hook."
+          },
+          "takeaway": "Hamate hook fractures may injure deep ulnar motor fibers without sensory loss.",
+          "hint": "Identify the branch supplying interossei after ulnar nerve enters hand.",
+          "recognition": "Hamate hook fractures may injure deep ulnar motor fibers without sensory loss."
+        },
+        {
+          "id": 232,
+          "topic": "Laforin and polyglucosan accumulation",
+          "difficulty": "Hard",
+          "stem": "A 15-year-old boy develops progressive myoclonic jerks, generalized seizures and cognitive decline after previously normal development. Tissue biopsy reveals periodic acid–Schiff-positive, diastase-resistant intracellular inclusions containing abnormal glycogen-like material. Biochemical studies demonstrate impaired activity of a glycogen-associated phosphatase. Genetic testing identifies a pathogenic variant in a protein cooperating with an E3 ubiquitin ligase to regulate glycogen structure. Which alteration in carbohydrate polymer organization promotes accumulation of poorly soluble intracellular inclusions and contributes to progressive cellular dysfunction?",
+          "options": [
+            "Deficient lysosomal acid α-glucosidase producing membrane-bound glycogen deposits",
+            "Excess glycogen degradation by muscle phosphorylase",
+            "Impaired mitochondrial fatty acid transport",
+            "Laforin-associated glycogen regulatory dysfunction promoting insoluble polyglucosan accumulation",
+            "Excess branching producing unusually soluble glycogen"
+          ],
+          "answer": "D",
+          "explanation": "Laforin, encoded by EPM2A, is a glycogen-associated phosphatase cooperating with malin, an E3 ubiquitin ligase. Dysfunction causes abnormal glycogen regulation and formation of poorly soluble, abnormally structured polyglucosan inclusions. In Lafora disease, nervous system accumulation contributes to progressive myoclonic epilepsy.",
+          "optionExplanations": {
+            "A": "Describes Pompe disease.",
+            "B": "Does not explain accumulation of abnormal polymer.",
+            "C": "Produces impaired fatty acid oxidation.",
+            "D": "Laforin–malin dysfunction promotes polyglucosan deposition.",
+            "E": "Deposits are poorly soluble rather than unusually soluble."
+          },
+          "takeaway": "Lafora disease involves abnormal glycogen regulation and progressive myoclonic epilepsy.",
+          "hint": "Consider how glycogen phosphorylation and branching influence polymer solubility.",
+          "recognition": "Lafora disease involves abnormal glycogen regulation and progressive myoclonic epilepsy."
+        },
+        {
+          "id": 233,
+          "topic": "Fibrous dysplasia",
+          "difficulty": "Hard",
+          "stem": "A 14-year-old boy presents with progressive skeletal deformity and intermittent proximal femoral pain. Radiographs demonstrate an expansile ground-glass lesion with surrounding cortical thinning. Histology reveals irregular curvilinear woven bone trabeculae embedded within fibrous connective tissue without prominent osteoblastic rimming. Genetic analysis identifies an activating mutation within a signaling protein in affected tissue, although peripheral blood cells do not consistently contain it. Which interaction between postzygotic mosaicism, cyclic AMP signaling and osteogenic progenitor differentiation explains replacement of normal skeletal architecture?",
+          "options": [
+            "Postzygotic activating GNAS mutation causing constitutive Gsα–adenylyl cyclase signaling and abnormal differentiation",
+            "Germline FGFR3 loss causing growth plate proliferation",
+            "RANKL inactivation preventing osteoclast development",
+            "Germline COL1A1 variant impairing triple-helix stability",
+            "Dystrophin loss replacing bone with muscle"
+          ],
+          "answer": "A",
+          "explanation": "Postzygotic GNAS activation increases Gsα-dependent adenylyl cyclase activity and cAMP. Abnormal skeletal progenitor differentiation produces fibro-osseous tissue instead of normal organized bone. Mosaicism explains differing mutation detection between tissues.",
+          "optionExplanations": {
+            "A": "Explains increased cAMP and mosaic distribution.",
+            "B": "Does not explain characteristic fibro-osseous lesions.",
+            "C": "Would impair osteoclastogenesis.",
+            "D": "Associated with osteogenesis imperfecta.",
+            "E": "Dystrophin affects muscle."
+          },
+          "takeaway": "Fibrous dysplasia involves mosaic activating GNAS variants.",
+          "hint": "Identify a G-protein pathway that may be abnormal in only a subset of cells.",
+          "recognition": "Fibrous dysplasia involves mosaic activating GNAS variants."
+        },
+        {
+          "id": 234,
+          "topic": "Lichen simplex chronicus",
+          "difficulty": "Hard",
+          "stem": "A 39-year-old woman presents with persistent pruritus and thickening of skin over the posterior neck. She reports repeatedly scratching the region for several months, especially during psychological stress. Examination reveals a sharply demarcated plaque with accentuated skin markings. Histology demonstrates hyperkeratosis, irregular epidermal thickening and vertically oriented collagen bundles in superficial dermis. Which feedback mechanism between mechanical injury, epidermal proliferation and sensory nerve activation accounts for persistence of the lesion despite absence of identifiable primary infection?",
+          "options": [
+            "Autoantibody-mediated desmosomal destruction",
+            "Primary malignant transformation of dermal fibroblasts",
+            "Repetitive scratching causing epidermal remodeling, inflammation and further pruritic signaling",
+            "Selective melanocyte loss",
+            "Direct fungal invasion of reticular dermis"
+          ],
+          "answer": "C",
+          "explanation": "Repeated scratching damages skin and promotes acanthosis, hyperkeratosis and papillary dermal remodeling. Inflammation and altered sensory signaling can perpetuate itch, creating a self-reinforcing itch–scratch cycle.",
+          "optionExplanations": {
+            "A": "Describes pemphigus.",
+            "B": "This is not a malignant fibroblastic disorder.",
+            "C": "Repeated scratching perpetuates pruritus and lichenification.",
+            "D": "Describes vitiligo.",
+            "E": "Deep fungal invasion is not required."
+          },
+          "takeaway": "Lichen simplex chronicus reflects a persistent itch–scratch cycle.",
+          "hint": "Consider how the response to itching can itself maintain disease.",
+          "recognition": "Lichen simplex chronicus reflects a persistent itch–scratch cycle."
+        },
+        {
+          "id": 235,
+          "topic": "Fibrocartilaginous enthesis",
+          "difficulty": "Hard",
+          "stem": "A 64-year-old man presents with chronic shoulder pain worsening during active elevation. Examination reveals preserved passive motion but weakness during resisted initiation of abduction. MRI demonstrates degeneration of a rotator cuff tendon near humeral attachment. Histological analysis of tendon–bone interface reveals transition from dense fibrous tissue to fibrocartilage, mineralized fibrocartilage and mature bone. Which biomechanical property of transitional tissue organization normally reduces risk of failure when tensile forces generated by skeletal muscle are transmitted to comparatively rigid mineralized tissue?",
+          "options": [
+            "Abrupt transition between compliant tendon and rigid bone",
+            "Graded tissue composition, mineralization and stiffness distributing mechanical stress",
+            "Complete elimination of tensile force transmission",
+            "Replacement of insertional collagen by fat",
+            "Concentration of maximal strain at one boundary"
+          ],
+          "answer": "B",
+          "explanation": "The fibrocartilaginous enthesis provides a graded transition from tendon to unmineralized and mineralized fibrocartilage to bone. Gradual changes in stiffness distribute stress and reduce abrupt mechanical discontinuities. Degeneration may increase local stress concentration.",
+          "optionExplanations": {
+            "A": "Abrupt transitions concentrate stress.",
+            "B": "Graded properties facilitate force transfer.",
+            "C": "Entheses transmit force.",
+            "D": "Fat cannot replace the load-bearing architecture.",
+            "E": "Concentrated strain increases failure risk."
+          },
+          "takeaway": "Graded mineralization and tissue composition distribute enthesis stress.",
+          "hint": "Consider joining materials with different stiffnesses.",
+          "recognition": "Graded mineralization and tissue composition distribute enthesis stress."
+        },
+        {
+          "id": 236,
+          "topic": "Meralgia paresthetica",
+          "difficulty": "Hard",
+          "stem": "A 30-year-old man presents with progressive numbness involving the lateral aspect of his thigh after gaining considerable weight during the preceding year. Symptoms worsen during prolonged standing or when wearing a tightly secured occupational belt. Examination reveals diminished anterolateral thigh sensation but normal hip flexion, knee extension and tendon reflexes. Imaging reveals no lumbar root compression. Which anatomical course and functional composition of the affected peripheral nerve explain isolated sensory symptoms near the anterior superior iliac spine?",
+          "options": [
+            "Femoral nerve compression in femoral triangle",
+            "Obturator nerve compression in obturator canal",
+            "Lateral femoral cutaneous nerve compression near inguinal ligament and ASIS",
+            "Sciatic nerve compression beneath piriformis",
+            "Superior gluteal nerve injury"
+          ],
+          "answer": "C",
+          "explanation": "The lateral femoral cutaneous nerve carries predominantly L2–L3 fibers and crosses iliacus toward ASIS, passing beneath or through the inguinal ligament. Compression causes anterolateral thigh sensory symptoms without motor weakness or reflex change because it is purely sensory.",
+          "optionExplanations": {
+            "A": "Femoral neuropathy can impair knee extension and patellar reflex.",
+            "B": "Obturator injury may weaken adduction.",
+            "C": "Pure sensory nerve explains findings.",
+            "D": "Sciatic injury primarily affects posterior thigh and distal limb.",
+            "E": "Superior gluteal injury weakens abductors."
+          },
+          "takeaway": "Meralgia paresthetica is lateral femoral cutaneous neuropathy.",
+          "hint": "Identify a purely sensory lumbar plexus branch near ASIS.",
+          "recognition": "Meralgia paresthetica is lateral femoral cutaneous neuropathy."
+        },
+        {
+          "id": 237,
+          "topic": "Vitamin D receptor resistance",
+          "difficulty": "Hard",
+          "stem": "A 6-year-old girl presents with progressive wrist enlargement, delayed motor milestones and bowing of lower extremities. Laboratory evaluation reveals hypocalcemia, hypophosphatemia, elevated PTH and markedly elevated calcitriol. Examination also demonstrates extensive alopecia. Genetic testing identifies a defect affecting a nuclear receptor regulating mineral homeostasis genes. Which interaction between hormone binding, receptor-mediated transcription and intestinal mineral transport explains why increasing concentrations of active hormone fail to restore normal skeletal mineralization?",
+          "options": [
+            "Reduced renal 1α-hydroxylase causing low calcitriol",
+            "Impaired hepatic 25-hydroxylation",
+            "Excessive intestinal calcium absorption",
+            "Increased osteoclast proton secretion",
+            "Vitamin D receptor dysfunction preventing calcitriol-dependent transcription"
+          ],
+          "answer": "E",
+          "explanation": "VDR normally binds calcitriol, interacts with RXR and regulates transcription through vitamin D response elements. Resistance impairs intestinal calcium and phosphate absorption despite elevated calcitriol. Some VDR variants disrupt normal hair cycling and cause alopecia.",
+          "optionExplanations": {
+            "A": "CYP27B1 deficiency produces low calcitriol.",
+            "B": "Would reduce precursor availability.",
+            "C": "Absorption is impaired, not excessive.",
+            "D": "Does not explain hormone resistance.",
+            "E": "Receptor dysfunction prevents effective hormonal response."
+          },
+          "takeaway": "Type 2A vitamin D-dependent rickets features elevated calcitriol and may involve alopecia.",
+          "hint": "Distinguish hormone production from hormone responsiveness.",
+          "recognition": "Type 2A vitamin D-dependent rickets features elevated calcitriol and may involve alopecia."
+        },
+        {
+          "id": 238,
+          "topic": "Inflammasome-associated autoinflammation",
+          "difficulty": "Hard",
+          "stem": "A 42-year-old man presents with recurrent episodes of severe joint swelling accompanied by fever and erythematous urticaria-like skin lesions. Genetic analysis identifies an activating mutation affecting a protein involved in formation of an intracellular inflammatory signaling complex. Laboratory studies demonstrate excessive production of mature interleukin-1β despite absence of identifiable infection or circulating autoantibodies. Which difference between innate pathway dysregulation and conventional antigen-specific adaptive autoimmunity explains these recurrent inflammatory manifestations?",
+          "options": [
+            "Excessive innate inflammasome activation causing caspase-1-dependent IL-1β maturation without requiring antigen-specific autoimmunity",
+            "Acetylcholine receptor-directed autoantibodies",
+            "Obligatory immune complex deposition",
+            "Defective production of all inflammatory cytokines",
+            "Suppressed NLRP3 signaling"
+          ],
+          "answer": "A",
+          "explanation": "Activating NLRP3 variants can cause cryopyrin-associated periodic syndromes. Excess inflammasome activity activates caspase-1 and promotes maturation of IL-1β. Innate immune dysregulation does not require an initiating antigen-specific autoreactive lymphocyte or autoantibody response.",
+          "optionExplanations": {
+            "A": "Explains recurrent sterile inflammation.",
+            "B": "Describes myasthenia gravis.",
+            "C": "Immune complexes are not obligatory.",
+            "D": "Inflammatory cytokine production is excessive.",
+            "E": "Would oppose the observed inflammation."
+          },
+          "takeaway": "NLRP3-associated autoinflammation involves excessive IL-1β signaling.",
+          "hint": "Identify a pathway operating independently of initiating antigen-specific autoimmunity.",
+          "recognition": "NLRP3-associated autoinflammation involves excessive IL-1β signaling."
+        },
+        {
+          "id": 239,
+          "topic": "Nail growth and onychomycosis",
+          "difficulty": "Hard",
+          "stem": "A 52-year-old woman presents with thickening and yellow discoloration of several toenails. Examination reveals friable keratinous material beneath distal nail plate. Microscopy demonstrates fungal hyphae. Previous topical treatment reduced superficial abnormalities, but infection repeatedly returned. Her physician explains that infected keratinized tissue lacks direct vascular supply and complete clinical resolution may take months even after microbial eradication. Which anatomical relationship between nail matrix, nail plate and nail bed accounts for delayed replacement of visibly damaged tissue?",
+          "options": [
+            "Nail plate contains dividing cells throughout its thickness",
+            "Nail matrix generates keratinized plate that advances distally over nail bed",
+            "Distal free edge produces most new nail",
+            "Nail plate has direct arterial perfusion",
+            "Nail bed immediately replaces entire plate after eradication"
+          ],
+          "answer": "B",
+          "explanation": "Proliferating matrix epithelial cells generate the nonliving keratinized nail plate, which advances distally over nail bed. Existing damaged plate must grow out after treatment. Complete toenail replacement can take about a year or longer.",
+          "optionExplanations": {
+            "A": "Nail plate consists of nonliving keratinized tissue.",
+            "B": "Matrix-derived growth gradually replaces damaged plate.",
+            "C": "Growth originates proximally.",
+            "D": "Plate lacks direct vascular supply.",
+            "E": "Replacement is gradual."
+          },
+          "takeaway": "Clinical resolution of onychomycosis can lag behind microbial cure.",
+          "hint": "Identify where new nail plate originates.",
+          "recognition": "Clinical resolution of onychomycosis can lag behind microbial cure."
+        },
+        {
+          "id": 240,
+          "topic": "Thoracodorsal neuropathy",
+          "difficulty": "Hard",
+          "stem": "A 35-year-old man develops persistent weakness of shoulder extension and adduction following axillary lymph node surgery. Examination reveals particular difficulty pulling his body upward during pull-ups. Scapular protraction, upward rotation and elbow flexion remain relatively intact. Electromyography demonstrates selective denervation of a broad muscle extending from lower thoracic and lumbar regions toward proximal humerus. Which relationship between nerve origin within brachial plexus and distal muscle attachment explains selective loss of these shoulder movements?",
+          "options": [
+            "Lateral cord origin supplying biceps",
+            "Posterior cord origin supplying deltoid",
+            "Medial cord origin supplying pectoralis minor",
+            "Posterior cord thoracodorsal branch supplying latissimus dorsi inserting on floor of intertubercular sulcus",
+            "Upper trunk origin supplying supraspinatus"
+          ],
+          "answer": "D",
+          "explanation": "Thoracodorsal nerve arises from posterior cord, primarily C6–C8. It supplies latissimus dorsi, inserting on floor of intertubercular sulcus and producing extension, adduction and internal rotation of humerus. It is vulnerable during axillary surgery.",
+          "optionExplanations": {
+            "A": "Biceps receives musculocutaneous innervation.",
+            "B": "Deltoid receives axillary innervation.",
+            "C": "Pectoralis minor primarily receives medial pectoral nerve.",
+            "D": "Explains selective latissimus dysfunction.",
+            "E": "Supraspinatus receives suprascapular nerve."
+          },
+          "takeaway": "Thoracodorsal nerve injury impairs latissimus-dependent pulling movements.",
+          "hint": "Identify the posterior cord branch supplying a major climbing muscle.",
+          "recognition": "Thoracodorsal nerve injury impairs latissimus-dependent pulling movements."
+        },
+        {
+          "id": 241,
+          "topic": "Eccentric contraction",
+          "difficulty": "Hard",
+          "stem": "A 23-year-old woman participates in a physiological study examining muscle force during different types of contraction. While lowering a weighted object in a controlled manner, elbow flexors generate substantially greater force than during active lifting at comparable movement velocity. Measurements demonstrate relatively lower metabolic expenditure per unit force during the lowering phase. Which interaction between mechanically strained actin–myosin cross-bridges and passive elastic elements explains greater force-generating capacity when actively contracting fibers are forcibly lengthened?",
+          "options": [
+            "Active lengthening eliminates actin–myosin interactions",
+            "Eccentric contractions always require greater ATP per unit force",
+            "Passive elastic elements remain entirely inactive during lengthening",
+            "Strained cross-bridges and elastic structures such as titin contribute resistance during active lengthening",
+            "Eccentric force depends exclusively on increased action potential amplitude"
+          ],
+          "answer": "D",
+          "explanation": "During eccentric contraction active cross-bridges resist externally imposed lengthening. Elastic elements including titin and connective tissue may also contribute force. Their relative roles depend on activation, length and velocity. Eccentric contractions often generate high force at lower metabolic cost per unit force.",
+          "optionExplanations": {
+            "A": "Cross-bridges remain important.",
+            "B": "Eccentric cost per unit force is often lower.",
+            "C": "Elastic structures may contribute substantially.",
+            "D": "Active and elastic resistance explain high force.",
+            "E": "Action potential amplitude is not the mechanism."
+          },
+          "takeaway": "Eccentric contraction generates force during active lengthening.",
+          "hint": "Consider the mechanical resistance encountered when active muscle is stretched.",
+          "recognition": "Eccentric contraction generates force during active lengthening."
+        },
+        {
+          "id": 242,
+          "topic": "Jones fracture",
+          "difficulty": "Hard",
+          "stem": "A 51-year-old man presents with lateral foot pain after abruptly changing direction during a recreational sporting event. Radiographs demonstrate fracture of proximal fifth metatarsal at the metaphyseal–diaphyseal junction. His physician distinguishes this from a more proximal avulsion fracture involving insertion of an evertor tendon. Several weeks later imaging shows little progression toward union. Which relationship between regional vascular territories and repetitive mechanical loading explains increased delayed union susceptibility at the metaphyseal–diaphyseal junction?",
+          "options": [
+            "Hypervascularity causing excessive mineral deposition",
+            "Tuberosity avulsion with unrestricted vascular support",
+            "Vascular watershed between metaphyseal and diaphyseal territories combined with repetitive lateral-column loading",
+            "Achilles avulsion from calcaneus",
+            "Complete absence of fifth metatarsal blood supply"
+          ],
+          "answer": "C",
+          "explanation": "Jones fractures occur near a watershed between metaphyseal and diaphyseal blood supplies. Relatively limited perfusion and lateral-foot mechanical stress increase risk of delayed union or nonunion compared with many proximal tuberosity avulsions.",
+          "optionExplanations": {
+            "A": "Limited rather than excessive perfusion is relevant.",
+            "B": "Describes more proximal avulsion injury.",
+            "C": "Regional perfusion and stress contribute to vulnerability.",
+            "D": "Different bone and tendon.",
+            "E": "The entire bone is not avascular."
+          },
+          "takeaway": "Jones fractures occur near a vascular watershed and carry nonunion risk.",
+          "hint": "Identify the junction of two vascular territories.",
+          "recognition": "Jones fractures occur near a vascular watershed and carry nonunion risk."
+        },
+        {
+          "id": 243,
+          "topic": "Anti-TIF1γ dermatomyositis",
+          "difficulty": "Hard",
+          "stem": "A 35-year-old woman presents with widespread erythematous skin lesions and severe proximal weakness. Examination reveals heliotrope discoloration and papules over the knuckles. CK is markedly elevated. Serology identifies antibodies against transcription intermediary factor 1 gamma. Her physician explains that this antibody in adult-onset inflammatory myopathy increases concern for underlying malignancy. Which proposed relationship between tumor-associated antigen expression, antitumor immune responses and recognition of related antigens in normal tissues could explain association between malignancy and autoimmune muscle disease?",
+          "options": [
+            "Antitumor immunity against altered or overexpressed antigens potentially cross-reacting with corresponding normal tissue antigens",
+            "Direct invasion of all affected muscles by malignant cells",
+            "Complete suppression of tumor-associated immune responses",
+            "Presynaptic P/Q-type calcium channel blockade as defining mechanism",
+            "Direct deposition of malignant cartilage within fibers"
+          ],
+          "answer": "A",
+          "explanation": "Anti-TIF1γ antibodies in adult dermatomyositis are associated with malignancy risk. A proposed mechanism is immune recognition of aberrantly expressed or altered tumor antigens followed by cross-reactivity with normal tissue antigens. Precise causal mechanisms remain incompletely established.",
+          "optionExplanations": {
+            "A": "Provides a proposed mechanism for paraneoplastic autoimmunity.",
+            "B": "Direct tumor invasion is not required.",
+            "C": "Does not explain antigen-directed autoimmunity.",
+            "D": "Associated with Lambert–Eaton syndrome.",
+            "E": "Does not explain inflammatory myopathy."
+          },
+          "takeaway": "Anti-TIF1γ positivity in adult dermatomyositis warrants attention to malignancy risk.",
+          "hint": "Consider how antitumor immunity might recognize normal tissue.",
+          "recognition": "Anti-TIF1γ positivity in adult dermatomyositis warrants attention to malignancy risk."
+        },
+        {
+          "id": 244,
+          "topic": "Merkel cell carcinoma",
+          "difficulty": "Hard",
+          "stem": "A 70-year-old man presents with a rapidly enlarging violaceous nodule involving his sun-exposed forehead. Histology demonstrates a cellular dermal neoplasm of small round cells with scant cytoplasm, numerous mitoses and finely granular nuclear chromatin. Immunohistochemical staining shows neuroendocrine differentiation and characteristic perinuclear cytokeratin staining. Molecular testing identifies integrated viral DNA encoding proteins interfering with growth-regulatory pathways. Which disruption of cell-cycle control by virally encoded proteins contributes to continued proliferation of this cutaneous malignancy?",
+          "options": [
+            "Suppression of all cellular protein synthesis",
+            "Merkel cell polyomavirus T antigen-mediated disruption of RB-associated cell-cycle restraint",
+            "Viral cleavage of desmoglein 1",
+            "Viral induction of osteoclast differentiation",
+            "Suppression of all neuroendocrine differentiation"
+          ],
+          "answer": "B",
+          "explanation": "Virus-associated Merkel cell carcinomas express viral T antigens. Tumor-associated truncated large T antigen may retain RB binding, disrupting RB-mediated cell-cycle control. Small T antigen contributes via additional mechanisms. Virus-negative tumors may instead have UV-associated mutations.",
+          "optionExplanations": {
+            "A": "Would not explain proliferation.",
+            "B": "RB interference contributes to virus-associated tumorigenesis.",
+            "C": "Staphylococcal exfoliative toxin mechanism.",
+            "D": "Unrelated to the defining malignancy.",
+            "E": "Tumor demonstrates neuroendocrine differentiation."
+          },
+          "takeaway": "Merkel cell polyomavirus T antigens can interfere with RB signaling.",
+          "hint": "Identify the tumor suppressor restraining E2F-mediated S-phase entry.",
+          "recognition": "Merkel cell polyomavirus T antigens can interfere with RB signaling."
+        },
+        {
+          "id": 245,
+          "topic": "Ganglion cyst",
+          "difficulty": "Hard",
+          "stem": "A 29-year-old man presents with progressive swelling and discomfort involving volar wrist. Examination reveals a smooth fluctuant mass varying in size with activity. Ultrasound identifies a fluid-filled lesion adjacent to a joint capsule. Histological examination after removal reveals dense fibrous wall surrounding viscous mucopolysaccharide-rich material, with no true epithelial or synovial lining. Which pathological mechanism explains formation of this lesion and distinguishes wall structure from a true synovial cyst?",
+          "options": [
+            "Complete epithelial lining surrounding keratin",
+            "Endothelial cavity containing blood",
+            "Malignant synovial proliferation",
+            "Neutrophil-rich inflammatory abscess",
+            "Myxoid connective tissue degeneration producing a mucin-rich pseudocyst without true synovial lining"
+          ],
+          "answer": "E",
+          "explanation": "Ganglion cysts contain viscous mucin-rich material surrounded by connective tissue without a true cellular synovial or epithelial lining. Myxoid degeneration and altered joint-associated fluid dynamics are implicated in formation.",
+          "optionExplanations": {
+            "A": "Suggests an epidermoid cyst.",
+            "B": "Not a vascular cavity.",
+            "C": "Ganglia are benign.",
+            "D": "Abscesses contain purulent inflammation.",
+            "E": "Lack of true lining defines this pseudocyst."
+          },
+          "takeaway": "Ganglion cysts are mucin-rich pseudocysts without synovial lining.",
+          "hint": "Determine whether the cyst wall has a genuine cellular lining.",
+          "recognition": "Ganglion cysts are mucin-rich pseudocysts without synovial lining."
+        },
+        {
+          "id": 246,
+          "topic": "Intervertebral disc biomechanics",
+          "difficulty": "Hard",
+          "stem": "A 48-year-old woman presents with progressive lower back pain following years of repetitive occupational lifting. MRI demonstrates disc dehydration and loss of disc height. Biochemical analysis reveals reduced concentrations of highly charged matrix molecules in the central disc. During weight-bearing, affected discs demonstrate impaired compressive resistance and abnormal redistribution of forces toward peripheral fibrous regions. Which interaction between fixed negative charges, osmotic water retention and circumferential collagen tension normally permits the intervertebral disc to resist axial compression?",
+          "options": [
+            "Complete nucleus dehydration maximizes resistance",
+            "Proteoglycan-associated water retention generates swelling pressure while annulus provides circumferential tensile restraint",
+            "Annulus resists all loading independently of nucleus",
+            "Nucleus mineralization is necessary for elasticity",
+            "Nucleus transmits compression through active muscle contraction"
+          ],
+          "answer": "B",
+          "explanation": "Negatively charged GAGs of nucleus pulposus proteoglycans attract counterions and retain water. Axial loading generates internal pressure, resisted by circumferential collagen-rich annular lamellae. Proteoglycan depletion reduces hydration and alters load distribution.",
+          "optionExplanations": {
+            "A": "Dehydration compromises function.",
+            "B": "Hydrated nucleus and tensile annulus cooperate mechanically.",
+            "C": "Both components contribute.",
+            "D": "Normal elasticity does not require mineralization.",
+            "E": "Disc pressurization is passive."
+          },
+          "takeaway": "Hydrated nucleus and annular tensile restraint cooperate to resist compression.",
+          "hint": "Consider pressure in a hydrated center and tension in surrounding wall.",
+          "recognition": "Hydrated nucleus and annular tensile restraint cooperate to resist compression."
+        },
+        {
+          "id": 247,
+          "topic": "Charcot–Marie–Tooth disease 1A",
+          "difficulty": "Hard",
+          "stem": "A 34-year-old man presents with progressive distal lower-extremity weakness. Examination reveals bilateral pes cavus, hammer toes and reduced ankle reflexes. Nerve conduction studies demonstrate markedly reduced velocities across multiple peripheral nerves. Histology reveals concentric layers of Schwann cell processes surrounding axons. Genetic analysis identifies duplication of a gene encoding a peripheral myelin-associated protein. Which relationship between abnormal protein dosage, repeated demyelination and remyelination, and saltatory conduction explains the neurological and musculoskeletal manifestations?",
+          "options": [
+            "SCN9A deletion preventing nociception",
+            "Dystrophin deficiency causing primary myopathy",
+            "Central oligodendrocyte loss",
+            "Mitochondrial mutant burden in motor neurons",
+            "PMP22 duplication causing abnormal Schwann cell myelin maintenance and reduced peripheral conduction velocity"
+          ],
+          "answer": "E",
+          "explanation": "CMT1A commonly results from duplication of a region containing PMP22. Abnormal dosage disrupts peripheral myelin homeostasis. Repeated demyelination and remyelination may produce onion bulbs, while impaired saltatory conduction and chronic neuropathy contribute to distal weakness and foot deformities.",
+          "optionExplanations": {
+            "A": "Associated with pain insensitivity.",
+            "B": "Causes muscular dystrophy.",
+            "C": "Oligodendrocytes myelinate CNS.",
+            "D": "Does not explain PMP22-associated neuropathy.",
+            "E": "Abnormal myelin protein dosage explains the findings."
+          },
+          "takeaway": "CMT1A involves PMP22 duplication and slowed peripheral conduction.",
+          "hint": "Identify a peripheral myelin protein affected by gene dosage.",
+          "recognition": "CMT1A involves PMP22 duplication and slowed peripheral conduction."
+        },
+        {
+          "id": 248,
+          "topic": "Osteoarthritis matrix catabolism",
+          "difficulty": "Hard",
+          "stem": "A 61-year-old woman presents with worsening right knee pain after years of progressive joint degeneration. Imaging demonstrates cartilage loss, subchondral sclerosis and marginal osteophytes. Synovial fluid contains increased matrix degradation products, while cultured chondrocytes show increased expression of enzymes cleaving collagen and proteoglycans. Which interaction between mechanically induced cellular stress, inflammatory signaling and matrix-degrading enzymes contributes to progressive cartilage destruction despite continued attempts at repair?",
+          "options": [
+            "Suppression of all chondrocyte proteolytic enzymes",
+            "Increased aggrecan synthesis without degradation",
+            "Mechanically induced cellular stress activating inflammatory and catabolic pathways including MMP and ADAMTS activity",
+            "Exclusive osteoclast-mediated destruction of cartilage",
+            "Type VII collagen-directed autoantibodies"
+          ],
+          "answer": "C",
+          "explanation": "Altered mechanotransduction and inflammatory signaling in osteoarthritis can increase catabolic enzymes. MMP-13 contributes to type II collagen degradation and ADAMTS-5 to aggrecan cleavage. Matrix loss compromises mechanics, potentially reinforcing cellular stress and further degradation.",
+          "optionExplanations": {
+            "A": "Catabolic activity commonly increases.",
+            "B": "Synthesis does not offset breakdown.",
+            "C": "Integrates mechanical stress and matrix catabolism.",
+            "D": "Cartilage breakdown is not solely osteoclastic.",
+            "E": "Associated with blistering disease rather than OA."
+          },
+          "takeaway": "MMP-13 and aggrecanases contribute to osteoarthritis cartilage breakdown.",
+          "hint": "Identify enzymes cleaving collagen and aggrecan.",
+          "recognition": "MMP-13 and aggrecanases contribute to osteoarthritis cartilage breakdown."
+        },
+        {
+          "id": 249,
+          "topic": "Tendon energy storage",
+          "difficulty": "Hard",
+          "stem": "A 24-year-old man presents with persistent anterior knee pain following months of intensive volleyball training. Symptoms are most severe during jumping and landing. Examination reveals tenderness at inferior patellar pole, and ultrasound demonstrates thickening and heterogeneous organization of proximal patellar tendon. Biomechanical analysis identifies repetitive high-energy loading cycles in which tendon lengthens and subsequently recoils. Which normal viscoelastic property facilitates efficient storage and return of mechanical energy, and how can repetitive loading beyond adaptive capacity disrupt this function?",
+          "options": [
+            "Reversible collagen deformation permits energy storage and recoil while overload can exceed matrix repair capacity",
+            "Energy storage exclusively through ATP-dependent myosin contraction",
+            "Permanent plastic deformation required each cycle",
+            "No time-dependent behavior",
+            "Repeated loading invariably improves collagen organization"
+          ],
+          "answer": "A",
+          "explanation": "Tendons store mechanical energy through reversible deformation of collagen-rich matrix and return a portion by elastic recoil. Their viscoelastic behavior also involves time-dependent deformation and energy dissipation. Excess loading relative to recovery can produce disorganization, altered stiffness and maladaptive remodeling.",
+          "optionExplanations": {
+            "A": "Explains energy return and overload-related dysfunction.",
+            "B": "Tendons do not actively contract like muscle.",
+            "C": "Permanent deformation compromises integrity.",
+            "D": "Tendons are viscoelastic.",
+            "E": "Excess load may impair organization."
+          },
+          "takeaway": "Tendon elastic recoil supports efficient movement; overload may impair matrix function.",
+          "hint": "Consider energy storage without active contraction.",
+          "recognition": "Tendon elastic recoil supports efficient movement; overload may impair matrix function."
+        },
+        {
+          "id": 250,
+          "topic": "Muscle spindle stretch reflex",
+          "difficulty": "Hard",
+          "stem": "A 76-year-old woman presents with recurrent falls despite retaining the ability to perform routine household activities. Neurological examination reveals diminished vibration and joint position sense in both lower extremities. During laboratory testing, rapid unexpected stretching of ankle plantarflexors produces delayed and reduced corrective muscular responses. Voluntary muscle activation remains relatively preserved. Which interaction between intrafusal fibers, primary sensory afferents, spinal motor neurons and descending modulation normally enables rapid compensation for unexpected muscle length changes during postural disturbances?",
+          "options": [
+            "Golgi tendon organ Ib afferents obligatorily excite stretched muscle monosynaptically",
+            "Extrafusal fibers independently detect all joint position changes",
+            "Gamma motor neurons directly activate extrafusal fibers",
+            "Muscle spindle Ia afferents detect stretch and excite α-motor neurons while γ-motor neurons regulate spindle sensitivity",
+            "Stretch reflex requires prior conscious cortical processing"
+          ],
+          "answer": "D",
+          "explanation": "Intrafusal fibers detect length and rate of stretch through primary Ia afferents. These afferents excite α-motor neurons supplying stretched muscle and participate in reciprocal inhibition through interneurons. Gamma motor neurons regulate spindle sensitivity, while descending signals modulate reflex excitability.",
+          "optionExplanations": {
+            "A": "Golgi tendon organs detect tension and participate in more complex circuits.",
+            "B": "Specialized sensory receptors provide proprioceptive feedback.",
+            "C": "Gamma neurons innervate intrafusal fibers.",
+            "D": "Ia input and alpha activation provide rapid correction; gamma regulates sensitivity.",
+            "E": "Spinal responses need not await conscious processing."
+          },
+          "takeaway": "Spindles detect stretch; alpha neurons contract extrafusal fibers and gamma neurons regulate spindle sensitivity.",
+          "hint": "Separate sensory detection, force generation and receptor sensitivity.",
+          "recognition": "Spindles detect stretch; alpha neurons contract extrafusal fibers and gamma neurons regulate spindle sensitivity."
+        }
+      ]
     }
   }
 };
