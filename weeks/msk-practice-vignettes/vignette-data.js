@@ -2520,6 +2520,636 @@ window.MSK_VIGNETTE_BANK = {
           "recognition": "Talar neck fractures threaten limited blood supply to the talar body."
         }
       ]
+    },
+    "5": {
+      "title": "Practice Quiz 5",
+      "questions": [
+        {
+          "id": 101,
+          "topic": "Anterior interosseous nerve",
+          "difficulty": "Hard",
+          "stem": "A 34-year-old man sustains a deep laceration involving the proximal anterior aspect of his forearm. Following surgical repair, he demonstrates difficulty grasping small objects between his thumb and index finger. When instructed to form a circle using the tips of these digits, he instead produces a flattened pinch using their pads. Thumb opposition, cutaneous sensation throughout the hand, and flexion of the proximal interphalangeal joints remain intact. Electromyography also demonstrates abnormal activity within a deep muscle responsible for forearm pronation. Which anatomical distribution of the affected motor nerve explains these findings?",
+          "options": [
+            "Ulnar innervation of intrinsic hand muscles",
+            "Median sensory branches supplying lateral digits",
+            "Recurrent median motor innervation of thenar muscles",
+            "Anterior interosseous innervation of FPL, radial FDP, and pronator quadratus",
+            "Radial innervation of posterior forearm"
+          ],
+          "answer": "D",
+          "explanation": "The anterior interosseous nerve is a motor branch of the median nerve supplying FPL, radial FDP, and pronator quadratus. Loss of thumb IP and index DIP flexion produces an abnormal OK sign without cutaneous sensory loss.",
+          "optionExplanations": {
+            "A": "Would impair intrinsic hand function.",
+            "B": "Would produce sensory deficits.",
+            "C": "Would impair thumb opposition.",
+            "D": "This distribution explains the impaired pinch and pronation.",
+            "E": "Would primarily impair extension."
+          },
+          "takeaway": "An abnormal OK sign with preserved sensation suggests anterior interosseous neuropathy.",
+          "hint": "Consider a purely motor branch of the median nerve.",
+          "recognition": "An abnormal OK sign with preserved sensation suggests anterior interosseous neuropathy."
+        },
+        {
+          "id": 102,
+          "topic": "Tarui disease",
+          "difficulty": "Hard",
+          "stem": "A 15-year-old boy presents with recurrent episodes of muscle cramping and dark urine following strenuous physical activity. Laboratory evaluation between episodes reveals mild anemia and an elevated reticulocyte count. During a standardized exercise test, skeletal muscle fails to produce the expected increase in lactate despite adequate glycogen stores. Enzyme analysis demonstrates impaired conversion of a phosphorylated six-carbon sugar into a bisphosphorylated intermediate. Unlike patients with certain other inherited disorders of muscle glycogen metabolism, this patient's exercise tolerance deteriorates following consumption of a carbohydrate-rich meal. Which metabolic consequences account for both the skeletal muscle and hematological manifestations?",
+          "options": [
+            "Phosphofructokinase deficiency impairing glycolysis with insulin-mediated suppression of alternative fuel availability",
+            "Muscle glycogen phosphorylase deficiency with intact glycolysis",
+            "Lysosomal acid α-glucosidase deficiency",
+            "CPT II deficiency with preserved fatty acid oxidation",
+            "Glucose-6-phosphatase deficiency affecting hepatic glucose release"
+          ],
+          "answer": "A",
+          "explanation": "Tarui disease involves phosphofructokinase deficiency, impairing fructose-6-phosphate conversion to fructose-1,6-bisphosphate. Muscle glycolysis is impaired and erythrocytes may undergo hemolysis. Carbohydrate-induced insulin secretion suppresses lipolysis, reducing alternative fuel availability and potentially worsening exercise tolerance.",
+          "optionExplanations": {
+            "A": "Explains glycolytic failure, hemolysis and carbohydrate-associated worsening.",
+            "B": "McArdle disease affects glycogen mobilization, not this glycolytic step.",
+            "C": "Pompe disease involves lysosomal glycogen accumulation.",
+            "D": "CPT II deficiency impairs fatty acid oxidation.",
+            "E": "Von Gierke disease affects hepatic glucose release."
+          },
+          "takeaway": "Tarui disease combines exercise intolerance, glycolytic failure and possible hemolysis.",
+          "hint": "Identify the glycolytic enzyme adding a second phosphate to fructose.",
+          "recognition": "Tarui disease combines exercise intolerance, glycolytic failure and possible hemolysis."
+        },
+        {
+          "id": 103,
+          "topic": "Legg–Calvé–Perthes disease",
+          "difficulty": "Hard",
+          "stem": "A 7-year-old boy presents with a progressively worsening limp and intermittent pain involving his left hip and thigh. His parents deny a history of trauma or systemic illness. Examination reveals restricted hip abduction and internal rotation. Initial radiographs demonstrate increased density of the femoral epiphysis, while subsequent studies reveal fragmentation and flattening of the femoral head. Histological examination demonstrates necrotic trabecular bone undergoing gradual replacement by newly formed vascularized tissue. Which relationship between the developing femoral head's vascular supply and proximal femoral growth plate predisposes this region to ischemic injury during childhood?",
+          "options": [
+            "Complete vascularization through the growth plate",
+            "Dominant foveal artery supply throughout childhood",
+            "Direct supply from gluteus medius tendon",
+            "Unrestricted metaphyseal-to-epiphyseal circulation",
+            "Limited epiphyseal collateral supply due to physeal separation and dependence on retinacular vessels"
+          ],
+          "answer": "E",
+          "explanation": "The proximal femoral physis limits direct communication between metaphyseal and epiphyseal vessels in childhood. Dependence on particular retinacular and epiphyseal arteries makes interruption of perfusion capable of producing ischemic necrosis, fragmentation, and reparative remodeling.",
+          "optionExplanations": {
+            "A": "The physis limits vascular communication.",
+            "B": "Overstates the foveal arterial contribution.",
+            "C": "Not the principal epiphyseal supply.",
+            "D": "Ignores physeal separation.",
+            "E": "Limited collateral supply contributes to ischemic susceptibility."
+          },
+          "takeaway": "Perthes disease involves ischemic necrosis of the developing femoral head.",
+          "hint": "Consider how a growth plate affects vascular communication.",
+          "recognition": "Perthes disease involves ischemic necrosis of the developing femoral head."
+        },
+        {
+          "id": 104,
+          "topic": "Dermatophyte infection",
+          "difficulty": "Hard",
+          "stem": "A 29-year-old woman presents with multiple circular, mildly pruritic plaques involving her trunk and upper extremities. The lesions demonstrate peripheral scaling and partial central clearing. She reports that the eruption worsened after application of a topical glucocorticoid prescribed for presumed dermatitis. Microscopic examination of material collected from the advancing margins demonstrates branching septate hyphae. Despite extensive involvement of the skin surface, there is no evidence of invasion into the viable dermis. Which metabolic characteristic of the causative organism and structural property of the epidermis explain the superficial distribution and outward progression of these lesions?",
+          "options": [
+            "Intracellular replication within dermal macrophages",
+            "Keratin degradation supporting growth in superficial keratinized tissues",
+            "Autoantibody destruction of basal keratinocytes",
+            "Preferential growth in vascularized adipose tissue",
+            "Direct skeletal muscle invasion as usual infection pattern"
+          ],
+          "answer": "B",
+          "explanation": "Dermatophytes produce keratin-degrading enzymes, permitting growth in the stratum corneum, hair, and nails. Centrifugal expansion produces the active scaly margin and typical superficial infection does not invade viable dermis.",
+          "optionExplanations": {
+            "A": "Describes a different infectious strategy.",
+            "B": "Keratin utilization explains superficial localization.",
+            "C": "Describes autoimmune injury.",
+            "D": "Not the usual dermatophyte distribution.",
+            "E": "Deep muscle invasion is not the typical pattern."
+          },
+          "takeaway": "Dermatophytes utilize keratinized structures.",
+          "hint": "Identify the main nutrient substrate of the superficial organism.",
+          "recognition": "Dermatophytes utilize keratinized structures."
+        },
+        {
+          "id": 105,
+          "topic": "Anemia of chronic inflammation",
+          "difficulty": "Hard",
+          "stem": "A 63-year-old woman with longstanding rheumatoid arthritis develops increasing fatigue and exertional dyspnea despite adequate dietary iron intake. Laboratory evaluation reveals normocytic anemia, reduced serum iron, decreased total iron-binding capacity, and elevated serum ferritin. Bone marrow examination demonstrates preserved iron stores. Her inflammatory markers remain elevated despite conventional disease-modifying medication. Following initiation of an agent inhibiting interleukin-6 receptor signaling, her hemoglobin gradually improves. Which cytokine-mediated alteration in hepatic hormone production and iron transporter activity explains the discrepancy between available iron stores and circulating iron concentrations?",
+          "options": [
+            "IL-6 suppression of hepcidin",
+            "Increased transferrin production during inflammation",
+            "IL-6-induced hepcidin causing ferroportin internalization",
+            "Increased erythropoietin as primary cause",
+            "Increased iron export from macrophages and enterocytes"
+          ],
+          "answer": "C",
+          "explanation": "IL-6 stimulates hepatic hepcidin production. Hepcidin binds ferroportin, causing its internalization and degradation. Iron remains sequestered in macrophages and intestinal transfer to plasma decreases despite preserved or increased stores.",
+          "optionExplanations": {
+            "A": "Reverses the inflammatory effect.",
+            "B": "Transferrin and TIBC commonly decrease.",
+            "C": "This restricts iron availability despite preserved stores.",
+            "D": "Would generally promote erythropoiesis.",
+            "E": "Reverses the effect of hepcidin."
+          },
+          "takeaway": "Hepcidin causes functional iron restriction during inflammation.",
+          "hint": "Identify the hormone that controls cellular iron export.",
+          "recognition": "Hepcidin causes functional iron restriction during inflammation."
+        },
+        {
+          "id": 106,
+          "topic": "Scaphoid osteonecrosis",
+          "difficulty": "Hard",
+          "stem": "A 24-year-old man sustains a fall onto his outstretched hand while snowboarding. Initial wrist radiographs demonstrate no definite fracture, but examination reveals persistent tenderness within the depression between the thumb extensor tendons. Repeat imaging two weeks later demonstrates a fracture through the waist of a carpal bone. Several months afterward, MRI reveals ischemic changes predominantly affecting the proximal fracture fragment. Which anatomical pattern of arterial entry and intraosseous blood flow explains why this fragment is particularly vulnerable to osteonecrosis despite preservation of the surrounding wrist circulation?",
+          "options": [
+            "Predominantly proximal arterial entry supplying distal pole",
+            "Direct supply to both fragments from median nerve",
+            "Distal and waist-region arterial entry with retrograde perfusion of proximal pole",
+            "Vascular entry through all articular surfaces",
+            "Absence of intraosseous circulation"
+          ],
+          "answer": "C",
+          "explanation": "Major scaphoid arterial branches enter distally and around the dorsal waist, with intraosseous blood flow toward the proximal pole. A waist fracture interrupts proximal perfusion, increasing the risk of nonunion and osteonecrosis.",
+          "optionExplanations": {
+            "A": "Reverses the vulnerable region.",
+            "B": "A nerve does not provide this arterial supply.",
+            "C": "Retrograde flow makes the proximal fragment vulnerable.",
+            "D": "Articular cartilage limits vascular entry.",
+            "E": "Normal scaphoid bone has intraosseous vessels."
+          },
+          "takeaway": "Proximal scaphoid fragments are vulnerable after waist fractures.",
+          "hint": "Trace blood flow from the usual arterial entry sites.",
+          "recognition": "Proximal scaphoid fragments are vulnerable after waist fractures."
+        },
+        {
+          "id": 107,
+          "topic": "Hypokalemic periodic paralysis",
+          "difficulty": "Hard",
+          "stem": "A 26-year-old woman presents with recurrent episodes of profound muscle weakness that typically occur after consuming carbohydrate-rich meals or resting following strenuous exercise. During an episode, serum potassium is 2.3 mEq/L, although urinary potassium excretion is appropriately reduced. Neurological examination demonstrates flaccid weakness without sensory abnormalities. Genetic analysis identifies a mutation affecting a voltage-sensing region of a skeletal muscle calcium channel. Electrophysiological studies reveal paradoxical membrane depolarization when extracellular potassium concentrations are reduced. Which abnormal membrane current and subsequent alteration in sodium channel availability explain failure of muscle excitation?",
+          "options": [
+            "Reduced acetylcholinesterase activity",
+            "Increased chloride conductance exclusively",
+            "Increased RYR1 calcium release",
+            "Abnormal gating-pore current causing paradoxical depolarization and sodium channel inactivation",
+            "Permanent opening of postsynaptic acetylcholine receptors"
+          ],
+          "answer": "D",
+          "explanation": "Certain CACNA1S voltage-sensor mutations produce an abnormal gating-pore current. Low extracellular potassium favors paradoxical sustained depolarization, inactivating conventional voltage-gated sodium channels and rendering the fiber electrically inexcitable.",
+          "optionExplanations": {
+            "A": "Concerns neuromuscular transmission.",
+            "B": "Does not explain the voltage-sensor leak.",
+            "C": "Describes a different calcium-release mechanism.",
+            "D": "Persistent depolarization reduces sodium channel availability.",
+            "E": "Does not explain the mutation-associated membrane current."
+          },
+          "takeaway": "Hypokalemic periodic paralysis may cause paradoxical depolarization.",
+          "hint": "Consider the effect of sustained depolarization on sodium channel availability.",
+          "recognition": "Hypokalemic periodic paralysis may cause paradoxical depolarization."
+        },
+        {
+          "id": 108,
+          "topic": "Liposarcoma",
+          "difficulty": "Hard",
+          "stem": "A 57-year-old man presents with progressive swelling and discomfort involving his right proximal thigh. MRI demonstrates a large deep soft-tissue mass containing predominantly fatty tissue interrupted by irregular, thickened septa. Histological examination reveals mature adipocytes of variable sizes and scattered atypical stromal cells with enlarged hyperchromatic nuclei. Molecular analysis demonstrates amplification of a chromosomal region containing genes involved in suppression of p53 activity and promotion of cell-cycle progression. Which functional interaction between the amplified gene products and tumor suppressor pathways permits continued proliferation of this abnormal adipocytic cell population?",
+          "options": [
+            "Merlin loss and reduced contact inhibition",
+            "MDM2-mediated p53 suppression and CDK4-mediated RB phosphorylation",
+            "EWSR1–FLI1 transcriptional activation",
+            "Increased PTCH1 suppression of Smoothened",
+            "Biallelic dystrophin loss"
+          ],
+          "answer": "B",
+          "explanation": "Atypical lipomatous tumors and well-differentiated liposarcomas frequently amplify MDM2 and CDK4. MDM2 reduces p53 stability and activity, while CDK4 promotes RB phosphorylation and G1–S progression.",
+          "optionExplanations": {
+            "A": "Associated with NF2-related tumors.",
+            "B": "Both amplified genes promote escape from growth checkpoints.",
+            "C": "Characteristic of Ewing sarcoma.",
+            "D": "Would suppress Hedgehog signaling.",
+            "E": "Causes muscular dystrophy."
+          },
+          "takeaway": "MDM2 and CDK4 amplification characterize well-differentiated and dedifferentiated liposarcoma.",
+          "hint": "Identify regulators of p53 stability and RB phosphorylation.",
+          "recognition": "MDM2 and CDK4 amplification characterize well-differentiated and dedifferentiated liposarcoma."
+        },
+        {
+          "id": 109,
+          "topic": "Discoid lupus and scarring alopecia",
+          "difficulty": "Hard",
+          "stem": "A 46-year-old woman develops erythematous, scaly scalp plaques that gradually enlarge over several years. The affected regions demonstrate follicular plugging, central atrophy, altered pigmentation, and permanent hair loss. Histological examination reveals inflammatory injury at the dermal–epidermal junction and around hair follicles, accompanied by basement membrane thickening. Although treatment reduces active inflammation, hair fails to regrow within established lesions. Which anatomical population of epidermal progenitor cells must be permanently damaged to account for the irreversible hair loss?",
+          "options": [
+            "Mature hair shaft keratin alone",
+            "Sebaceous secretory products alone",
+            "Transient inhibition of hair matrix proliferation with intact stem cells",
+            "Dermal melanocytes",
+            "Epithelial stem cells within follicular bulge"
+          ],
+          "answer": "E",
+          "explanation": "Hair follicle epithelial stem cells in the bulge support regeneration across successive hair cycles. Inflammatory destruction followed by fibrosis prevents follicular regeneration, producing permanent scarring alopecia.",
+          "optionExplanations": {
+            "A": "Does not prevent future shaft growth.",
+            "B": "Does not necessarily eliminate regenerative capacity.",
+            "C": "Intact stem cells permit regrowth.",
+            "D": "Primarily affects pigmentation.",
+            "E": "Loss of these progenitors prevents regeneration."
+          },
+          "takeaway": "Permanent scarring alopecia reflects destruction of follicular regenerative structures.",
+          "hint": "Locate the stem cell reservoir of the hair follicle.",
+          "recognition": "Permanent scarring alopecia reflects destruction of follicular regenerative structures."
+        },
+        {
+          "id": 110,
+          "topic": "Popliteal artery injury",
+          "difficulty": "Hard",
+          "stem": "A 38-year-old man sustains a posterior knee dislocation during a high-speed collision. Following reduction, his foot remains warm, but distal arterial pulses are diminished compared with the contralateral extremity. Several hours later, he develops worsening calf pain and progressive neurological deficits. Angiography demonstrates disruption of the arterial wall near the posterior aspect of the knee despite the absence of an associated displaced fracture. Which anatomical fixation points of the injured vessel limit its ability to accommodate sudden displacement of the tibia relative to the femur?",
+          "options": [
+            "Relative fixation at adductor hiatus and distal branching region near soleal arch",
+            "Extensive mobility throughout posterior knee",
+            "Fixation exclusively in femoral canal",
+            "Passage through quadrangular space",
+            "Direct attachment to patellar tendon"
+          ],
+          "answer": "A",
+          "explanation": "The popliteal artery is relatively tethered at the adductor hiatus proximally and near its distal termination and soleal region. Knee dislocation can stretch the vessel, producing intimal injury, thrombosis or disruption even after successful reduction.",
+          "optionExplanations": {
+            "A": "These relatively fixed points limit accommodation of displacement.",
+            "B": "Reverses the important mechanical relationship.",
+            "C": "Confuses femoral canal anatomy.",
+            "D": "This is a shoulder interval.",
+            "E": "Not a normal arterial attachment."
+          },
+          "takeaway": "Knee dislocations threaten the relatively tethered popliteal artery.",
+          "hint": "Consider where the arterial pathway enters and leaves the popliteal region.",
+          "recognition": "Knee dislocations threaten the relatively tethered popliteal artery."
+        },
+        {
+          "id": 111,
+          "topic": "IDH-mutant chondrosarcoma",
+          "difficulty": "Hard",
+          "stem": "A 65-year-old woman presents with progressive deep pelvic pain and increasing difficulty walking. Imaging demonstrates an expansile destructive skeletal lesion containing irregular calcifications. Histological examination reveals abundant malignant cartilage with atypical chondrocytes within lacunar spaces. The lesion demonstrates limited responsiveness to conventional cytotoxic chemotherapy. Molecular analysis identifies an acquired mutation that causes a metabolic enzyme to produce an abnormal derivative of α-ketoglutarate. Which effect of this accumulated metabolite on α-ketoglutarate-dependent enzymes contributes to abnormal epigenetic regulation and impaired cellular differentiation?",
+          "options": [
+            "D-2-hydroxyglutarate-mediated inhibition of α-ketoglutarate-dependent dioxygenases",
+            "Increased normal α-ketoglutarate-dependent DNA demethylation",
+            "Direct collagen degradation by IDH",
+            "Activation of dystrophin transcription",
+            "Suppression of mitochondrial fatty acid transport exclusively"
+          ],
+          "answer": "A",
+          "explanation": "Mutant IDH can acquire the ability to convert α-ketoglutarate to D-2-hydroxyglutarate. This oncometabolite inhibits α-ketoglutarate-dependent dioxygenases, including TET enzymes and certain histone demethylases, disrupting epigenetic regulation and differentiation.",
+          "optionExplanations": {
+            "A": "Explains the abnormal methylation and differentiation.",
+            "B": "Reverses the inhibitory effect.",
+            "C": "Misidentifies IDH function.",
+            "D": "Does not explain the tumor mechanism.",
+            "E": "Not the relevant epigenetic mechanism."
+          },
+          "takeaway": "Mutant IDH produces an oncometabolite that alters epigenetic regulation.",
+          "hint": "Consider competition with the normal dioxygenase co-substrate.",
+          "recognition": "Mutant IDH produces an oncometabolite that alters epigenetic regulation."
+        },
+        {
+          "id": 112,
+          "topic": "Dupuytren contracture",
+          "difficulty": "Hard",
+          "stem": "A 49-year-old woman presents with thickening of the palmar skin and progressive inability to fully extend her ring and little fingers. She denies preceding trauma, although relatives have experienced similar abnormalities. Examination reveals palpable longitudinal cords beneath the palmar skin. Passive extension is restricted, but imaging demonstrates intact flexor tendons and no significant articular abnormalities. Histological examination reveals proliferating fibroblastic cells, increased collagen deposition, and expression of contractile proteins. Which anatomical continuity between the affected connective tissue and fibrous structures extending toward the digits explains the fixed flexion deformities?",
+          "options": [
+            "Shortening of extensor digitorum tendons",
+            "Rupture of flexor digitorum profundus",
+            "Fibrotic shortening of palmar fascial bands and digital fascial extensions",
+            "Metacarpophalangeal cartilage destruction",
+            "Primary lumbrical paralysis"
+          ],
+          "answer": "C",
+          "explanation": "Dupuytren disease involves fibrotic remodeling of palmar fascia and its digital extensions. Myofibroblast contraction and collagen accumulation create cords tethering the digits into flexion despite intact flexor tendons.",
+          "optionExplanations": {
+            "A": "Would not explain palmar fascial cords and fixed flexion.",
+            "B": "Causes loss of DIP flexion.",
+            "C": "Shortened fascial cords mechanically tether the digits.",
+            "D": "Suggests an articular rather than fascial process.",
+            "E": "Does not account for the cords."
+          },
+          "takeaway": "Dupuytren contracture is a palmar fascial disorder.",
+          "hint": "Identify the connective tissue superficial to the flexor tendons.",
+          "recognition": "Dupuytren contracture is a palmar fascial disorder."
+        },
+        {
+          "id": 113,
+          "topic": "HLA-B27-associated spondyloarthritis",
+          "difficulty": "Hard",
+          "stem": "A 22-year-old woman presents with inflammatory back pain, intermittent abdominal discomfort, and recurrent painful swelling of her ankles. Colonoscopy demonstrates chronic intestinal inflammation, while pelvic imaging reveals early sacroiliac joint abnormalities. Genetic testing identifies an allele associated with several inflammatory disorders involving axial joints and entheses. Unlike antibodies directed against extracellular connective tissue components, the encoded protein normally participates in intracellular antigen presentation. Which abnormal properties of this major histocompatibility complex molecule have been proposed to connect its expression with persistent inflammatory signaling in genetically susceptible individuals?",
+          "options": [
+            "Abnormal immunoglobulin class switching",
+            "Loss of extracellular collagen cross-linking",
+            "Excessive complement C3 production",
+            "Altered peptide presentation, heavy-chain misfolding, and abnormal receptor interactions",
+            "Failure of neutrophils to produce all inflammatory mediators"
+          ],
+          "answer": "D",
+          "explanation": "Proposed HLA-B27 mechanisms include altered presentation of arthritogenic peptides, heavy-chain misfolding and cellular stress, and atypical heavy-chain forms interacting with immune receptors. No single definitive mechanism explains all HLA-B27-associated disease.",
+          "optionExplanations": {
+            "A": "Primarily concerns B-cell antibody responses.",
+            "B": "Concerns connective tissue structure.",
+            "C": "Not a defining HLA-B27 mechanism.",
+            "D": "These are recognized mechanistic hypotheses, not established universal causes.",
+            "E": "Incorrectly proposes global neutrophil failure."
+          },
+          "takeaway": "HLA-B27-associated pathogenesis remains incompletely established.",
+          "hint": "Consider abnormal processing and presentation by an MHC class I molecule.",
+          "recognition": "HLA-B27-associated pathogenesis remains incompletely established."
+        },
+        {
+          "id": 114,
+          "topic": "Critical illness myopathy",
+          "difficulty": "Hard",
+          "stem": "A 68-year-old man undergoes prolonged mechanical ventilation in an intensive care unit following severe pneumonia. During recovery, he demonstrates diffuse skeletal muscle weakness and difficulty maintaining spontaneous ventilation despite improvement in pulmonary function. Sensory nerve action potentials remain relatively preserved, whereas muscle membrane excitability is reduced. Muscle biopsy demonstrates preferential depletion of thick myofilaments with relative preservation of thin filaments. Which alteration in sarcomeric protein composition explains reduced force generation even when sufficient intracellular calcium activates the remaining contractile machinery?",
+          "options": [
+            "Increased cross-bridge formation",
+            "Selective depletion of extracellular collagen",
+            "Loss of troponin without thick-filament changes",
+            "Excessive myosin synthesis",
+            "Preferential myosin loss reducing available force-generating cross-bridges"
+          ],
+          "answer": "E",
+          "explanation": "Critical illness myopathy may involve preferential myosin depletion and reduced membrane excitability. Even with sufficient calcium to activate thin filaments, fewer functional myosin molecules limit cross-bridge formation and force production.",
+          "optionExplanations": {
+            "A": "Would favor force generation.",
+            "B": "Concerns extracellular rather than sarcomeric proteins.",
+            "C": "Contradicts the preferential thick-filament loss.",
+            "D": "Would tend to preserve thick filaments.",
+            "E": "Explains reduced force despite adequate calcium."
+          },
+          "takeaway": "Selective myosin loss contributes to critical illness myopathy.",
+          "hint": "Identify the principal protein of thick filaments.",
+          "recognition": "Selective myosin loss contributes to critical illness myopathy."
+        },
+        {
+          "id": 115,
+          "topic": "Staphylococcal scalded skin syndrome",
+          "difficulty": "Hard",
+          "stem": "A 5-year-old boy develops fever, irritability, and widespread cutaneous tenderness several days after an upper respiratory infection. Examination reveals superficial flaccid blisters and extensive epidermal detachment with relative preservation of the oral mucosa. Histological examination demonstrates separation within superficial epidermis without widespread keratinocyte necrosis. Cultures from a distant infectious focus identify a toxin-producing strain of Staphylococcus aureus. Which molecular target of the circulating toxin and differential distribution of related adhesion proteins within cutaneous and mucosal epithelia explain this pattern?",
+          "options": [
+            "Desmoglein 3 cleavage with preserved desmoglein 1",
+            "Desmoglein 1 cleavage with compensatory mucosal desmoglein 3 expression",
+            "Complement-mediated BP230 destruction",
+            "Type VII collagen cleavage",
+            "Granulysin-mediated full-thickness epidermal necrosis"
+          ],
+          "answer": "B",
+          "explanation": "Staphylococcal exfoliative toxins cleave desmoglein 1, disrupting superficial epidermal adhesion. Mucosal desmoglein 3 can compensate for desmoglein 1 loss, explaining relative mucosal sparing.",
+          "optionExplanations": {
+            "A": "Reverses toxin specificity.",
+            "B": "Explains superficial separation and mucosal sparing.",
+            "C": "Concerns bullous pemphigoid.",
+            "D": "Concerns anchoring fibrils.",
+            "E": "Describes SJS/TEN-related injury."
+          },
+          "takeaway": "SSSS involves toxin-mediated desmoglein 1 cleavage.",
+          "hint": "Compare desmosomal protein expression in skin and mucosa.",
+          "recognition": "SSSS involves toxin-mediated desmoglein 1 cleavage."
+        },
+        {
+          "id": 116,
+          "topic": "Femoral neuropathy",
+          "difficulty": "Hard",
+          "stem": "A 42-year-old man presents with difficulty walking after surgical removal of a mass within the femoral triangle. Examination reveals weakness of knee extension, diminished patellar tendon reflex, and reduced sensation over the anteromedial thigh and medial leg. Hip adduction remains intact. Despite substantial weakness involving anterior thigh musculature, he retains the ability to flex his hip against moderate resistance. Which difference in the proximal origins and peripheral innervation of muscles contributing to hip flexion explains this residual function?",
+          "options": [
+            "Preserved quadriceps through obturator nerve",
+            "Preserved sartorius through sciatic nerve",
+            "Preserved iliacus through superior gluteal nerve",
+            "Preserved psoas major through direct lumbar ventral rami",
+            "Preserved rectus femoris through tibial nerve"
+          ],
+          "answer": "D",
+          "explanation": "Psoas major receives direct lumbar ventral ramus branches rather than femoral nerve innervation. Its activity can preserve substantial hip flexion following a femoral triangle lesion; proximal branches supplying iliacus may also be spared at this lesion level.",
+          "optionExplanations": {
+            "A": "Quadriceps receives femoral innervation.",
+            "B": "Sartorius receives femoral innervation.",
+            "C": "Iliacus receives femoral innervation, not superior gluteal.",
+            "D": "Psoas major has independent lumbar innervation.",
+            "E": "Rectus femoris receives femoral innervation."
+          },
+          "takeaway": "Psoas major is not supplied by the femoral nerve.",
+          "hint": "Identify a hip flexor with direct branches from the lumbar plexus.",
+          "recognition": "Psoas major is not supplied by the femoral nerve."
+        },
+        {
+          "id": 117,
+          "topic": "Denosumab discontinuation",
+          "difficulty": "Hard",
+          "stem": "A 61-year-old woman has been receiving a medication for osteoporosis that prevents activation of a receptor expressed on osteoclast precursors. Her bone mineral density initially improves substantially. After discontinuing treatment without an alternative antiresorptive agent, she experiences several vertebral compression fractures over a relatively short period. Laboratory testing reveals markedly elevated markers of bone resorption. Which difference between this medication's mechanism of action and agents retained within mineralized bone explains the abrupt increase in remodeling activity following withdrawal?",
+          "options": [
+            "Reversible RANKL inhibition without prolonged skeletal matrix retention",
+            "Permanent inhibition of osteoclast progenitors",
+            "Prolonged incorporation into hydroxyapatite",
+            "Irreversible inhibition of farnesyl pyrophosphate synthase",
+            "Direct stimulation of osteoblast PTH receptors"
+          ],
+          "answer": "A",
+          "explanation": "Denosumab binds RANKL, reversibly suppressing osteoclast formation and function. Unlike bisphosphonates, it is not retained in mineralized bone. As its effect wanes after withdrawal, bone turnover can rebound and increase vertebral fracture risk.",
+          "optionExplanations": {
+            "A": "Explains loss of antiresorptive effect and rebound turnover.",
+            "B": "Does not permanently eliminate precursors.",
+            "C": "Describes bisphosphonate retention.",
+            "D": "Concerns nitrogen-containing bisphosphonates, not denosumab.",
+            "E": "Describes a different therapeutic pathway."
+          },
+          "takeaway": "Denosumab withdrawal may produce rebound bone resorption.",
+          "hint": "Compare the skeletal retention of antibodies and bisphosphonates.",
+          "recognition": "Denosumab withdrawal may produce rebound bone resorption."
+        },
+        {
+          "id": 118,
+          "topic": "Congenital insensitivity to pain",
+          "difficulty": "Hard",
+          "stem": "A 19-year-old man presents with recurrent painless injuries to his fingers and feet. He frequently fails to recognize burns or lacerations until he notices visible tissue damage. Examination reveals preserved motor strength and relatively normal discriminative touch, but marked impairment of nociceptive responses to painful mechanical and thermal stimuli. Genetic analysis identifies a loss-of-function mutation affecting a voltage-gated sodium channel highly expressed in peripheral nociceptive neurons. Which role of this channel in amplification of generator potentials explains failure of painful stimuli to produce effective afferent signaling?",
+          "options": [
+            "Loss of skeletal muscle Nav1.4 channels",
+            "Loss of cardiac Nav1.5 channels",
+            "Loss of voltage-gated potassium channels in motor neurons",
+            "Excessive nicotinic acetylcholine receptor activation",
+            "Loss of Nav1.7-mediated amplification of nociceptor generator potentials"
+          ],
+          "answer": "E",
+          "explanation": "Nav1.7, encoded by SCN9A, amplifies generator potentials and contributes to action potential initiation in peripheral nociceptive neurons. Loss-of-function variants can profoundly impair pain signaling despite relatively preserved motor function and discriminative touch.",
+          "optionExplanations": {
+            "A": "Causes skeletal muscle excitability disorders.",
+            "B": "Concerns cardiac conduction.",
+            "C": "Does not explain selective nociceptive deficits.",
+            "D": "Concerns cholinergic transmission.",
+            "E": "Impaired generator-potential amplification limits nociceptive signaling."
+          },
+          "takeaway": "SCN9A loss of function can cause congenital pain insensitivity.",
+          "hint": "Identify the sodium channel associated with peripheral pain signaling.",
+          "recognition": "SCN9A loss of function can cause congenital pain insensitivity."
+        },
+        {
+          "id": 119,
+          "topic": "Scoliosis biomechanics",
+          "difficulty": "Hard",
+          "stem": "A 13-year-old girl presents with progressive curvature of her thoracic spine. During forward flexion, examination reveals a prominent rib elevation on one side of her back. Radiographs demonstrate lateral vertebral deviation accompanied by rotation. Pulmonary function testing reveals a mild reduction in total lung capacity despite absence of intrinsic pulmonary disease. Which three-dimensional relationship between vertebral rotation, posterior rib displacement, and thoracic cage geometry explains both the asymmetric examination findings and developing restrictive ventilatory pattern?",
+          "options": [
+            "Isolated coronal curvature without rotation",
+            "Uniform posterior displacement of both rib cages",
+            "Vertebral rotation causing posterior rib prominence and reduced thoracic expansion",
+            "Increased thoracic compliance from symmetrical rib alignment",
+            "Isolated respiratory muscle denervation"
+          ],
+          "answer": "C",
+          "explanation": "Structural scoliosis combines lateral curvature and vertebral rotation, displacing ribs asymmetrically and typically producing a posterior rib prominence on the convex side of a thoracic curve. Altered chest geometry can reduce chest wall compliance and lung expansion.",
+          "optionExplanations": {
+            "A": "Cannot explain the rotational rib prominence.",
+            "B": "Does not explain asymmetry.",
+            "C": "Connects vertebral rotation with chest wall restriction.",
+            "D": "Predicts greater rather than reduced expansion.",
+            "E": "Not required to explain the mechanical restriction."
+          },
+          "takeaway": "Structural scoliosis is a three-dimensional deformity.",
+          "hint": "Consider how vertebral rotation changes rib orientation.",
+          "recognition": "Structural scoliosis is a three-dimensional deformity."
+        },
+        {
+          "id": 120,
+          "topic": "Gout inflammasome activation",
+          "difficulty": "Hard",
+          "stem": "A 54-year-old man presents with recurrent episodes of intensely painful inflammation involving the first metatarsophalangeal joint. Synovial fluid demonstrates needle-shaped, negatively birefringent crystals within neutrophils. During an acute episode, analysis of synovial macrophages reveals activation of an intracellular multiprotein complex that promotes processing of an initially inactive cytokine precursor. Treatment directed against this pathway reduces joint inflammation without immediately decreasing deposited crystals. Which intracellular sequence links recognition of crystalline material to cytokine maturation and subsequent neutrophil recruitment?",
+          "options": [
+            "Direct conversion of urate to calcium pyrophosphate",
+            "NLRP3 inflammasome activation, caspase-1 activity, and IL-1β maturation",
+            "IgE-mediated mast cell degranulation",
+            "Suppression of neutrophil recruitment by IL-1β",
+            "Direct PTH receptor activation on osteoclasts"
+          ],
+          "answer": "B",
+          "explanation": "Monosodium urate crystals activate macrophage inflammatory pathways. Following appropriate priming, NLRP3 inflammasome assembly activates caspase-1, which processes pro-IL-1β into mature IL-1β. Downstream signaling recruits neutrophils and produces acute arthritis.",
+          "optionExplanations": {
+            "A": "Confuses distinct crystal arthropathies.",
+            "B": "Explains maturation of the inflammatory cytokine.",
+            "C": "Describes immediate hypersensitivity.",
+            "D": "Reverses IL-1β's inflammatory effect.",
+            "E": "Unrelated to crystal-induced cytokine maturation."
+          },
+          "takeaway": "The NLRP3–caspase-1–IL-1β pathway is central to acute gout inflammation.",
+          "hint": "Identify the protease activated by the inflammasome.",
+          "recognition": "The NLRP3–caspase-1–IL-1β pathway is central to acute gout inflammation."
+        },
+        {
+          "id": 121,
+          "topic": "Posterior tibial tendon dysfunction",
+          "difficulty": "Hard",
+          "stem": "A 28-year-old woman presents with progressive medial ankle pain following several years of prolonged standing at work. Examination reveals flattening of the medial longitudinal arch during weight-bearing, lateral deviation of the forefoot, and hindfoot valgus. During a single-leg heel rise, she is unable to invert the calcaneus normally. MRI reveals degeneration of a tendon passing posterior to the medial malleolus and inserting primarily onto the navicular bone. Which combination of dynamic muscular action and passive ligamentous support normally maintains the position of the talar head during weight-bearing?",
+          "options": [
+            "Fibularis brevis and anterior talofibular ligament",
+            "Tibialis anterior and calcaneofibular ligament",
+            "Tibialis posterior and plantar calcaneonavicular ligament",
+            "Extensor hallucis longus and posterior talofibular ligament",
+            "Gastrocnemius and transverse metatarsal ligament"
+          ],
+          "answer": "C",
+          "explanation": "Tibialis posterior dynamically supports the medial longitudinal arch and inverts the hindfoot. The plantar calcaneonavicular or spring ligament provides passive support beneath the talar head. Failure of this integrated support system contributes to progressive collapsing foot deformity.",
+          "optionExplanations": {
+            "A": "These are primarily lateral structures.",
+            "B": "Does not identify the principal passive talar head support.",
+            "C": "Provides complementary dynamic and passive arch support.",
+            "D": "Concerns toe extension and lateral ankle stability.",
+            "E": "Does not describe the primary support beneath the talar head."
+          },
+          "takeaway": "Tibialis posterior and the spring ligament support the medial arch.",
+          "hint": "Identify the ligament forming a sling beneath the talar head.",
+          "recognition": "Tibialis posterior and the spring ligament support the medial arch."
+        },
+        {
+          "id": 122,
+          "topic": "Leprosy immune spectrum",
+          "difficulty": "Hard",
+          "stem": "A 36-year-old man develops numerous firm reddish-brown papules and nodules involving his face, ears, and extremities after spending years in a region where chronic mycobacterial infections are endemic. Examination reveals symmetrical sensory loss and thickened superficial nerves. Skin biopsy reveals foamy macrophages containing many acid-fast organisms and poorly organized granulomatous inflammation. Another patient infected with the same organism has only a few localized anesthetic plaques and substantially fewer identifiable bacteria. Which difference in helper T-cell polarization and macrophage activation explains the contrasting manifestations?",
+          "options": [
+            "Strong Th1 activation in lepromatous disease",
+            "Relatively ineffective cellular immunity in lepromatous disease versus stronger Th1 responses in tuberculoid disease",
+            "Complete absence of antibodies in lepromatous disease",
+            "Identical cellular immunity across the spectrum",
+            "Neutrophil-mediated eradication as defining difference"
+          ],
+          "answer": "B",
+          "explanation": "Tuberculoid leprosy involves relatively effective cell-mediated immunity, macrophage activation and granulomas containing few organisms. Lepromatous disease has weaker protective cellular immunity and relatively greater type 2-associated responses, allowing bacterial proliferation in macrophages and Schwann cells.",
+          "optionExplanations": {
+            "A": "Reverses the typical immune association.",
+            "B": "Explains differing organism burdens and granuloma organization.",
+            "C": "Humoral responses can be prominent.",
+            "D": "Ignores the immune spectrum.",
+            "E": "Does not identify the key cell-mediated distinction."
+          },
+          "takeaway": "Cellular immune effectiveness shapes the leprosy spectrum.",
+          "hint": "Compare macrophage activation by Th1 responses with less protective humoral responses.",
+          "recognition": "Cellular immune effectiveness shapes the leprosy spectrum."
+        },
+        {
+          "id": 123,
+          "topic": "Statin-associated immune-mediated necrotizing myopathy",
+          "difficulty": "Hard",
+          "stem": "A 45-year-old woman develops persistent lower-extremity weakness several months after starting a cholesterol-lowering medication. Despite discontinuation, symptoms progress and creatine kinase remains markedly elevated. Skeletal muscle biopsy demonstrates widespread myofiber necrosis and regeneration with relatively sparse inflammatory infiltrates. Serological testing identifies antibodies directed against the enzyme inhibited by her previous medication. Molecular studies demonstrate increased expression of this enzyme within regenerating muscle fibers. Which relationship between drug-induced enzyme expression, muscle regeneration, and loss of immune tolerance explains persistence after removal of the pharmacological trigger?",
+          "options": [
+            "Persistent direct drug toxicity after complete elimination",
+            "Autoantibody-mediated acetylcholine receptor destruction",
+            "Complement deposition confined to dermal vessels",
+            "Permanent inhibition of glycolysis by statin metabolites",
+            "Continued HMG-CoA reductase expression in regenerating fibers sustaining autoimmunity"
+          ],
+          "answer": "E",
+          "explanation": "Anti-HMG-CoA reductase immune-mediated necrotizing myopathy can persist after statin withdrawal. Increased expression of HMG-CoA reductase in regenerating fibers is a proposed mechanism sustaining the autoimmune response and continued muscle injury.",
+          "optionExplanations": {
+            "A": "Does not explain ongoing autoimmunity.",
+            "B": "Describes myasthenia gravis.",
+            "C": "Does not explain the muscle necrosis pattern.",
+            "D": "Misidentifies the pharmacological target.",
+            "E": "Continued antigen expression may perpetuate immune injury."
+          },
+          "takeaway": "Persistent weakness and elevated CK after statin withdrawal suggest immune-mediated necrotizing myopathy.",
+          "hint": "Identify the enzyme targeted by statins and expressed during regeneration.",
+          "recognition": "Persistent weakness and elevated CK after statin withdrawal suggest immune-mediated necrotizing myopathy."
+        },
+        {
+          "id": 124,
+          "topic": "Cam-type femoroacetabular impingement",
+          "difficulty": "Hard",
+          "stem": "A 21-year-old man presents with progressive deep groin pain during prolonged sitting, squatting, and athletic activities requiring repeated hip flexion. Examination reproduces discomfort with flexion, adduction, and internal rotation. Radiographs demonstrate an abnormal prominence at the junction of the femoral head and neck, while MRI reveals damage to the anterosuperior acetabular labrum and adjacent articular cartilage. Which alteration in proximal femoral geometry produces abnormal shear forces at the chondrolabral junction during hip movement despite absence of primary inflammatory joint disease?",
+          "options": [
+            "Reduced femoral head–neck offset causing abnormal contact at acetabular rim",
+            "Excessively deep acetabular coverage as sole abnormality",
+            "Isolated ligamentum teres rupture without osseous change",
+            "Loss of quadriceps tendon tension",
+            "Increased femoral head spherical symmetry"
+          ],
+          "answer": "A",
+          "explanation": "Cam morphology reduces the normal concavity and offset at the femoral head–neck junction. During flexion and rotation, the aspherical prominence contacts the acetabular rim, generating shear at the chondrolabral junction and damaging cartilage and labrum.",
+          "optionExplanations": {
+            "A": "Explains abnormal femoral contact and shear.",
+            "B": "Describes pincer-type morphology.",
+            "C": "Does not explain the osseous prominence.",
+            "D": "Concerns knee extension.",
+            "E": "Would tend to improve clearance and congruence."
+          },
+          "takeaway": "Cam morphology involves the femoral head–neck junction; pincer morphology involves acetabular coverage.",
+          "hint": "Consider loss of clearance during hip flexion.",
+          "recognition": "Cam morphology involves the femoral head–neck junction; pincer morphology involves acetabular coverage."
+        },
+        {
+          "id": 125,
+          "topic": "Pressure injury",
+          "difficulty": "Hard",
+          "stem": "A 79-year-old woman is hospitalized following a low-energy hip fracture. During admission, she spends prolonged periods in bed because of postoperative weakness. Several days later, persistent nonblanching discoloration develops over the sacrum, followed by progressive breakdown of overlying skin. Histological examination reveals injury extending into deeper soft tissues, including areas not initially apparent on inspection. Which interaction between sustained mechanical deformation, local microvascular perfusion, and ischemia–reperfusion injury explains why underlying tissue damage may be substantially greater than the initial external appearance suggests?",
+          "options": [
+            "Increased capillary perfusion during sustained compression",
+            "Isolated epidermal water loss",
+            "Excessive melanin accumulation in viable skin",
+            "Sustained tissue deformation, microvascular compromise, and reperfusion-associated injury",
+            "Autoantibody-mediated epidermal adhesion failure"
+          ],
+          "answer": "D",
+          "explanation": "Sustained pressure and shear deform cells and compromise local blood and lymphatic flow. Direct cellular deformation, ischemia and reperfusion-associated oxidative and inflammatory injury may damage deep muscle and connective tissues before substantial surface breakdown becomes apparent.",
+          "optionExplanations": {
+            "A": "Reverses the vascular effect of compression.",
+            "B": "Does not explain deep injury.",
+            "C": "Pigmentation does not cause deep tissue necrosis.",
+            "D": "Combines the principal mechanical and vascular injury pathways.",
+            "E": "Describes an autoimmune blistering mechanism."
+          },
+          "takeaway": "Pressure injury may extend much deeper than initially visible.",
+          "hint": "Consider why tissue near a bony prominence can be injured before surface breakdown.",
+          "recognition": "Pressure injury may extend much deeper than initially visible."
+        }
+      ]
     }
   }
 };
